@@ -302,3 +302,41 @@ a[href*="/uploads/"][href$=".pdf"]:hover {
   border-top-color: #2f323b;
   color: rgba(255, 255, 255, 0.6);
 }
+
+// Institutional UPF logo in footer (adapts automatically to light/dark mode)
+.upf-footer-brand {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.upf-footer-brand a {
+  display: inline-block;
+  opacity: 0.9;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.upf-footer-brand a:hover,
+.upf-footer-brand a:focus {
+  opacity: 1;
+  text-decoration: none;
+}
+
+.upf-footer-brand .upf-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.upf-footer-brand .upf-logo-dark {
+  display: none;
+}
+
+.dark .upf-footer-brand .upf-logo-light {
+  display: none;
+}
+
+.dark .upf-footer-brand .upf-logo-dark {
+  display: block;
+  opacity: 0.92;
+}

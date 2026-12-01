@@ -19,3 +19,5 @@ header:
 * [*Autogovern i relacions intergovernamentals en les democràcies actuals. El cas de Catalunya*](https://presidencia.gencat.cat/web/.content/ambits_actuacio/desenvolupament_autogovern/iea/publicacions/14_IEA-Informes/informes_arxius-i-vincles/2019_info2_autog-relacions.pdf) (juny 2019) — Institut d'Estudis de l'Autogovern.
 
 * [*Democràcies i referèndums d’independència. El cas de Catalunya*](https://presidencia.gencat.cat/web/.content/ambits_actuacio/desenvolupament_autogovern/iea/publicacions/14_IEA-Informes/informes_arxius-i-vincles/2019_info1_democracies-referendumsMS.pdf) (març 2019) — Institut d'Estudis de l'Autogovern.
+
+* *The EU and the Canadian mirror: citizenship, evolution and minorities*, D4.4 Report on "Canada: Experiences with Handling Minority Rights in a Typical Immigrant Country" — BEU Citizen, Comissió Europea.

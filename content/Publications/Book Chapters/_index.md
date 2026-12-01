@@ -27,7 +27,9 @@ header:
 
 * Sanjaume-Calvet, M. (2020). ["An EU approach to internal secession"](https://ideasforeurope.eu/activity/publication/self-determination-in-a-context-of-shared-sovereignty/). In S. Antunes (ed.), *Self-Determination in a Context of Shared Sovereignty: How to Devise a European Approach?*. Coppieters Foundation.
 
-* Bossacoma, P., & Sanjaume-Calvet, M. (2019). ["Asymmetry as a Device for Equal Recognition and Reasonable Accommodation of Majority and Minority Nations: A Country Study on Constitutional Asymmetry in Spain"](https://books.google.es/books?id=l7SIDwAAQBAJ&pg=PA429). In P. Popelier & M. Sahadžić (eds.), *Constitutional Asymmetry in Multinational Federalism*. Palgrave Macmillan.
+* Bossacoma Busquets, P., & Sanjaume-Calvet, M. (2019). ["Asymmetry as a Device for Equal Recognition and Reasonable Accommodation of Majority and Minority Nations: A Country Study on Constitutional Asymmetry in Spain"](https://books.google.es/books?id=l7SIDwAAQBAJ&pg=PA429). In P. Popelier & M. Sahadžić (eds.), *Constitutional Asymmetry in Multinational Federalism* (pp. 429–460). Palgrave Macmillan.
+
+* Requejo, F., & Sanjaume-Calvet, M. (2019). ["Sobirania"](https://www.herdereditorial.com/en-clau-de-proces). In G. Ubasart & M. Seguró (eds.), *En Clau de Procés: Onze conceptes polítics* (pp. 55–70). Barcelona: Herder.
 
 * Sanjaume-Calvet, M. (2019). ["Un conflicto político. El enfoque politológico ante la demanda de autodeterminación en Cataluña"](https://www.marcialpons.es/libros/crisis-institucional-y-democracia/9788413132228/). In I. Lasagabaster (ed.), *Crisis institucional y democracia (A propósito de Cataluña)*. Marcial Pons.
 
@@ -40,8 +42,6 @@ header:
 * Sanjaume-Calvet, M. (2018). ["Accommodating rivalling claims to citizenship in federations: lessons for the EU"](https://www.elgaronline.com/view/edcoll/9781788112680/9781788112680.00014.xml). In F. Cheneval & M. Ferrín (eds.), *Citizenship in Segmented Societies: Lessons for the EU*. Edward Elgar Publishing.
 
 * Sanjaume-Calvet, M. (2018). ["Reconciling liberal democracy, nationalism and political divorce"](https://brill.com/view/book/edcoll/9789004367180/BP000020.xml). In A.-G. Gagnon & M. Burgess (eds.), *Revisiting Unity and Diversity in Federal Countries*. Brill.
-
-* Requejo, F., & Sanjaume-Calvet, M. (2018). ["Sobirania"](https://www.herdereditorial.com/en-clau-de-proces). In G. Ubasart & M. Seguró (eds.), *En clau de Procés*. Barcelona: Herder.
 
 * Gagnon, A.-G., & Sanjaume-Calvet, M. (2017). ["Clash of Legitimacies in Catalonia and Spain. The Imperial Logic of Modern Constitutionalism versus Multinational Federalism"](https://dialnet.unirioja.es/servlet/libro?codigo=702635). In P. Kraus & J. Vergés (eds.), *Catalan Independence Process*. Barcelona: Institut d'Estudis de l'Autogovern.
 

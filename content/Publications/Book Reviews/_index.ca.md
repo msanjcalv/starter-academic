@@ -9,7 +9,7 @@ header:
   image: ""
 ---
 
-* Sanjaume-Calvet, M. (2023). ["The secessionist’s Prince"](https://doi.org/10.1080/13597566.2023.2222674). *Regional & Federal Studies*. https://doi.org/10.1080/13597566.2023.2222674
+* Sanjaume-Calvet, M. (2023). ["The secessionist’s Prince"](https://doi.org/10.1080/13597566.2023.2222674). *Regional & Federal Studies*, 34(5), 859–860. https://doi.org/10.1080/13597566.2023.2222674
 
 * Sanjaume-Calvet, M. (2022). ["Un diccionari en defensa de la democràcia"](https://doi.org/10.2436/rld.i77.2022.3827). Recensió del Parlament de Catalunya, Departament de la Presidència i TERMCAT (2022), *Diccionari de l’activitat parlamentària*. *Revista de Llengua i Dret*, 77, 286–288.
 
