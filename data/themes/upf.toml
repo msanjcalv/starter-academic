@@ -5,18 +5,18 @@ name = "UPF"
 is_light = true
 light = true
 
-# Primary (UPF Corporate Red - Pantone 186)
-primary = "#c8102e"
+# Primary (Softened UPF red - ~40% calmer tone, WCAG AA readable)
+primary = "#b84a5b"
 
-# Menu (White institutional header with UPF red title & active link)
+# Menu (White institutional header with soft UPF red title & active link)
 menu_primary = "#ffffff"
 menu_text = "#363733"
-menu_text_active = "#c8102e"
-menu_title = "#c8102e"
+menu_text_active = "#b84a5b"
+menu_title = "#b84a5b"
 
 # Links
-link = "#c8102e"
-link_hover = "#9e0d24"
+link = "#b84a5b"
+link_hover = "#943746"
 link_decoration = "underline"
 
 # Home sections (Pure white & crisp UPF neutral light gray)
@@ -25,13 +25,13 @@ home_section_odd = "#ffffff"
 home_section_even = "#f5f5f5"
 
 [dark]
-  primary = "#e8566d"
-  link = "#e8566d"
-  link_hover = "#f28b9c"
+  primary = "#df8290"
+  link = "#df8290"
+  link_hover = "#eba2ad"
   background = "#1a1b1f"
   home_section_odd = "#1a1b1f"
   home_section_even = "#23252b"
   menu_primary = "#1a1b1f"
   menu_text = "#f1f1f1"
-  menu_text_active = "#e8566d"
-  menu_title = "#e8566d"
+  menu_text_active = "#df8290"
+  menu_title = "#df8290"

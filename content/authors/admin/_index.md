@@ -62,9 +62,12 @@ social:
 - icon: twitter
   icon_pack: fab
   link: https://twitter.com/marcsanjaume
-- icon: cv
-  icon_pack: ai
-  link: https://msanjaume.netlify.app/uploads/CV.pdf 
+- icon: bluesky
+  icon_pack: custom
+  link: https://bsky.app/profile/msanjaume.bsky.social
+- icon: linkedin
+  icon_pack: fab
+  link: https://www.linkedin.com/in/marc-sanjaume-calvet-20bba115/
 - icon: orcid
   icon_pack: fab
   link: https://orcid.org/0000-0001-8723-1618 
