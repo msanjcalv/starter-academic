@@ -14,6 +14,8 @@
   weight : 30
 ---
 
+* Tipaldou, S.; Ungureanu, C.; & Sanjaume-Calvet, M. 2026. ["Dark shades of green: the interplay between the far-right and centre-right environmental Politics in Southern Europe"](https://doi.org/10.1080/09644016.2026.2759572). ***Environmental Politics***, 1–30. https://doi.org/10.1080/09644016.2026.2759572. [Download](https://msanjaume.netlify.app/uploads/Dark_2026.pdf)<br/><br/>
+
 * Daniels, Lesley-Ann; Sanjaume-Calvet; M. 2026.["Europeanisation under Fire: Minority Rights and the Limits of EU Norm Diffusion in Wartime Ukraine"]("https://journals.sagepub.com/doi/abs/10.1177/14651165261446545"). ***European Union Politics***, 1-22. https://doi.org/10.1177/14651165261446545. <br/><br/>
 
 * Harguindéguy, J-B.; Sanjaume-Calvet, M. 2026. ["The Politics of Independence Referendums. Never Mind the Ballots"]("https://link.springer.com/book/9783032182999"). Palgrave Macmillan Cham. <br/><br/>
