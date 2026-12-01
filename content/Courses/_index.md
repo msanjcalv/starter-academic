@@ -1,7 +1,6 @@
 ---
-title:    
+title: Teaching
 type: single
-
 view: 2
 
 header:
@@ -9,113 +8,76 @@ header:
   image: ""
 ---
 
-**2023-2024**
+### 2023–2024
 
-*Society and Politics in Spain*, Summer School, Universitat Pompeu Fabra
+* *Society and Politics in Spain* — Summer School, Universitat Pompeu Fabra
+* *Teoria Política I* — Bachelor's degree in Political and Administration Sciences, Universitat Pompeu Fabra
+* *Democracy and Political Liberalism: Theoretical and Institutional Features* — Master in Current Democracies, Universitat Pompeu Fabra
 
-*Teoria Política I*, Grau en Ciències Polítiques i de l'Administració, Universitat Pompeu Fabra
+### 2022–2023
 
-*Democracy and Political Liberalism: Theoretical and Institutional Features*, Master in Current Democracies, Universitat Pompeu Fabra 
+* *Society and Politics in Spain* — Summer School, Universitat Pompeu Fabra
+* *Teoria Política I* — Bachelor's degree in Political and Administration Sciences, Universitat Pompeu Fabra
+* *Democracy and Political Liberalism: Theoretical and Institutional Features* — Master in Current Democracies, Universitat Pompeu Fabra
 
+### 2021–2022
 
-**2022-2023**
+* *Teoria Política I* — Bachelor's degree in Political and Administration Sciences, Universitat Pompeu Fabra
+* *Democracy and Political Liberalism: Theoretical and Institutional Features* — Master in Current Democracies, Universitat Pompeu Fabra
 
-*Society and Politics in Spain*, Summer School, Universitat Pompeu Fabra
+### 2020–2021
 
-*Teoria Política I*, Bachelor's degree in Political and Administration Sciences, Universitat Pompeu Fabra
+* [*Democracy and Political Liberalism: Theoretical and Institutional Features*](https://gestioacademica.upf.edu/doa/consultaPublica/look[conpub]MostrarPubGuiaDocAs) — Universitat Pompeu Fabra
 
-*Democracy and Political Liberalism: Theoretical and Institutional Features*, Master in Current Democracies, Universitat Pompeu Fabra 
+### 2019–2020
 
+* *Introducció a la Ciència Política* — Universitat Pompeu Fabra
+* [*Democracy and Political Liberalism: Theoretical and Institutional Features*](https://www.upf.edu/web/masters/master-en-democracies-actuals-nacionalisme-federalisme-i-multiculturalitat) — Universitat Pompeu Fabra
 
-**2021-2022**
+### 2018–2019
 
-*Teoria Política I*, Bachelor's degree in Political and Administration Sciences, Universitat Pompeu Fabra
+* [*Political Thought*](https://drive.google.com/open?id=1-QvxAMjZgyfbnHK7JDJbQ9iIm7EdUaE4) — Universitat Autònoma de Barcelona
+* *Introducció a la Ciència Política* — Universitat Pompeu Fabra
+* [*Federalism, Secession and Self-Determination*](https://www.upf.edu/documents/3958335/8827884/federalism_sec_W18.pdf/1c55626f-1ce9-b690-9773-47adb235cec1) — Universitat Pompeu Fabra (Hispanic European Studies Program)
 
-*Democracy and Political Liberalism: Theoretical and Institutional Features*, Master in Current Democracies, Universitat Pompeu Fabra 
+### 2017–2018
 
+* [*Teoria Política*](http://cv.uoc.edu/tren/trenacc/web/GAT_EXP.PLANDOCENTE?any_academico=20182&cod_asignatura=M7.003&idioma=CAT&pagina=PD_PREV_PORTAL) — Universitat Oberta de Catalunya
+* [*Govern multinivell*](https://www.uab.cat/guiesdocents/2017-18/g101109a2017-18iCAT.pdf) — Universitat Autònoma de Barcelona
+* *Federalism, Secession and Self-Determination* — Universitat Pompeu Fabra (Hispanic European Studies Program)
+* *Introducció a la Ciència Política* — Universitat Pompeu Fabra (with Prof. Ferran Requejo)
 
-**2020-2021**
+### 2016–2017
 
-[Democracy and Political Liberalism: Theoretical and Institutional Features](https://gestioacademica.upf.edu/doa/consultaPublica/look[conpub]MostrarPubGuiaDocAs), Universitat Pompeu Fabra
+* *Teoria Política* — Universitat Oberta de Catalunya
+* *Multilevel Governance in Europe* — Universitat Autònoma de Barcelona
+* *Introducció a la Ciència Política* — Universitat Pompeu Fabra
+* *Política Espanyola* — Universitat Oberta de Catalunya
 
-**2019-2020**
+### 2014–2015
 
-Introducció a la Ciència Política, Universitat Pompeu Fabra
+* *Séminaire thématique : Nationalismes et processus d'autodétermination* — Université du Québec à Montréal
+* *Elits Polítiques a Espanya* — Universitat de Girona
+* *Self-Determination and Secession: A European View* — Universitat Pompeu Fabra (Study Abroad)
 
-[Democracy and Political Liberalism: Theoretical and Institutional Features](https://www.google.com/url?q=https%3A%2F%2Fwww.upf.edu%2Fweb%2Fmasters%2Fmaster-en-democracies-actuals-nacionalisme-federalisme-i-multiculturalitat&sa=D&sntz=1&usg=AFQjCNE1gDEY4a-B3wc_O5Glti5UTOUERQ), Universitat Pompeu Fabra
+### 2013–2014
 
-**2018-2019**
+* *Teoria Política I* — Universitat Pompeu Fabra
+* *Theories of Justice and Democracy* — Universitat Pompeu Fabra
+* *Elits Polítiques a Espanya* — Universitat de Girona
 
-[Political Thought](https://drive.google.com/open?id=1-QvxAMjZgyfbnHK7JDJbQ9iIm7EdUaE4), Universitat Autònoma de Barcelona
+### 2012–2013
 
-Introducció a la Ciència Política, Universitat Pompeu Fabra
+* *Teoria Política I* — Universitat Pompeu Fabra
+* *Theories of Justice and Democracy* — BA Political and Social Sciences, Universitat Pompeu Fabra
+* *Actors i Institucions Polítiques* — BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
+* *Catalonia: Today* — International Summer School, Universitat Pompeu Fabra
 
-[Federalism, secession and self-determination](https://www.google.com/url?q=https%3A%2F%2Fwww.upf.edu%2Fdocuments%2F3958335%2F8827884%2Ffederalism_sec_W18.pdf%2F1c55626f-1ce9-b690-9773-47adb235cec1&sa=D&sntz=1&usg=AFQjCNH3uQ4RXNpKp38G9N1gTDRLXrnTpw), Universitat Pompeu Fabra (Hispanic European Studies Program)
+### 2008–2012
 
-**2017-2018**
-
-[Teoria Política](http://www.google.com/url?q=http%3A%2F%2Fcv.uoc.edu%2Ftren%2Ftrenacc%2Fweb%2FGAT_EXP.PLANDOCENTE%3Fany_academico%3D20182%26cod_asignatura%3DM7.003%26idioma%3DCAT%26pagina%3DPD_PREV_PORTAL&sa=D&sntz=1&usg=AFQjCNF_gRA5VIVOjzhNZfA7eJj4RjpwMA), Universitat Oberta de Catalunya
-
-[Govern multinivell](https://www.google.com/url?q=https%3A%2F%2Fwww.uab.cat%2Fguiesdocents%2F2017-18%2Fg101109a2017-18iCAT.pdf&sa=D&sntz=1&usg=AFQjCNFfLA3zayQiWHk_-_DhvmFKt7WsPw), Universitat Autònoma de Barcelona
-
-Federalism, secession and self-determination, Universitat Pompeu Fabra (Hispanic European Studies Program)
-
-Introducció a la Ciència Política, Universitat Pompeu Fabra (Prof. Ferran Requejo)
-
-**2016-2017**
-
-Teoria Política, Universitat Oberta de Catalunya
-
-Multilevel Governance in Europe, Universitat Autònoma de Barcelona
-
-Introducció a la Ciència Política, Universitat Pompeu Fabra
-
-Política Espanyola, Universitat Oberta de Catalunya
-
-**2014-2015**
-
-Séminaire thématique: Nationalismes et processus d'autodétermination, Université du Québec à Montréal
-
-Elits Polítiques a Espanya, Universitat de Girona
-
-Self-determination and Secession an European view, Universitat Pompeu Fabra (Study Abroad)
-
-**2013-2014**
-
-Teoria Política I, Universitat Pompeu Fabra
-
-Theories of Justice and Democracy, Universitat Pompeu Fabra
-
-Elits Polítiques a Espanya, Universitat de Girona
-
-**2012-2013**
-
-Teoria Política I, Universitat Pompeu Fabra.
-
-Theories of Justice and Democracy, BA Political and Social Sciences, Universitat Pompeu Fabra
-
-Actors i Institucions Polítiques, BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
-
-Catalonia: Today, International Summer School, Universitat Pompeu Fabra
-
-**2011-2012**
-
-Introducció a la Ciència Política, BA Political and Social Sciences, Universitat Pompeu Fabra
-
-**2010-2011**
-
-Introducció a la Ciència Política, BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
-
-**2009-2010**
-
-Mètodes de Recerca II, BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
-
-Ciència Política III, BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
-
-Introducció a la Ciència Política, Degree of Political and Social Sciences, Universitat Pompeu Fabra (seminars)
-
-**2008-2009**
-
-Teoria Política II, BA Political and Social Sciences, Universitat Pompeu Fabra
-
-
+* *Introducció a la Ciència Política* (2011–2012) — BA Political and Social Sciences, Universitat Pompeu Fabra
+* *Introducció a la Ciència Política* (2010–2011) — BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
+* *Mètodes de Recerca II* (2009–2010) — BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
+* *Ciència Política III* (2009–2010) — BA Political and Social Sciences, Universitat Pompeu Fabra (seminars)
+* *Introducció a la Ciència Política* (2009–2010) — Degree of Political and Social Sciences, Universitat Pompeu Fabra (seminars)
+* *Teoria Política II* (2008–2009) — BA Political and Social Sciences, Universitat Pompeu Fabra

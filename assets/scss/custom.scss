@@ -1,14 +1,22 @@
-// UPF Institutional Brand Styling (softened ~40% from Pantone 186 #C8102E -> #B84A5B)
+// Academic Editorial & UPF Institutional Styling (softened Pantone 186 -> #B84A5B)
 
+// ---- Navbar ----
 .navbar {
   border-top: 3px solid #b84a5b;
   border-bottom: 1px solid #e7e7ed;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 
 .navbar .navbar-brand {
-  font-weight: 700;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.25rem;
   letter-spacing: -0.01em;
+}
+
+.navbar .navbar-nav .nav-link {
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
 }
 
 .navbar .navbar-nav .nav-link:hover,
@@ -21,9 +29,20 @@
   border-bottom: 1px solid #2f323b;
 }
 
-// UPF neutral charcoal body text in light mode
+// ---- Typography & Reading Rhythm ----
+body {
+  line-height: 1.68;
+}
+
 body:not(.dark) {
   color: #363733;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  letter-spacing: -0.01em;
+  hyphens: none;
+  word-break: normal;
 }
 
 // Section & page headings in softened UPF red
@@ -32,6 +51,9 @@ body:not(.dark) {
 .universal-wrapper h1,
 .article-container h1 {
   color: #b84a5b;
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 1.2;
 }
 
 .dark .section-heading h1,
@@ -39,6 +61,100 @@ body:not(.dark) {
 .dark .universal-wrapper h1,
 .dark .article-container h1 {
   color: #df8290;
+}
+
+.section-subheading {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #2b2c29;
+  margin-top: 1.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.dark .section-subheading {
+  color: #f1f1f1;
+}
+
+// ---- Links ----
+a {
+  transition: color 0.15s ease-in-out, border-color 0.15s ease-in-out, background-color 0.15s ease-in-out;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+// Keep subtle underline inside Bio prose for clear affordance
+.wg-about .article-style a {
+  text-decoration: underline;
+  text-decoration-color: rgba(184, 74, 91, 0.4);
+  text-underline-offset: 2px;
+}
+
+.wg-about .article-style a:hover {
+  text-decoration-color: #943746;
+}
+
+.dark .wg-about .article-style a {
+  text-decoration-color: rgba(223, 130, 144, 0.45);
+}
+
+// ---- Profile / Avatar & Social Icons ----
+.avatar {
+  width: 210px;
+  height: 210px;
+  border-radius: 6px !important;
+  border: 1px solid #e7e7ed;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.dark .avatar {
+  border-color: #2f323b;
+}
+
+.portrait-title h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.55rem;
+  margin-top: 1rem;
+  margin-bottom: 0.35rem;
+  color: #222320;
+}
+
+.dark .portrait-title h2 {
+  color: #ffffff;
+}
+
+.portrait-title h3 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #5c5e58;
+  line-height: 1.45;
+}
+
+.dark .portrait-title h3 {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+ul.network-icon {
+  margin-top: 1.1rem;
+  gap: 0.25rem;
+}
+
+ul.network-icon li {
+  margin-right: 0.65rem;
+}
+
+ul.network-icon .big-icon {
+  font-size: 1.35rem;
+}
+
+ul.network-icon a:hover {
+  text-decoration: none;
 }
 
 // Official Bluesky butterfly icon (Font Awesome 5.14 predates Bluesky)
@@ -58,26 +174,121 @@ body:not(.dark) {
   mask-size: contain;
 }
 
-// Crisp framing on portrait avatar
-.avatar {
-  border: 3px solid #ffffff;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+// ---- Academic Lists, Year Dividers & PDF Badges ----
+.article-style h2,
+.article-style h3,
+.wg-custom h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  color: #2b2c29;
+  border-bottom: 1px solid #e7e7ed;
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
 }
 
-.dark .avatar {
-  border-color: #2f323b;
+.article-style h3 {
+  font-size: 1.2rem;
+  color: #b84a5b;
 }
 
-a {
-  transition: color 0.15s ease-in-out;
+.dark .article-style h2,
+.dark .article-style h3,
+.dark .wg-custom h3 {
+  color: #f1f1f1;
+  border-bottom-color: #2f323b;
 }
 
-// Subtle institutional divider on footer
+.dark .article-style h3 {
+  color: #df8290;
+}
+
+// Clean scholarly publication & item lists
+.article-style ul,
+#recentpublications ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.article-style ul li,
+#recentpublications ul li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #ececef;
+  line-height: 1.62;
+}
+
+.article-style ul li:last-child,
+#recentpublications ul li:last-child {
+  border-bottom: none;
+}
+
+.dark .article-style ul li,
+.dark #recentpublications ul li {
+  border-bottom-color: #2c2f38;
+}
+
+// Keep standard clean bullets for Bio interests & education
+.wg-about ul.ul-interests {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+.wg-about ul.ul-interests li,
+.wg-about ul.ul-edu li {
+  padding: 0.2rem 0;
+  border-bottom: none;
+}
+
+// Academic outline badge for local PDF downloads
+a[href*="/uploads/"][href$=".pdf"] {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.08rem 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #b84a5b;
+  border: 1px solid #b84a5b;
+  border-radius: 3px;
+  text-decoration: none !important;
+  vertical-align: 1px;
+  line-height: 1.45;
+}
+
+a[href*="/uploads/"][href$=".pdf"]:hover {
+  background-color: #b84a5b;
+  color: #ffffff;
+}
+
+.dark a[href*="/uploads/"][href$=".pdf"] {
+  color: #df8290;
+  border-color: #df8290;
+}
+
+.dark a[href*="/uploads/"][href$=".pdf"]:hover {
+  background-color: #df8290;
+  color: #1a1b1f;
+}
+
+// ---- Contact Map & Footer ----
+.wg-contact iframe {
+  border: 1px solid #e2e2e6 !important;
+  border-radius: 6px;
+}
+
+.dark .wg-contact iframe {
+  border-color: #2f323b !important;
+}
+
 .site-footer {
   border-top: 1px solid #e7e7ed;
   padding-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #6b6d67;
 }
 
 .dark .site-footer {
   border-top-color: #2f323b;
+  color: rgba(255, 255, 255, 0.6);
 }

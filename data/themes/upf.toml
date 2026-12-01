@@ -14,15 +14,15 @@ menu_text = "#363733"
 menu_text_active = "#b84a5b"
 menu_title = "#b84a5b"
 
-# Links
+# Links (Clean scholarly style: no noisy underlines everywhere, subtle underline on hover/prose)
 link = "#b84a5b"
 link_hover = "#943746"
-link_decoration = "underline"
+link_decoration = "none"
 
 # Home sections (Pure white & crisp UPF neutral light gray)
 background = "#ffffff"
 home_section_odd = "#ffffff"
-home_section_even = "#f5f5f5"
+home_section_even = "#f7f7f8"
 
 [dark]
   primary = "#df8290"

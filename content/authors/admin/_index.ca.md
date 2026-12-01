@@ -1,6 +1,6 @@
 ---
 # Display name
-title: 
+title: Marc Sanjaume-Calvet
 
 # Is this the primary user of the site?
 superuser: true
@@ -14,7 +14,7 @@ organizations:
   url: https://www.upf.edu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: Assistant Professor at Universitat Pompeu Fabra, Barcelona.
+bio: Professor Agregat de Ciència Política a la Universitat Pompeu Fabra, Barcelona.
 
 # Interests to show in About widget
 interests:
@@ -57,7 +57,7 @@ social:
 - icon: github
   icon_pack: fab
   link: https://github.com/msanjcalv
-- icon: research gate
+- icon: researchgate
   icon_pack: fab
   link: https://www.researchgate.net/profile/Marc-Sanjaume-Calvet
 - icon: twitter

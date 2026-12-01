@@ -3,9 +3,9 @@
 # Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
-title:  Marc Sanjaume-Calvet # Website name
+title: Marc Sanjaume-Calvet # Website name
 baseurl: 'https://example.com/' # Website URL
-copyright: '© 2021 Marc Sanjaume-Calvet'
+copyright: '© {year} Marc Sanjaume-Calvet · Universitat Pompeu Fabra'
 
 ############################
 ## LANGUAGE
@@ -17,78 +17,69 @@ languages:
   en:
     languageName: English
     weight: 10
-
-  ca:
-    languageName: Catalan
-    weight: 20
-    baseurl: http://msanjaume.netlify.app/ca/
-
-languages:
-  en:
-    languageName: English
     menu:
       main:
-
       - name: About
-        url: '#about'
-        weight: 10
-      - name: Novetats
-        url: '#recentpublications'
-        weight: 20
-      - name: Courses
-        url: /Courses/
-        weight: 40
-        identifier: "Courses"
-      - name: Publications
-        url: /Publications/
-        weight: 30
-        identifier : "Publications"
-      - name: Projects
-        url: /Research/
-        weight: 50
-        identifier : "Research"
-      #name: Outreach
-        #url: /Outreach/
-        #weight: 60
-        #identifier : "Outreach"
-      #name: CV
-        #url: https://msanjaume.netlify.app/uploads/resume.pdf
-        #weight: 70
-      - name: Contact
-        url: '#contact'
-        weight: 80
-
-languages:
-  ca:
-    languageName: Catalan
-    menu:
-      main:
-
-      - name: Jo
         url: '#about'
         weight: 10
       - name: Recent
         url: '#recentpublications'
         weight: 20
-      - name: Docència
-        url: /Courses/
+      - name: Publications
+        url: /Publications/
+        weight: 30
+        identifier: "Publications"
+      - name: Research
+        url: /Research/
         weight: 40
+        identifier: "Research"
+      - name: Teaching
+        url: /Courses/
+        weight: 50
         identifier: "Courses"
+      - name: Consultancy
+        url: /Consultancy/
+        weight: 60
+        identifier: "Consultancy"
+      - name: Outreach
+        url: /Outreach/
+        weight: 70
+        identifier: "Outreach"
+      - name: Contact
+        url: '#contact'
+        weight: 80
+
+  ca:
+    languageName: Català
+    weight: 20
+    menu:
+      main:
+      - name: Perfil
+        url: '#about'
+        weight: 10
+      - name: Recents
+        url: '#recentpublications'
+        weight: 20
       - name: Publicacions
         url: /Publications/
         weight: 30
-        identifier : "Publications"
-      - name: Projectes
+        identifier: "Publications"
+      - name: Recerca
         url: /Research/
+        weight: 40
+        identifier: "Research"
+      - name: Docència
+        url: /Courses/
         weight: 50
-        identifier : "Research"
-      - name: Mitjans
-        url: /Outreach/
-        weight: 60
-        identifier : "Outreach"
+        identifier: "Courses"
       - name: Consultoria
         url: /Consultancy/
+        weight: 60
+        identifier: "Consultancy"
+      - name: Divulgació
+        url: /Outreach/
         weight: 70
+        identifier: "Outreach"
       - name: Contacte
         url: '#contact'
         weight: 80

@@ -10,30 +10,26 @@ main:
   - name: Recent
     url: '#recentpublications'
     weight: 20
-  - name: Courses
-    url: /Courses/
-    weight: 40
-    identifier: "Courses"
   - name: Publications
     url: /Publications/
     weight: 30
-    identifier : "Publications"
-  - name: Projects
+    identifier: "Publications"
+  - name: Research
     url: /Research/
+    weight: 40
+    identifier: "Research"
+  - name: Teaching
+    url: /Courses/
     weight: 50
-    identifier : "Research"
+    identifier: "Courses"
   - name: Consultancy
     url: /Consultancy/
     weight: 60
-    identifier : "Consultancy"
+    identifier: "Consultancy"
   - name: Outreach
     url: /Outreach/
     weight: 70
-    identifier : "Outreach"
-  #name: CV
-    #url: https://msanjaume.netlify.app/uploads/resume.pdf
-    #weight: 70
+    identifier: "Outreach"
   - name: Contact
     url: '#contact'
     weight: 80
-
