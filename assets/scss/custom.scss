@@ -1,0 +1,66 @@
+// UPF Institutional Brand Styling (Manual d'Identitat Visual - Pantone 186: #C8102E)
+
+.navbar {
+  border-top: 4px solid #c8102e;
+  border-bottom: 1px solid #e7e7ed;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus {
+  color: #c8102e;
+}
+
+.dark .navbar {
+  border-top: 4px solid #c8102e;
+  border-bottom: 1px solid #2f323b;
+}
+
+// UPF neutral charcoal body text in light mode
+body:not(.dark) {
+  color: #363733;
+}
+
+// Section & page headings in UPF red (as on upf.edu)
+.section-heading h1,
+.wg-about h1,
+.universal-wrapper h1,
+.article-container h1 {
+  color: #c8102e;
+}
+
+.dark .section-heading h1,
+.dark .wg-about h1,
+.dark .universal-wrapper h1,
+.dark .article-container h1 {
+  color: #e8566d;
+}
+
+// Crisp framing on portrait avatar
+.avatar {
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dark .avatar {
+  border-color: #2f323b;
+}
+
+a {
+  transition: color 0.15s ease-in-out;
+}
+
+// Subtle institutional divider on footer
+.site-footer {
+  border-top: 1px solid #e7e7ed;
+  padding-top: 1.5rem;
+}
+
+.dark .site-footer {
+  border-top-color: #2f323b;
+}
