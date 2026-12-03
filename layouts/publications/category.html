@@ -1,0 +1,25 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Parent }}
+  <nav class="pub-category-nav" aria-label="{{ .Title }}">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
+      <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      <span class="pub-tab-count">{{ $count }}</span>
+    </a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  {{ $itemCount := len (findRE "<li[ >]" .Content) }}
+  <div class="article-style pub-numbered" {{ printf "style=\"counter-reset: pub-item %d;\"" (add $itemCount 1) | safeHTMLAttr }}>
+    {{ .Content | replaceRE "<ol>" "<ol reversed>" | safeHTML }}
+  </div>
+</div>
+
+{{- end -}}

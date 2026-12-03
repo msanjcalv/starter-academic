@@ -1,0 +1,30 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ with .Content }}
+  <div class="article-style">{{ . }}</div>
+  {{ end }}
+
+  <div class="pub-category-grid">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    <a class="pub-category-card" href="{{ .RelPermalink }}">
+      <div class="pub-category-card-head">
+        <span class="pub-category-icon" aria-hidden="true">
+          <i class="{{ .Params.icon | default "fas fa-file-alt" }}"></i>
+        </span>
+        <span class="pub-category-count">{{ $count }}</span>
+      </div>
+      <h2 class="pub-category-title">{{ .Params.short_title | default .Title }}</h2>
+      {{ with .Params.description }}
+      <p class="pub-category-desc">{{ . }}</p>
+      {{ end }}
+      <span class="pub-category-arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    {{ end }}
+  </div>
+</div>
+
+{{- end -}}

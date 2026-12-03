@@ -1,7 +1,7 @@
 ---
 title: Publicacions
-type: page
-view: 2
+type: publications
+layout: hub
 
 header:
   caption: ""
