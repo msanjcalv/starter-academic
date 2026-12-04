@@ -13,6 +13,8 @@ header:
   image: ""
 ---
 
+1. Sanjaume-Calvet, M. (2026). ["L'odissea constitucional quebequesa: el Projecte de llei constitucional de 2025"](https://presidencia.bibliotecadigital.gencat.cat/bitstream/handle/20.500.14623/2038/PaperClip-18_Marc%20Sanjaume%28web%29.pdf). *Institut d'Estudis de l'Autogovern*, col·lecció Paper Clip, 18.
+
 1. Sanjaume-Calvet, M. (2025). ["De la Revolució tranquil·la al referèndum: transformació cultural i hegemonia sobiranista al Quebec"](https://raco.cat/index.php/Eines/article/view/980000001964). *Eines*, 54, 52–60.
 
 1. Vallbé, J.-J., Cetrà, D., & Sanjaume-Calvet, M. (2025). ["Tribunal Constitucional i poder central: una anàlisi empírica"](https://presidencia.gencat.cat/ca/ambits_d_actuacio/desenvolupament_autogovern/institut-destudis-autogovern/publicacions/cataleg-de-publicacions/pc-15). *Institut d'Estudis de l'Autogovern*, col·lecció Paper Clip, 15.
