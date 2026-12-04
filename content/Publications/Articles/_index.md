@@ -14,9 +14,9 @@ header:
 
 1. Tipaldou, S., Ungureanu, C., & Sanjaume-Calvet, M. (2026). ["Dark shades of green: the interplay between the far-right and centre-right environmental Politics in Southern Europe"](https://doi.org/10.1080/09644016.2026.2759572). *Environmental Politics*, 1–30. https://doi.org/10.1080/09644016.2026.2759572 [PDF](https://msanjaume.netlify.app/uploads/Dark_2026.pdf)
 
-1. Daniels, L.-A., & Sanjaume-Calvet, M. (2026). ["Europeanisation under Fire: Minority Rights and the Limits of EU Norm Diffusion in Wartime Ukraine"](https://journals.sagepub.com/doi/abs/10.1177/14651165261446545). *European Union Politics*, 1–22. https://doi.org/10.1177/14651165261446545
+1. Daniels, L.-A., & Sanjaume-Calvet, M. (2026). ["Europeanisation under Fire: Minority Rights and the Limits of EU Norm Diffusion in Wartime Ukraine"](https://journals.sagepub.com/doi/abs/10.1177/14651165261446545). *European Union Politics*, 1–22. https://doi.org/10.1177/14651165261446545 [PDF](https://msanjaume.netlify.app/uploads/Europeanisation_2026.pdf)
 
-1. Torres, P., & Sanjaume-Calvet, M. (2026). ["Claiming the Isle? Islandness and Territorial Demands"](https://onlinelibrary.wiley.com/doi/10.1111/nana.70080). *Nations and Nationalism*, 1–13. https://doi.org/10.1111/nana.70080
+1. Torres, P., & Sanjaume-Calvet, M. (2026). ["Claiming the Isle? Islandness and Territorial Demands"](https://onlinelibrary.wiley.com/doi/10.1111/nana.70080). *Nations and Nationalism*, 32, 1083–1095. https://doi.org/10.1111/nana.70080 [PDF](https://msanjaume.netlify.app/uploads/Claiming_2026.pdf)
 
 1. Vallbé, J.-J., Cetrà, D., & Sanjaume-Calvet, M. (2025). ["Judicial review and territorial conflicts: Evidence from Spain"](https://www.cambridge.org/core/journals/european-journal-of-political-research/article/judicial-review-and-territorial-conflicts-evidence-from-spain/49DF4341FD7F54B036E3B75BC0A5BBC5). *European Journal of Political Research*, 1–32. https://doi.org/10.1017/S1475676525100455 [PDF](https://msanjaume.netlify.app/uploads/Judicial_2025.pdf)
 
