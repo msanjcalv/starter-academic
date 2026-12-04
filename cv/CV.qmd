@@ -508,16 +508,19 @@ format:
 ### PhD Supervision
 
 <ul class="cv-bullets">
+<li><strong>Pau Torres</strong> (2022–2026; <em>defended May 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
 <li><strong>Shahal Khoso</strong> (2021–2026; <em>defended October 2026</em>) — <em>"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"</em>, UPF (Pakistan Government PhD Scholarship).</li>
-<li><strong>Pau Torres Menéndez</strong> (2022–2026; <em>defended 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
 <li><strong>Marcel Birulés</strong> (2026–present, <em>in progress</em>) — <em>"Democracy Under Constraint: democratic legitimacy, ecological crisis and the authoritarian temptation"</em>, UPF.</li>
-<li><strong>Matteo Giuliani Pedraza</strong> (2023–present, <em>in progress</em>) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
+<li><strong>Matteo Giuliani</strong> (2023–present, <em>in progress</em>) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
 <li><strong>Parnian Jowkar</strong> (2023–present, <em>in progress</em>) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
 </ul>
 
-### MA Thesis Supervision (16 supervised theses)
+### MA Thesis Supervision (19 supervised theses)
 
 <ul class="cv-bullets">
+<li><strong>Humberto Azpurua</strong> (2026, UPF) — <em>"From Congress to Assembly: Institutional Design Deficiencies Enabling Executive Dominance in Venezuela."</em></li>
+<li><strong>Kamilla Kibirov</strong> (2026, UPF) — <em>"Talking the Talk: Normative Power Europe and the Uyghur Human Rights Violations in Xinjiang, in the Face of Chinese Economic Dependence."</em></li>
+<li><strong>Pol Serra</strong> (2026, UPF) — <em>"Federalism to Save Democracy? The Protective Effect of Power-Sharing Against Democratic Backsliding."</em></li>
 <li><strong>Arnau Mañas</strong> (2024, UPF) — <em>"Taiwan's economic independence: The importance of the trade triangle between China, Taiwan and the United States."</em></li>
 <li><strong>Parnian Jowkar</strong> (2023, UPF) — <em>"Malibu Surfers &amp; Economic Justice. A Rawlsian Examination of the Universal Basic Income and Reciprocity Argument."</em></li>
 <li><strong>Joana Pena</strong> (2023, UPF) — <em>"Languages Within Liberal Democracies: Can Coercive Measures to Protect Minority Languages Be Considered Fair?"</em></li>

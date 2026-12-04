@@ -12,17 +12,20 @@ header:
 
 ### Tesis defensades
 
+* **Pau Torres** (2022–2026; defensada el maig de 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (beca Joan Oró, Generalitat de Catalunya).
 * **Shahal Khoso** (2021–2026; defensada l'octubre de 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (beca doctoral del Govern del Pakistan).
-* **Pau Torres Menéndez** (2022–2026; defensada el 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (beca Joan Oró, Generalitat de Catalunya).
 
 ### En curs
 
 * **Marcel Birulés** (2026–actualitat) — *"Democracy Under Constraint: democratic legitimacy, ecological crisis and the authoritarian temptation"*, Universitat Pompeu Fabra.
-* **Matteo Giuliani Pedraza** (2023–actualitat) — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (beca FPI, Govern d'Espanya; codirecció amb Jean-Baptiste Harguindéguy).
+* **Matteo Giuliani** (2023–actualitat) — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (beca FPI, Govern d'Espanya; codirecció amb Jean-Baptiste Harguindéguy).
 * **Parnian Jowkar** (2023–actualitat) — *"Farming to the Future: Intergenerational Justice in Agriculture"*, Universitat Pompeu Fabra.
 
 ## Direcció de treballs de final de màster
 
+* **Humberto Azpurua** (2026) — *"From Congress to Assembly: Institutional Design Deficiencies Enabling Executive Dominance in Venezuela"*, Universitat Pompeu Fabra.
+* **Kamilla Kibirov** (2026) — *"Talking the Talk: Normative Power Europe and the Uyghur Human Rights Violations in Xinjiang, in the Face of Chinese Economic Dependence"*, Universitat Pompeu Fabra.
+* **Pol Serra** (2026) — *"Federalism to Save Democracy? The Protective Effect of Power-Sharing Against Democratic Backsliding"*, Universitat Pompeu Fabra.
 * **Arnau Mañas** (2024) — *"Taiwan's economic independence: The importance of the trade triangle between China, Taiwan and the United States"*, Universitat Pompeu Fabra.
 * **Parnian Jowkar** (2023) — *"Malibu Surfers & Economic Justice. A Rawlsian Examination of the Universal Basic Income and Reciprocity Argument"*, Universitat Pompeu Fabra.
 * **Joana Pena** (2023) — *"Languages Within Liberal Democracies: Can Coercive Measures to Protect Minority Languages Be Considered Fair?"*, Universitat Pompeu Fabra.
