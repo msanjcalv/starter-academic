@@ -1,10 +1,16 @@
-// Academic Editorial & UPF Institutional Styling (softened Pantone 186 -> #B84A5B)
+// Academic Editorial & UPF Institutional Styling
+// Palette:
+//   Light — Primary: #8B1E3F (hover #6E1631) | Secondary Slate: #4A5568 | Warm Ochre Accent: #B68B22
+//           Canvas: #F9F9FB | Alt Surface: #F1F3F6 | Card: #FFFFFF | Ink: #1F2937 | Border: #E2E5EC
+//   Dark  — Primary: #F08CA0 (hover #F7B2C0) | Secondary Slate: #94A3B8 | Warm Ochre Accent: #D9B45A
+//           Canvas: #0F172A | Surface/Card: #1E293B | Ink: #E2E8F0 | Border: #334155
 
 // ---- Navbar ----
 .navbar {
-  border-top: 3px solid #b84a5b;
-  border-bottom: 1px solid #e7e7ed;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  background-color: #f9f9fb !important;
+  border-top: 3px solid #8b1e3f;
+  border-bottom: 1px solid #e2e5ec;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
 }
 
 .navbar .navbar-brand {
@@ -17,16 +23,29 @@
 .navbar .navbar-nav .nav-link {
   font-size: 0.92rem;
   letter-spacing: 0.01em;
+  color: #4a5568;
 }
 
 .navbar .navbar-nav .nav-link:hover,
-.navbar .navbar-nav .nav-link:focus {
-  color: #b84a5b;
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link.active {
+  color: #8b1e3f;
 }
 
 .dark .navbar {
-  border-top: 3px solid #b84a5b;
-  border-bottom: 1px solid #2f323b;
+  background-color: #0f172a !important;
+  border-top: 3px solid #f08ca0;
+  border-bottom: 1px solid #334155;
+}
+
+.dark .navbar .navbar-nav .nav-link {
+  color: #cbd5e1;
+}
+
+.dark .navbar .navbar-nav .nav-link:hover,
+.dark .navbar .navbar-nav .nav-link:focus,
+.dark .navbar .navbar-nav .nav-link.active {
+  color: #f08ca0;
 }
 
 // ---- Typography & Reading Rhythm ----
@@ -45,7 +64,13 @@ body {
 }
 
 body:not(.dark) {
-  color: #363733;
+  background-color: #f9f9fb;
+  color: #1f2937;
+}
+
+body.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
 }
 
 h1, h2, h3, h4 {
@@ -55,12 +80,12 @@ h1, h2, h3, h4 {
   word-break: normal;
 }
 
-// Section & page headings in softened UPF red
+// Section & page headings in deep institutional burgundy
 .section-heading h1,
 .wg-about h1,
 .universal-wrapper h1,
 .article-container h1 {
-  color: #b84a5b;
+  color: #8b1e3f;
   font-weight: 600;
   font-size: 1.85rem;
   line-height: 1.2;
@@ -70,20 +95,20 @@ h1, h2, h3, h4 {
 .dark .wg-about h1,
 .dark .universal-wrapper h1,
 .dark .article-container h1 {
-  color: #df8290;
+  color: #f08ca0;
 }
 
 .section-subheading {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.15rem;
   font-weight: 600;
-  color: #2b2c29;
+  color: #1f2937;
   margin-top: 1.25rem;
   margin-bottom: 0.65rem;
 }
 
 .dark .section-subheading {
-  color: #f1f1f1;
+  color: #f1f5f9;
 }
 
 // ---- Links ----
@@ -107,16 +132,16 @@ a:focus {
 
 .wg-about .article-style a {
   text-decoration: underline;
-  text-decoration-color: rgba(184, 74, 91, 0.4);
+  text-decoration-color: rgba(139, 30, 63, 0.38);
   text-underline-offset: 2px;
 }
 
 .wg-about .article-style a:hover {
-  text-decoration-color: #943746;
+  text-decoration-color: #6e1631;
 }
 
 .dark .wg-about .article-style a {
-  text-decoration-color: rgba(223, 130, 144, 0.45);
+  text-decoration-color: rgba(240, 140, 160, 0.48);
 }
 
 // ---- Profile / Avatar & Social Icons ----
@@ -125,12 +150,13 @@ a:focus {
   height: 210px;
   border-radius: 50% !important;
   object-fit: cover;
-  border: 1px solid #e7e7ed;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  border: 2px solid #e2e5ec;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
 }
 
 .dark .avatar {
-  border-color: #2f323b;
+  border-color: #334155;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
 }
 
 .portrait-title h2 {
@@ -139,18 +165,18 @@ a:focus {
   font-size: 1.55rem;
   margin-top: 1rem;
   margin-bottom: 0.35rem;
-  color: #222320;
+  color: #1f2937;
 }
 
 .dark .portrait-title h2 {
-  color: #ffffff;
+  color: #f8fafc;
 }
 
 .portrait-title h3 {
   font-family: "Source Sans 3", sans-serif;
   font-size: 0.85rem;
   font-weight: 400;
-  color: #5c5e58;
+  color: #4a5568;
   line-height: 1.45;
 }
 
@@ -161,9 +187,10 @@ a:focus {
 }
 
 .dark .portrait-title h3 {
-  color: rgba(255, 255, 255, 0.68);
+  color: #94a3b8;
 }
 
+// 3 rows x 3 icons grid on the front page
 ul.network-icon {
   display: inline-grid !important;
   grid-template-columns: repeat(3, 2.25rem);
@@ -182,8 +209,23 @@ ul.network-icon .big-icon {
   font-size: 1.35rem;
 }
 
-ul.network-icon a:hover {
+ul.network-icon a {
+  color: #4a5568;
+}
+
+ul.network-icon a:hover,
+ul.network-icon a:focus {
+  color: #8b1e3f;
   text-decoration: none;
+}
+
+.dark ul.network-icon a {
+  color: #94a3b8;
+}
+
+.dark ul.network-icon a:hover,
+.dark ul.network-icon a:focus {
+  color: #f08ca0;
 }
 
 // Official Bluesky butterfly icon (Font Awesome 5.14 predates Bluesky)
@@ -203,14 +245,14 @@ ul.network-icon a:hover {
   mask-size: contain;
 }
 
-// ---- Academic Lists, Year Dividers & PDF Badges ----
+// ---- Academic Lists, Year Dividers & Action Buttons ----
 .article-style h2,
 .article-style h3,
 .wg-custom h3 {
   font-family: "Source Serif 4", Georgia, serif;
   font-weight: 600;
-  color: #2b2c29;
-  border-bottom: 1px solid #e7e7ed;
+  color: #1f2937;
+  border-bottom: 1px solid #e2e5ec;
   padding-bottom: 0.3rem;
   margin-top: 2rem;
   margin-bottom: 1rem;
@@ -218,18 +260,18 @@ ul.network-icon a:hover {
 
 .article-style h3 {
   font-size: 1.2rem;
-  color: #b84a5b;
+  color: #8b1e3f;
 }
 
 .dark .article-style h2,
 .dark .article-style h3,
 .dark .wg-custom h3 {
-  color: #f1f1f1;
-  border-bottom-color: #2f323b;
+  color: #f1f5f9;
+  border-bottom-color: #334155;
 }
 
 .dark .article-style h3 {
-  color: #df8290;
+  color: #f08ca0;
 }
 
 // Clean scholarly publication & item lists
@@ -242,7 +284,7 @@ ul.network-icon a:hover {
 .article-style ul li,
 #recentpublications ul li {
   padding: 0.65rem 0;
-  border-bottom: 1px solid #ececef;
+  border-bottom: 1px solid #e6e8ef;
   line-height: 1.62;
 }
 
@@ -253,106 +295,12 @@ ul.network-icon a:hover {
 
 .dark .article-style ul li,
 .dark #recentpublications ul li {
-  border-bottom-color: #2c2f38;
+  border-bottom-color: #273549;
 }
 
-// ---- Bio Interests & Education (hidden when empty) ----
+// ---- Bio Interests & Education (hidden) ----
 .wg-about .col-lg-8 > .row {
   display: none;
-}
-
-.dark .wg-about .col-lg-8 > .row {
-  border-top-color: #2f323b;
-}
-
-.wg-about .section-subheading {
-  margin-top: 0;
-  margin-bottom: 0.75rem;
-  font-size: 1.18rem;
-  font-weight: 600;
-  color: #222320;
-}
-
-.dark .wg-about .section-subheading {
-  color: #f1f1f1;
-}
-
-.wg-about ul.ul-interests {
-  list-style: disc;
-  padding-left: 1.25rem;
-}
-
-.wg-about ul.ul-interests li {
-  font-size: 0.96rem;
-  line-height: 1.55;
-  padding: 0.24rem 0;
-  border-bottom: none;
-}
-
-.wg-about ul.ul-interests li::marker {
-  color: #b84a5b;
-}
-
-.dark .wg-about ul.ul-interests li::marker {
-  color: #df8290;
-}
-
-.wg-about ul.ul-edu {
-  list-style: none;
-  margin-left: 1.75rem;
-  padding-left: 0;
-}
-
-.wg-about ul.ul-edu li {
-  position: relative;
-  padding: 0 0 0.7rem 0;
-  border-bottom: none;
-}
-
-.wg-about ul.ul-edu li:last-child {
-  padding-bottom: 0;
-}
-
-.wg-about ul.ul-edu li .fa-li {
-  left: -1.85rem;
-  width: 1.5rem;
-  top: 0.25rem;
-  font-size: 0.92rem;
-  color: #b84a5b;
-  line-height: 1.2;
-}
-
-.dark .wg-about ul.ul-edu li .fa-li {
-  color: #df8290;
-}
-
-.wg-about ul.ul-edu li .description p.course {
-  font-size: 0.96rem;
-  font-weight: 600;
-  line-height: 1.42;
-  color: #2b2c29;
-  margin: 0;
-}
-
-.wg-about ul.ul-edu li .description p.institution {
-  font-size: 0.86rem;
-  line-height: 1.45;
-  color: #5c5e58;
-  margin: 0.12rem 0 0;
-}
-
-.dark .wg-about ul.ul-edu li .description p.course {
-  color: #f1f1f1;
-}
-
-.dark .wg-about ul.ul-edu li .description p.institution {
-  color: rgba(255, 255, 255, 0.68);
-}
-
-@media (max-width: 767.98px) {
-  .wg-about .col-lg-8 > .row .col-md-7 {
-    margin-top: 1.35rem;
-  }
 }
 
 // ---- Publications Category Panel & Reverse-Enumerated Lists ----
@@ -370,10 +318,10 @@ ul.network-icon a:hover {
   flex-direction: column;
   padding: 1.25rem 1.35rem 1.35rem;
   background-color: #ffffff;
-  border: 1px solid #e7e7ed;
-  border-top: 3px solid #b84a5b;
+  border: 1px solid #e2e5ec;
+  border-top: 3px solid #8b1e3f;
   border-radius: 6px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
   color: inherit;
   text-decoration: none !important;
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
@@ -382,9 +330,9 @@ ul.network-icon a:hover {
 .pub-category-card:hover,
 .pub-category-card:focus {
   transform: translateY(-2px);
-  border-color: #d6c2c6;
-  border-top-color: #943746;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+  border-color: #d4b8c0;
+  border-top-color: #b68b22;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
   text-decoration: none !important;
 }
 
@@ -402,8 +350,8 @@ ul.network-icon a:hover {
   width: 2.1rem;
   height: 2.1rem;
   border-radius: 5px;
-  background-color: rgba(184, 74, 91, 0.09);
-  color: #b84a5b;
+  background-color: rgba(139, 30, 63, 0.08);
+  color: #8b1e3f;
   font-size: 0.95rem;
 }
 
@@ -411,8 +359,9 @@ ul.network-icon a:hover {
   display: inline-block;
   padding: 0.12rem 0.55rem;
   border-radius: 999px;
-  background-color: #f4f4f6;
-  color: #5c5e58;
+  background-color: rgba(182, 139, 34, 0.12);
+  color: #6b5314;
+  border: 1px solid rgba(182, 139, 34, 0.25);
   font-size: 0.78rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -422,7 +371,7 @@ ul.network-icon a:hover {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.2rem;
   font-weight: 600;
-  color: #222320;
+  color: #1f2937;
   margin: 0 0 0.35rem;
   line-height: 1.3;
   transition: color 0.15s ease;
@@ -430,13 +379,13 @@ ul.network-icon a:hover {
 
 .pub-category-card:hover .pub-category-title,
 .pub-category-card:focus .pub-category-title {
-  color: #b84a5b;
+  color: #8b1e3f;
 }
 
 .pub-category-desc {
   font-size: 0.86rem;
   line-height: 1.5;
-  color: #5c5e58;
+  color: #4a5568;
   margin: 0 0 0.9rem;
   flex-grow: 1;
 }
@@ -444,53 +393,60 @@ ul.network-icon a:hover {
 .pub-category-arrow {
   align-self: flex-end;
   font-size: 0.95rem;
-  color: #b84a5b;
-  transition: transform 0.16s ease;
+  color: #8b1e3f;
+  transition: transform 0.16s ease, color 0.16s ease;
 }
 
 .pub-category-card:hover .pub-category-arrow,
 .pub-category-card:focus .pub-category-arrow {
   transform: translateX(3px);
+  color: #b68b22;
 }
 
 .dark .pub-category-card {
-  background-color: #23252b;
-  border-color: #2f323b;
-  border-top-color: #df8290;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  background-color: #1e293b;
+  border-color: #334155;
+  border-top-color: #f08ca0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
 }
 
 .dark .pub-category-card:hover,
 .dark .pub-category-card:focus {
-  border-color: #4a4d59;
-  border-top-color: #eba2ad;
+  border-color: #475569;
+  border-top-color: #d9b45a;
 }
 
 .dark .pub-category-icon {
-  background-color: rgba(223, 130, 144, 0.14);
-  color: #df8290;
+  background-color: rgba(240, 140, 160, 0.14);
+  color: #f08ca0;
 }
 
 .dark .pub-category-count {
-  background-color: #2f323b;
-  color: rgba(255, 255, 255, 0.72);
+  background-color: rgba(217, 180, 90, 0.15);
+  color: #e6cb82;
+  border-color: rgba(217, 180, 90, 0.3);
 }
 
 .dark .pub-category-title {
-  color: #f1f1f1;
+  color: #f1f5f9;
 }
 
 .dark .pub-category-card:hover .pub-category-title,
 .dark .pub-category-card:focus .pub-category-title {
-  color: #df8290;
+  color: #f08ca0;
 }
 
 .dark .pub-category-desc {
-  color: rgba(255, 255, 255, 0.68);
+  color: #94a3b8;
 }
 
 .dark .pub-category-arrow {
-  color: #df8290;
+  color: #f08ca0;
+}
+
+.dark .pub-category-card:hover .pub-category-arrow,
+.dark .pub-category-card:focus .pub-category-arrow {
+  color: #d9b45a;
 }
 
 // Horizontal category switcher bar on each publication category page
@@ -501,8 +457,8 @@ ul.network-icon a:hover {
   padding: 0.55rem;
   margin-top: 0.25rem;
   margin-bottom: 1.75rem;
-  background-color: #f7f7f8;
-  border: 1px solid #e7e7ed;
+  background-color: #f1f3f6;
+  border: 1px solid #e2e5ec;
   border-radius: 6px;
 }
 
@@ -515,7 +471,7 @@ ul.network-icon a:hover {
   border: 1px solid transparent;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #363733;
+  color: #4a5568;
   text-decoration: none !important;
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
@@ -523,8 +479,8 @@ ul.network-icon a:hover {
 .pub-category-tab:hover,
 .pub-category-tab:focus {
   background-color: #ffffff;
-  border-color: #dfcfd2;
-  color: #b84a5b;
+  border-color: #d4b8c0;
+  color: #8b1e3f;
   text-decoration: none !important;
 }
 
@@ -532,17 +488,17 @@ ul.network-icon a:hover {
   display: inline-block;
   padding: 0.02rem 0.42rem;
   border-radius: 999px;
-  background-color: rgba(0, 0, 0, 0.06);
+  background-color: rgba(74, 85, 104, 0.1);
   font-size: 0.74rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: #5c5e58;
+  color: #4a5568;
 }
 
 .pub-category-tab.is-active {
-  background-color: #b84a5b;
+  background-color: #8b1e3f;
   color: #ffffff;
-  border-color: #b84a5b;
+  border-color: #8b1e3f;
 }
 
 .pub-category-tab.is-active .pub-tab-count {
@@ -551,35 +507,35 @@ ul.network-icon a:hover {
 }
 
 .dark .pub-category-nav {
-  background-color: #23252b;
-  border-color: #2f323b;
+  background-color: #1e293b;
+  border-color: #334155;
 }
 
 .dark .pub-category-tab {
-  color: rgba(255, 255, 255, 0.82);
+  color: #cbd5e1;
 }
 
 .dark .pub-category-tab:hover,
 .dark .pub-category-tab:focus {
-  background-color: #2c2f38;
-  border-color: #464956;
-  color: #df8290;
+  background-color: #0f172a;
+  border-color: #475569;
+  color: #f08ca0;
 }
 
 .dark .pub-tab-count {
-  background-color: rgba(255, 255, 255, 0.09);
-  color: rgba(255, 255, 255, 0.7);
+  background-color: rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
 }
 
 .dark .pub-category-tab.is-active {
-  background-color: #df8290;
-  color: #1a1b1f;
-  border-color: #df8290;
+  background-color: #f08ca0;
+  color: #0f172a;
+  border-color: #f08ca0;
 }
 
 .dark .pub-category-tab.is-active .pub-tab-count {
-  background-color: rgba(26, 27, 31, 0.18);
-  color: #1a1b1f;
+  background-color: rgba(15, 23, 42, 0.18);
+  color: #0f172a;
 }
 
 // Reverse-enumerated publication lists
@@ -595,7 +551,7 @@ ul.network-icon a:hover {
   counter-increment: pub-item -1;
   position: relative;
   padding: 0.75rem 0 0.75rem 2.75rem;
-  border-bottom: 1px solid #ececef;
+  border-bottom: 1px solid #e6e8ef;
   line-height: 1.62;
 }
 
@@ -620,79 +576,115 @@ ul.network-icon a:hover {
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   font-size: 0.92rem;
-  color: #b84a5b;
+  color: #8b1e3f;
 }
 
 .dark .pub-numbered ul > li,
 .dark .pub-numbered ol > li {
-  border-bottom-color: #2c2f38;
+  border-bottom-color: #273549;
 }
 
 .dark .pub-numbered ul > li::before,
 .dark .pub-numbered ol > li::before {
-  color: #df8290;
+  color: #f08ca0;
 }
 
-// Academic outline badge for trailing [PDF] download links (excludes report/article title links)
+// ---- Publication Action Buttons ----
+// Primary action (PDF): solid deep burgundy fill for clear visual hierarchy
 a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"],
 a ~ a[href^="/uploads/"][href$=".pdf"],
 a.pdf-badge {
   display: inline-block;
-  margin-left: 0.4rem;
-  padding: 0.08rem 0.5rem;
-  font-size: 0.78rem;
+  margin-left: 0.45rem;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #b84a5b;
-  border: 1px solid #b84a5b;
+  background-color: #8b1e3f;
+  color: #ffffff !important;
+  border: 1px solid #8b1e3f;
   border-radius: 3px;
   text-decoration: none !important;
   vertical-align: 1px;
   line-height: 1.45;
+  box-shadow: 0 1px 2px rgba(139, 30, 63, 0.18);
 }
 
 a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"]:hover,
 a ~ a[href^="/uploads/"][href$=".pdf"]:hover,
 a.pdf-badge:hover {
-  background-color: #b84a5b;
-  color: #ffffff;
+  background-color: #6e1631;
+  border-color: #6e1631;
+  color: #ffffff !important;
 }
 
 .dark a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"],
 .dark a ~ a[href^="/uploads/"][href$=".pdf"],
 .dark a.pdf-badge {
-  color: #df8290;
-  border-color: #df8290;
+  background-color: #f08ca0;
+  color: #0f172a !important;
+  border-color: #f08ca0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 .dark a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"]:hover,
 .dark a ~ a[href^="/uploads/"][href$=".pdf"]:hover,
 .dark a.pdf-badge:hover {
-  background-color: #df8290;
-  color: #1a1b1f;
+  background-color: #f7b2c0;
+  border-color: #f7b2c0;
+  color: #0f172a !important;
+}
+
+// Secondary action buttons (Cite, DOI, etc.): refined slate outline style
+.btn-links .btn-outline-primary,
+.btn-outline-primary {
+  color: #4a5568;
+  border-color: #cbd5e1;
+  background-color: transparent;
+}
+
+.btn-links .btn-outline-primary:hover,
+.btn-outline-primary:hover {
+  color: #8b1e3f;
+  border-color: #8b1e3f;
+  background-color: rgba(139, 30, 63, 0.06);
+}
+
+.dark .btn-links .btn-outline-primary,
+.dark .btn-outline-primary {
+  color: #cbd5e1;
+  border-color: #475569;
+  background-color: transparent;
+}
+
+.dark .btn-links .btn-outline-primary:hover,
+.dark .btn-outline-primary:hover {
+  color: #f08ca0;
+  border-color: #f08ca0;
+  background-color: rgba(240, 140, 160, 0.1);
 }
 
 // ---- Contact Map & Footer ----
 .wg-contact iframe {
-  border: 1px solid #e2e2e6 !important;
+  border: 1px solid #e2e5ec !important;
   border-radius: 6px;
 }
 
 .dark .wg-contact iframe {
-  border-color: #2f323b !important;
+  border-color: #334155 !important;
 }
 
 .site-footer {
-  border-top: 1px solid #e7e7ed;
+  border-top: 1px solid #e2e5ec;
   padding-top: 1.5rem;
   font-size: 0.85rem;
-  color: #6b6d67;
+  color: #4a5568;
 }
 
 .dark .site-footer {
-  border-top-color: #2f323b;
-  color: rgba(255, 255, 255, 0.6);
+  border-top-color: #334155;
+  color: #94a3b8;
 }
 
 // Institutional UPF logo in footer (adapts automatically to light/dark mode)

@@ -5,33 +5,33 @@ name = "UPF"
 is_light = true
 light = true
 
-# Primary (Softened UPF red - ~40% calmer tone, WCAG AA readable)
-primary = "#b84a5b"
+# Primary (Deep institutional UPF burgundy — WCAG AAA contrast)
+primary = "#8b1e3f"
 
-# Menu (White institutional header with soft UPF red title & active link)
-menu_primary = "#ffffff"
-menu_text = "#363733"
-menu_text_active = "#b84a5b"
-menu_title = "#b84a5b"
+# Menu (Soft off-white header with anthracite text & burgundy active accent)
+menu_primary = "#f9f9fb"
+menu_text = "#1f2937"
+menu_text_active = "#8b1e3f"
+menu_title = "#8b1e3f"
 
-# Links (Clean scholarly style: no noisy underlines everywhere, subtle underline on hover/prose)
-link = "#b84a5b"
-link_hover = "#943746"
+# Links (Clean scholarly style: subtle underline on hover & prose)
+link = "#8b1e3f"
+link_hover = "#6e1631"
 link_decoration = "none"
 
-# Home sections (Pure white & crisp UPF neutral light gray)
-background = "#ffffff"
-home_section_odd = "#ffffff"
-home_section_even = "#f7f7f8"
+# Home sections (Softened off-white & cool light gray to reduce eye strain)
+background = "#f9f9fb"
+home_section_odd = "#f9f9fb"
+home_section_even = "#f1f3f6"
 
 [dark]
-  primary = "#df8290"
-  link = "#df8290"
-  link_hover = "#eba2ad"
-  background = "#1a1b1f"
-  home_section_odd = "#1a1b1f"
-  home_section_even = "#23252b"
-  menu_primary = "#1a1b1f"
-  menu_text = "#f1f1f1"
-  menu_text_active = "#df8290"
-  menu_title = "#df8290"
+  primary = "#f08ca0"
+  link = "#f08ca0"
+  link_hover = "#f7b2c0"
+  background = "#0f172a"
+  home_section_odd = "#0f172a"
+  home_section_even = "#1e293b"
+  menu_primary = "#0f172a"
+  menu_text = "#e2e8f0"
+  menu_text_active = "#f08ca0"
+  menu_title = "#f08ca0"
