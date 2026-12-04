@@ -49,9 +49,6 @@ languages:
         url: /Outreach/
         weight: 70
         identifier: "Outreach"
-      - name: Contact
-        url: '#contact'
-        weight: 80
 
   ca:
     languageName: Català
@@ -88,9 +85,6 @@ languages:
         url: /Outreach/
         weight: 70
         identifier: "Outreach"
-      - name: Contacte
-        url: '#contact'
-        weight: 80
 
 
 hasCJKLanguage: false

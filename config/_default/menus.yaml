@@ -34,6 +34,3 @@ main:
     url: /Outreach/
     weight: 70
     identifier: "Outreach"
-  - name: Contact
-    url: '#contact'
-    weight: 80

@@ -5,18 +5,18 @@ name = "UPF"
 is_light = true
 light = true
 
-# Primary (Deep institutional UPF burgundy — WCAG AAA contrast)
-primary = "#8b1e3f"
+# Primary (Warm institutional UPF corporate red — Pantone 186 family, WCAG AA+)
+primary = "#b02a37"
 
-# Menu (Soft off-white header with anthracite text & burgundy active accent)
+# Menu (Soft off-white header with anthracite text & warm UPF red active accent)
 menu_primary = "#f9f9fb"
 menu_text = "#1f2937"
-menu_text_active = "#8b1e3f"
-menu_title = "#8b1e3f"
+menu_text_active = "#b02a37"
+menu_title = "#b02a37"
 
 # Links (Clean scholarly style: subtle underline on hover & prose)
-link = "#8b1e3f"
-link_hover = "#6e1631"
+link = "#b02a37"
+link_hover = "#8d1f2a"
 link_decoration = "none"
 
 # Home sections (Softened off-white & cool light gray to reduce eye strain)
@@ -25,13 +25,13 @@ home_section_odd = "#f9f9fb"
 home_section_even = "#f1f3f6"
 
 [dark]
-  primary = "#f08ca0"
-  link = "#f08ca0"
-  link_hover = "#f7b2c0"
+  primary = "#f0808a"
+  link = "#f0808a"
+  link_hover = "#f7a3ab"
   background = "#0f172a"
   home_section_odd = "#0f172a"
   home_section_even = "#1e293b"
   menu_primary = "#0f172a"
   menu_text = "#e2e8f0"
-  menu_text_active = "#f08ca0"
-  menu_title = "#f08ca0"
+  menu_text_active = "#f0808a"
+  menu_title = "#f0808a"
