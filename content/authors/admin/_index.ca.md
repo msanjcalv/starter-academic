@@ -16,7 +16,7 @@ organizations:
 # Short bio (displayed in user profile at end of posts)
 bio: Professor Agregat de Ciència Política a la Universitat Pompeu Fabra, Barcelona.
 
-# Social/Academic Networking (3 rows × 3 icons)
+# Social/Academic Networking (single line)
 social:
 - icon: envelope
   icon_pack: fas
@@ -30,12 +30,6 @@ social:
 - icon: orcid
   icon_pack: fab
   link: https://orcid.org/0000-0001-8723-1618
-- icon: researchgate
-  icon_pack: fab
-  link: https://www.researchgate.net/profile/Marc-Sanjaume-Calvet
-- icon: github
-  icon_pack: fab
-  link: https://github.com/msanjcalv
 - icon: bluesky
   icon_pack: custom
   link: https://bsky.app/profile/msanjaume.bsky.social

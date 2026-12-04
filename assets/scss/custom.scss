@@ -162,9 +162,9 @@ a:focus {
 .portrait-title h2 {
   font-family: "Source Serif 4", Georgia, serif;
   font-weight: 600;
-  font-size: 1.55rem;
+  font-size: 1.75rem;
   margin-top: 1rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
   color: #1f2937;
 }
 
@@ -174,13 +174,13 @@ a:focus {
 
 .portrait-title h3 {
   font-family: "Source Sans 3", sans-serif;
-  font-size: 0.85rem;
+  font-size: 0.98rem;
   font-weight: 400;
   color: #4a5568;
   line-height: 1.45;
 }
 
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
   .portrait-title h3:first-of-type {
     white-space: nowrap;
   }
@@ -190,14 +190,14 @@ a:focus {
   color: #94a3b8;
 }
 
-// 3 rows x 3 icons grid on the front page
+// Single-line social icons row on the front page
 ul.network-icon {
-  display: inline-grid !important;
-  grid-template-columns: repeat(3, 2.25rem);
-  justify-items: center;
+  display: inline-flex !important;
+  flex-wrap: nowrap;
+  justify-content: center;
   align-items: center;
-  gap: 0.5rem 0.65rem;
-  margin-top: 1.15rem;
+  gap: 0.72rem;
+  margin-top: 1.25rem;
   padding-left: 0;
 }
 
@@ -206,7 +206,7 @@ ul.network-icon li {
 }
 
 ul.network-icon .big-icon {
-  font-size: 1.35rem;
+  font-size: 1.65rem;
 }
 
 ul.network-icon a {
