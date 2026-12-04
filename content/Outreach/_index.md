@@ -11,6 +11,7 @@ header:
 ### Academic Blogs
 
 * When Europe means unity, not pluralism: rethinking conditionality in Ukraine (28/08/2025) — [The Loop (ECPR)](https://theloop.ecpr.eu/when-europe-means-unity-not-pluralism-rethinking-conditionality-in-ukraine/)
+* Statehood, referendums, and the plebiscitarian myth (23/05/2025) — [The Loop (ECPR)](https://theloop.ecpr.eu/statehood-referendums-and-the-plebiscitarian-myth/)
 * ¿Qué hace que un Estado autorice (o no) un referéndum de independencia? (13/04/2025) — [The Conversation](https://theconversation.com/que-hace-que-un-estado-autorice-o-no-un-referendum-de-independencia-253986)
 * Climate change denialism and the crisis of the centre in Spain (12/11/2024) — [The Loop (ECPR)](https://theloop.ecpr.eu/in-spanish-politics-climate-denial-is-not-only-a-trait-of-the-far-right-its-a-crisis-of-the-centre/)
 * Protecting Territorial Minorities: Defensive Federalism (19/02/2024) — [Justice Everywhere](https://justice-everywhere.org/general/protecting-territorial-minorities-defensive-federalism/)
@@ -22,6 +23,9 @@ header:
 
 ### Op-eds and Political Commentary
 
+* Els tres de Cardiff pel dret a decidir i una fractura constitucional (14/09/2026) — [Nació Digital](https://naciodigital.cat/internacional/els-tres-de-cardiff-pel-dret-a-decidir-i-una-fractura-constitucional.html)
+* Catalunya Last Call: «Hem de recuperar una etiqueta com la del catalanisme» (interview, 02/08/2026) — [Nació Digital](https://naciodigital.cat/politica/marc-sanjaume-politoleg-hem-de-recuperar-una-etiqueta-com-la-del-catalanisme.html)
+* L'extrema dreta pren posicions per omplir el buit del post-Procés (06/05/2026) — [Ara](https://www.ara.cat/politica/l-extrema-dreta-pren-posicions-omplir-buit-postproces_129_5728074.html)
 * La ira independentista (21/10/2025) — [El Nacional](https://www.elnacional.cat/ca/opinio/ira-independentista-marc-sanjaume_1502233_102.html)
 * La dimensió desconeguda (10/09/2025) — [Ara](https://www.ara.cat/politica/dimensio-coneguda_129_5492420.html)
 * Així reconnecta l'independentisme amb els joves al Quebec (30/08/2025) — [Nació Digital](https://naciodigital.cat/internacional/aixi-reconnecta-lindependentisme-amb-els-joves-al-quebec.html)

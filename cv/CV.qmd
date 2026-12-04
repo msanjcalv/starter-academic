@@ -597,6 +597,7 @@ format:
 ## Selected Conferences & Workshops
 
 <ul class="cv-bullets">
+<li><strong>ECPR Joint Sessions of Workshops</strong> (Innsbruck, April 2026): Workshop Co-Director (with B. Klem): <em>"Self-Determination and Democratic Backsliding: New Directions in the Study of Secession and Minority Protection"</em>.</li>
 <li><strong>CES International Conference of Europeanists</strong> (Lyon, July 2024): "Modelling constitutional politics in diverse federations" (with D. Cetrà); "Why independence referendums?" (with J.-B. Harguindéguy); Panel Chair: <em>"Secession by law? Exploring Agreed and Non-agreed Referendums"</em>.</li>
 <li><strong>Agenda for the Brexit Workshop</strong> (Milano, April 2022): "Brexit and Catalan Secessionism: Lessons from a Distorted Analogy" (with D. Cetrà &amp; N. Franco-Guillén).</li>
 <li><strong>ECPR Joint Sessions</strong> (Online, April 2022): "Brexit and Catalan secessionism: lessons from a distorted analogy."</li>

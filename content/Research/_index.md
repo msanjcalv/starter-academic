@@ -27,3 +27,13 @@ I am a member of the [Social and Political Theory Research Group](https://www.up
 * ***Democracy in the Anthropocene. Can Deliberative Minipublics Influence Political Opinion Formation of the Larger Public?*** (2022–2024)  
   Subvencions a projectes de recerca en l'àmbit de la qualitat democràtica (DEMOC) · Ref. `EXI/100/22/000009`  
   **PI:** Lala Muradova (UPF)
+
+### Open Datasets & Replication Data
+
+* ***Mapping Regionalism and Secessionism: Presenting a New Dataset of EU Regions' Territorial Demands*** (2025)  
+  Jordi Mas, Marc Sanjaume-Calvet & Ivan Serrano — Electoral and comparative dataset covering 374 European regions (EU & UK).  
+  [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/U8Y9NY) (`doi:10.7910/DVN/U8Y9NY`)
+
+* ***Independence Referendums 1950–2020 (Replication Data for "Plebiscitarianism Revisited")*** (2021)  
+  Marc Sanjaume-Calvet — Comparative dataset on independence referendums.  
+  [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QYA9J5) (`doi:10.7910/DVN/QYA9J5`)

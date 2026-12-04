@@ -4,7 +4,7 @@
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 title: Marc Sanjaume-Calvet # Website name
-baseurl: 'https://example.com/' # Website URL
+baseurl: 'https://www.marcsanjaume.cat/' # Website URL
 copyright: '© {year} Marc Sanjaume-Calvet · Universitat Pompeu Fabra'
 
 ############################

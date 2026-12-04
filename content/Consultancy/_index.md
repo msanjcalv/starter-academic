@@ -10,7 +10,7 @@ header:
 
 ### Public Reports and Policy Advisory
 
-* [*Proposal for an EU Regulation Instrument to ensure non-discrimination on grounds of nationality in relation to European citizenship in cases of democratic exercise of the right of self-determination within the EU*](https://msanjaume.netlify.app/uploads/selfdetermination-caucus.pdf) (December 2023) — Caucus for Self-Determination.
+* [*Proposal for an EU Regulation Instrument to ensure non-discrimination on grounds of nationality in relation to European citizenship in cases of democratic exercise of the right of self-determination within the EU*](/uploads/selfdetermination-caucus.pdf) (December 2023) — Caucus for Self-Determination.
 
 * [*Informe sobre l’acord de claredat*](https://acordclaredat.cat/wp-content/uploads/2023/10/Informe_Acorddeclaredat.pdf) (October 2023) — Consell Acadèmic per l'Acord de Claredat.
 
