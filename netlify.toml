@@ -24,3 +24,13 @@
 from = "/"
 to = "/ca"
 status = 302
+
+[[redirects]]
+from = "/uploads/CV.pdf"
+to = "/uploads/CV_Marc_Sanjaume_2026.pdf"
+status = 302
+
+[[redirects]]
+from = "/ca/uploads/resume.pdf"
+to = "/uploads/CV_Marc_Sanjaume_2026.pdf"
+status = 302
