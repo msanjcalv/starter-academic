@@ -8,7 +8,7 @@ header:
   image: ""
 ---
 
-I am a member of the [Social and Political Theory Research Group](https://www.upf.edu/web/sptg) (SPTG) at Universitat Pompeu Fabra.
+I am a member of the [Social and Political Theory Research Group](https://www.upf.edu/web/sptg) (SPTG) at Universitat Pompeu Fabra, as well as POLIS, a research group in social and political philosophy recognized as an SGR-AQU research group.
 
 ### Competitive Research Projects
 
