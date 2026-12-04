@@ -650,7 +650,7 @@ format:
 <p><strong>Academic Blogs:</strong> <em>The Loop</em> (ECPR), <em>The Conversation</em>, <em>Justice Everywhere</em>, <em>Centre on Constitutional Change</em>, <em>Fifty Shades of Federalism</em>, <em>E-International Relations</em>, <em>Agenda Pública</em>.</p>
 <p><strong>Op-Eds &amp; Press:</strong> <em>Diari Ara</em>, <em>Nació Digital</em>, <em>El Nacional</em>, <em>Libération</em>, <em>CTXT</em>, <em>Deia</em>, <em>Libertalia</em>.</p>
 <p><strong>Broadcast Media:</strong> TV3, TVE, France 3, CNN, Radio-Canada, Al Jazeera.</p>
-<p><strong>Podcasts:</strong> <em>Science for Policy</em> ("Scientific expertise in conflict resolution"), <em>L'Europa de Demà</em> (Gerard Miret / Jordi Amat), <em>La Segona Volta</em> (Marc Guinjoan / Toni Rodon).</p>
+<p><strong>Podcasts:</strong> <em>The IR thinker</em> ("Catalonia's Quest for Self-Government Explained", 2026), <em>Science for Policy</em> ("Scientific expertise in conflict resolution"), <em>L'Europa de Demà</em> (Gerard Miret / Jordi Amat), <em>La Segona Volta</em> (Marc Guinjoan / Toni Rodon).</p>
 <p><strong>Former Blogs:</strong> Co-founder and contributor, <em>El Pati Descobert</em> (<em>Diari Ara</em>, <em>Nació Digital</em>; with Marc Guinjoan and Toni Rodon).</p>
 :::
 

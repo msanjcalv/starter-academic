@@ -23,7 +23,7 @@ social:
   link: '/#contact'
 - icon: cv
   icon_pack: ai
-  link: https://www.marcsanjaume.cat/uploads/CV_Marc_Sanjaume_2026.pdf?v=3
+  link: https://www.marcsanjaume.cat/uploads/CV_Marc_Sanjaume_2026.pdf?v=4
 - icon: graduation-cap
   icon_pack: fas
   link: https://scholar.google.es/citations?user=48oozN8AAAAJ&hl=es
