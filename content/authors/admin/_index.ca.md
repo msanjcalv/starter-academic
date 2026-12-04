@@ -16,65 +16,35 @@ organizations:
 # Short bio (displayed in user profile at end of posts)
 bio: Professor Agregat de Ciència Política a la Universitat Pompeu Fabra, Barcelona.
 
-# Interests to show in About widget
-interests:
-- Federalisme i governança multinivell
-- Autodeterminació i secessionisme
-- Conflictes nacionals i ètnics
-- Teoria democràtica i diversitat
-- Justícia social i intergeneracional
-- Ecologia i canvi climàtic
-
-
-# Education to show in About widget
-education:
-  courses:
-  - course: Postgrau d'Analista de Dades
-    institution: Universitat de Barcelona
-    year: 2018
-  - course: Doctorat en Teoria Política
-    institution: Universitat Pompeu Fabra
-    year: 2013
-  - course: Màster en Ciències Polítiques i Socials
-    institution: Universitat Pompeu Fabra
-    year: 2008
-  - course: Llicenciatura en Ciències Polítiques i de l'Administració
-    institution: Universitat Pompeu Fabra
-    year: 2007
-
-
-# Social/Academic Networking
-# For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "/#contact" for contact widget.
+# Social/Academic Networking (3 rows × 3 icons)
 social:
 - icon: envelope
   icon_pack: fas
   link: '/#contact'
-- icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
+- icon: cv
+  icon_pack: ai
+  link: https://msanjaume.netlify.app/uploads/CV.pdf
+- icon: graduation-cap
   icon_pack: fas
   link: https://scholar.google.es/citations?user=48oozN8AAAAJ&hl=es
-- icon: github
+- icon: orcid
   icon_pack: fab
-  link: https://github.com/msanjcalv
+  link: https://orcid.org/0000-0001-8723-1618
 - icon: researchgate
   icon_pack: fab
   link: https://www.researchgate.net/profile/Marc-Sanjaume-Calvet
-- icon: twitter
+- icon: github
   icon_pack: fab
-  link: https://twitter.com/marcsanjaume
+  link: https://github.com/msanjcalv
 - icon: bluesky
   icon_pack: custom
   link: https://bsky.app/profile/msanjaume.bsky.social
 - icon: linkedin
   icon_pack: fab
   link: https://www.linkedin.com/in/marc-sanjaume-calvet-20bba115/
-- icon: orcid
+- icon: twitter
   icon_pack: fab
-  link: https://orcid.org/0000-0001-8723-1618
-- icon: cv
-  icon_pack: ai
-  link: https://msanjaume.netlify.app/uploads/CV.pdf
+  link: https://twitter.com/marcsanjaume
 
   
   

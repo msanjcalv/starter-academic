@@ -510,6 +510,7 @@ format:
 <ul class="cv-bullets">
 <li><strong>Shahal Khoso</strong> (2021–2026; <em>defended October 2026</em>) — <em>"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"</em>, UPF (Pakistan Government PhD Scholarship).</li>
 <li><strong>Pau Torres Menéndez</strong> (2022–2026; <em>defended 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
+<li><strong>Marcel Birulés</strong> (2026–present, <em>in progress</em>) — <em>"Democracy Under Constraint: democratic legitimacy, ecological crisis and the authoritarian temptation"</em>, UPF.</li>
 <li><strong>Matteo Giuliani Pedraza</strong> (2023–present, <em>in progress</em>) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
 <li><strong>Parnian Jowkar</strong> (2023–present, <em>in progress</em>) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
 </ul>

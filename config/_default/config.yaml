@@ -37,6 +37,10 @@ languages:
         url: /Courses/
         weight: 50
         identifier: "Courses"
+      - name: Supervision
+        url: /Supervision/
+        weight: 55
+        identifier: "Supervision"
       - name: Consultancy
         url: /Consultancy/
         weight: 60
@@ -72,6 +76,10 @@ languages:
         url: /Courses/
         weight: 50
         identifier: "Courses"
+      - name: Supervisió
+        url: /Supervision/
+        weight: 55
+        identifier: "Supervision"
       - name: Consultoria
         url: /Consultancy/
         weight: 60

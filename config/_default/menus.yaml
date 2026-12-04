@@ -22,6 +22,10 @@ main:
     url: /Courses/
     weight: 50
     identifier: "Courses"
+  - name: Supervision
+    url: /Supervision/
+    weight: 55
+    identifier: "Supervision"
   - name: Consultancy
     url: /Consultancy/
     weight: 60
