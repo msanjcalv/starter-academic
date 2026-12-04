@@ -97,7 +97,14 @@ a:focus {
   text-underline-offset: 2px;
 }
 
-// Keep subtle underline inside Bio prose for clear affordance
+// Justify Bio prose across both margins & keep subtle link underline
+.wg-about .article-style,
+.wg-about .article-style p,
+.wg-about .col-lg-8 > p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 .wg-about .article-style a {
   text-decoration: underline;
   text-decoration-color: rgba(184, 74, 91, 0.4);
