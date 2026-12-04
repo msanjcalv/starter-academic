@@ -109,10 +109,15 @@ Imparteixo docència de grau, màster i programes internacionals (*Study Abroad*
 
 ## Direcció de tesis doctorals
 
-* **Matteo Giuliani Pedraza** — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (2023; beca FPI, Govern d'Espanya; codirecció amb Jean-Baptiste Harguindéguy).
-* **Parnian Jowkar** — *"Intergenerational Justice and agriculture"*, Universitat Pompeu Fabra (2023).
-* **Pau Torres Menéndez** — *"Nationalism and education"*, Universitat Pompeu Fabra (2022; beca Joan Oró, Generalitat de Catalunya).
-* **Shahal Khoso** — *"Postcolonial Federalism"*, Universitat Pompeu Fabra (2021; beca doctoral del Govern del Pakistan).
+### Tesis defensades
+
+* **Shahal Khoso** (2021–2026; defensada l'octubre de 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (beca doctoral del Govern del Pakistan).
+* **Pau Torres Menéndez** (2022–2026; defensada el 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (beca Joan Oró, Generalitat de Catalunya).
+
+### En curs
+
+* **Matteo Giuliani Pedraza** (2023–actualitat) — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (beca FPI, Govern d'Espanya; codirecció amb Jean-Baptiste Harguindéguy).
+* **Parnian Jowkar** (2023–actualitat) — *"Farming to the Future: Intergenerational Justice in Agriculture"*, Universitat Pompeu Fabra.
 
 ## Direcció de treballs de final de màster
 

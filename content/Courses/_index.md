@@ -109,10 +109,15 @@ I teach undergraduate, master's, and international Study Abroad courses at the D
 
 ## PhD Supervision
 
-* **Matteo Giuliani Pedraza** — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (2023; FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).
-* **Parnian Jowkar** — *"Intergenerational Justice and agriculture"*, Universitat Pompeu Fabra (2023).
-* **Pau Torres Menéndez** — *"Nationalism and education"*, Universitat Pompeu Fabra (2022; Joan Oró Scholarship, Generalitat de Catalunya).
-* **Shahal Khoso** — *"Postcolonial Federalism"*, Universitat Pompeu Fabra (2021; Pakistan Government PhD scholarship).
+### Completed
+
+* **Shahal Khoso** (2021–2026; defended October 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (Pakistan Government PhD scholarship).
+* **Pau Torres Menéndez** (2022–2026; defended 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (Joan Oró Scholarship, Generalitat de Catalunya).
+
+### Ongoing
+
+* **Matteo Giuliani Pedraza** (2023–present) — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).
+* **Parnian Jowkar** (2023–present) — *"Farming to the Future: Intergenerational Justice in Agriculture"*, Universitat Pompeu Fabra.
 
 ## MA Thesis Supervision
 

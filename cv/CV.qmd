@@ -23,7 +23,7 @@ format:
 
 ::: {.cv-header-right}
 <div><strong>E-mail:</strong> <a href="mailto:marc.sanjaume@upf.edu">marc.sanjaume@upf.edu</a></div>
-<div><strong>Office:</strong> Ramon Trias Fargas 25–27, 08005 Barcelona (20.1E28)</div>
+<div><strong>Office:</strong> Ramon Trias Fargas 25–27, 08005 Barcelona (20.1E16)</div>
 <div><strong>Phone:</strong> +34 93 542 28 14</div>
 <div><strong>Website:</strong> <a href="https://marcsanjaume.cat">marcsanjaume.cat</a></div>
 <div><strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-8723-1618">0000-0001-8723-1618</a></div>
@@ -508,10 +508,10 @@ format:
 ### PhD Supervision
 
 <ul class="cv-bullets">
-<li><strong>Matteo Giuliani Pedraza</strong> (2023–2027) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
-<li><strong>Parnian Jowkar</strong> (2023–2027) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
-<li><strong>Pau Torres Menéndez</strong> (2022–2026) — <em>"Nationalism and education"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
-<li><strong>Shahal Khoso</strong> (2021–2026) — <em>"Postcolonial Federalism"</em>, UPF (Pakistan Government PhD Scholarship).</li>
+<li><strong>Shahal Khoso</strong> (2021–2026; <em>defended October 2026</em>) — <em>"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"</em>, UPF (Pakistan Government PhD Scholarship).</li>
+<li><strong>Pau Torres Menéndez</strong> (2022–2026; <em>defended 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
+<li><strong>Matteo Giuliani Pedraza</strong> (2023–present, <em>in progress</em>) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
+<li><strong>Parnian Jowkar</strong> (2023–present, <em>in progress</em>) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
 </ul>
 
 ### MA Thesis Supervision (16 supervised theses)
