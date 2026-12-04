@@ -22,9 +22,6 @@ languages:
       - name: About
         url: '#about'
         weight: 10
-      - name: Recent
-        url: '#recentpublications'
-        weight: 20
       - name: Publications
         url: /Publications/
         weight: 30
@@ -58,9 +55,6 @@ languages:
       - name: Perfil
         url: '#about'
         weight: 10
-      - name: Recents
-        url: '#recentpublications'
-        weight: 20
       - name: Publicacions
         url: /Publications/
         weight: 30
