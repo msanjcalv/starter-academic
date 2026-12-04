@@ -8,7 +8,7 @@ header:
   image: ""
 ---
 
-Formo part del [Grup de Recerca en Teoria Social i Política](https://www.upf.edu/web/sptg) (SPTG) de la Universitat Pompeu Fabra, així com de POLIS, un grup de recerca en filosofia social i política de la [Universitat de Barcelona](https://www.ub.edu/) (reconegut com a grup de recerca SGR-AQU).
+Formo part del [Grup de Recerca en Teoria Social i Política](https://www.upf.edu/web/sptg) (SPTG) de la Universitat Pompeu Fabra, així com de POLIS, un grup de recerca en filosofia social i política de la [Universitat de Barcelona](https://www.ub.edu/) (reconegut com a grup de recerca SGR-AQU), i soc investigador afiliat (*project affiliate*) del projecte [Sovereign Performance](https://www.sovereignperformance.be/project/) (ERC, Universitat de Gant).
 
 ### Projectes de recerca competitius
 

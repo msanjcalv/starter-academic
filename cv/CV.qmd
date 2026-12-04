@@ -32,8 +32,8 @@ format:
 
 ::: {.cv-meta-grid}
 <div>
-  <span class="cv-meta-label">Research Groups</span>
-  <p>Social and Political Theory Research Group (<a href="https://www.upf.edu/web/sptg">SPTG</a>), UPF; POLIS — Research Group in Social and Political Philosophy (SGR-AQU), <a href="https://www.ub.edu/">Universitat de Barcelona</a>.</p>
+  <span class="cv-meta-label">Research Groups &amp; Affiliations</span>
+  <p>Social and Political Theory Research Group (<a href="https://www.upf.edu/web/sptg">SPTG</a>), UPF; POLIS — Research Group in Social and Political Philosophy (SGR-AQU), <a href="https://www.ub.edu/">Universitat de Barcelona</a>; Project Affiliate, <a href="https://www.sovereignperformance.be/project/">Sovereign Performance</a> (ERC, Ghent University).</p>
 </div>
 <div>
   <span class="cv-meta-label">Research Interests</span>
