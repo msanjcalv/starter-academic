@@ -437,7 +437,7 @@ format:
 <table class="cv-table">
 <tr>
   <td class="cv-date">2025 – 2026</td>
-  <td class="cv-body"><strong>Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory</strong> (MA in Governance), UPF (with Shahal Khoso).</td>
+  <td class="cv-body"><strong>Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory</strong> (MA in Governance), UPF (with <a href="https://shahalkhoso.com/">Shahal Khoso</a>).</td>
 </tr>
 <tr>
   <td class="cv-date">2019 – 2026</td>
@@ -508,8 +508,8 @@ format:
 ### PhD Supervision
 
 <ul class="cv-bullets">
-<li><strong>Pau Torres</strong> (2022–2026; <em>defended May 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
-<li><strong>Shahal Khoso</strong> (2021–2026; <em>defended October 2026</em>) — <em>"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"</em>, UPF (Pakistan Government PhD Scholarship).</li>
+<li><strong><a href="https://pautorres.cat/">Pau Torres</a></strong> (2022–2026; <em>defended May 2026</em>) — <em>"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
+<li><strong><a href="https://shahalkhoso.com/">Shahal Khoso</a></strong> (2021–2026; <em>defended October 2026</em>) — <em>"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"</em>, UPF (Pakistan Government PhD Scholarship).</li>
 <li><strong>Marcel Birulés</strong> (2026–present, <em>in progress</em>) — <em>"Democracy Under Constraint: democratic legitimacy, ecological crisis and the authoritarian temptation"</em>, UPF.</li>
 <li><strong>Matteo Giuliani</strong> (2023–present, <em>in progress</em>) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
 <li><strong>Parnian Jowkar</strong> (2023–present, <em>in progress</em>) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>

@@ -14,7 +14,7 @@ I teach undergraduate, master's, and international Study Abroad courses at the D
 
 ### 2025–2026
 
-* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Master in Governance (MA), Universitat Pompeu Fabra (with Shahal Khoso)
+* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Master in Governance (MA), Universitat Pompeu Fabra (with [Shahal Khoso](https://shahalkhoso.com/))
 * *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Governance (MA), Universitat Pompeu Fabra
 * *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
 

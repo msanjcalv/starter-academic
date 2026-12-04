@@ -14,7 +14,7 @@ Imparteixo docència de grau, màster i programes internacionals (*Study Abroad*
 
 ### 2025–2026
 
-* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Màster en Governança (MA), Universitat Pompeu Fabra (amb Shahal Khoso)
+* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Màster en Governança (MA), Universitat Pompeu Fabra (amb [Shahal Khoso](https://shahalkhoso.com/))
 * *Democracy and Liberalism: Theoretical and Institutional Features* — Màster en Governança (MA), Universitat Pompeu Fabra
 * *Teoria Política I* — Grau en Ciències Polítiques i de l'Administració, Universitat Pompeu Fabra
 

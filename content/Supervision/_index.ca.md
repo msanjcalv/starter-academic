@@ -12,8 +12,8 @@ header:
 
 ### Tesis defensades
 
-* **Pau Torres** (2022–2026; defensada el maig de 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (beca Joan Oró, Generalitat de Catalunya).
-* **Shahal Khoso** (2021–2026; defensada l'octubre de 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (beca doctoral del Govern del Pakistan).
+* **[Pau Torres](https://pautorres.cat/)** (2022–2026; defensada el maig de 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (beca Joan Oró, Generalitat de Catalunya).
+* **[Shahal Khoso](https://shahalkhoso.com/)** (2021–2026; defensada l'octubre de 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (beca doctoral del Govern del Pakistan).
 
 ### En curs
 

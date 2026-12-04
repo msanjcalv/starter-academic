@@ -12,8 +12,8 @@ header:
 
 ### Completed
 
-* **Pau Torres** (2022–2026; defended May 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (Joan Oró Scholarship, Generalitat de Catalunya).
-* **Shahal Khoso** (2021–2026; defended October 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (Pakistan Government PhD scholarship).
+* **[Pau Torres](https://pautorres.cat/)** (2022–2026; defended May 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (Joan Oró Scholarship, Generalitat de Catalunya).
+* **[Shahal Khoso](https://shahalkhoso.com/)** (2021–2026; defended October 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (Pakistan Government PhD scholarship).
 
 ### Ongoing
 
