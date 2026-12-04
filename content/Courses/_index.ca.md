@@ -12,6 +12,18 @@ Imparteixo docència de grau, màster i programes internacionals (*Study Abroad*
 
 ## Assignatures
 
+### 2025–2026
+
+* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Màster en Governança (MA), Universitat Pompeu Fabra (amb Shahal Khoso)
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Màster en Governança (MA), Universitat Pompeu Fabra
+* *Teoria Política I* — Grau en Ciències Polítiques i de l'Administració, Universitat Pompeu Fabra
+
+### 2024–2025
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Màster en Democràcies Actuals (MA), Universitat Pompeu Fabra
+* *Teoria Política I* — Grau en Ciències Polítiques i de l'Administració, Universitat Pompeu Fabra
+* *Recerca en Teoria Política* (curs optatiu de doctorat) — Programa de Doctorat en Ciències Polítiques i Socials, Universitat Pompeu Fabra (amb Prof. Camil Ungureanu)
+
 ### 2023–2024
 
 * *Democracy and Liberalism: Theoretical and Institutional Features* — Màster en Democràcies Actuals, Universitat Pompeu Fabra

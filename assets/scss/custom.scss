@@ -141,10 +141,16 @@ a:focus {
 
 .portrait-title h3 {
   font-family: "Source Sans 3", sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   font-weight: 400;
   color: #5c5e58;
   line-height: 1.45;
+}
+
+@media (min-width: 992px) {
+  .portrait-title h3:first-of-type {
+    white-space: nowrap;
+  }
 }
 
 .dark .portrait-title h3 {

@@ -12,6 +12,18 @@ I teach undergraduate, master's, and international Study Abroad courses at the D
 
 ## Courses
 
+### 2025–2026
+
+* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Master in Governance (MA), Universitat Pompeu Fabra (with Shahal Khoso)
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Governance (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+
+### 2024–2025
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+* *Research in Political Theory* (elective doctoral course) — PhD Programme in Political and Social Sciences, Universitat Pompeu Fabra (with Prof. Camil Ungureanu)
+
 ### 2023–2024
 
 * *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra

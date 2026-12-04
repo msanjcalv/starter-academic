@@ -6,7 +6,7 @@ title: Marc Sanjaume-Calvet
 superuser: true
 
 # Role/position/tagline
-role: Professor Agregat <br/> de Ciència Política
+role: Professor Agregat de Ciència Política
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -71,7 +71,10 @@ social:
   link: https://www.linkedin.com/in/marc-sanjaume-calvet-20bba115/
 - icon: orcid
   icon_pack: fab
-  link: https://orcid.org/0000-0001-8723-1618 
+  link: https://orcid.org/0000-0001-8723-1618
+- icon: cv
+  icon_pack: ai
+  link: https://msanjaume.netlify.app/uploads/CV.pdf
 
   
   
@@ -93,7 +96,7 @@ highlight_name: false
 ---
 
 
-Soc en **Marc Sanjaume-Calvet**, Professor Agregat de Ciència Política al Departament de Ciències Polítiques i Socials de la [Universitat Pompeu Fabra](https://www.upf.edu/web/politiques/) (Barcelona) i membre del [Grup de Recerca en Teoria Social i Política](https://www.upf.edu/web/sptg) (SPTG), així com de POLIS, un grup de recerca en filosofia social i política reconegut com a grup de recerca SGR-AQU. Soc doctor en Ciències Polítiques i Socials (*Cum Laude*, UPF, 2013) i col·laboro habitualment amb la [Universitat Oberta de Catalunya](https://www.uoc.edu/) (UOC) i l'[Institut Barcelona d'Estudis Internacionals](https://www.ibei.org/) (IBEI). Anteriorment vaig ser investigador postdoctoral al CRIDAQ (UQÀM) a Mont-real, investigador visitant a la Universitat d'Edimburg i a la Université Laval, i assessor i investigador a l'[Institut d'Estudis de l'Autogovern](https://presidencia.gencat.cat/ca/ambits_d_actuacio/desenvolupament_autogovern/institut-destudis-autogovern/index.html) (2016-2020). A la UPF he estat secretari del Departament i coordinador del Màster en Democràcies Actuals, i el 2023 vaig presidir el Consell Acadèmic per a l'Acord de Claredat.
+Soc en **Marc Sanjaume-Calvet**, Professor Agregat de Ciència Política al Departament de Ciències Polítiques i Socials de la [Universitat Pompeu Fabra](https://www.upf.edu/web/politiques/) (Barcelona) i membre del [Grup de Recerca en Teoria Social i Política](https://www.upf.edu/web/sptg) (SPTG), així com de POLIS, un grup de recerca en filosofia social i política de la [Universitat de Barcelona](https://www.ub.edu/) (reconegut com a grup de recerca SGR-AQU). Soc doctor en Ciències Polítiques i Socials (*Cum Laude*, UPF, 2013) i col·laboro habitualment amb la [Universitat Oberta de Catalunya](https://www.uoc.edu/) (UOC) i l'[Institut Barcelona d'Estudis Internacionals](https://www.ibei.org/) (IBEI). Anteriorment vaig ser investigador postdoctoral al CRIDAQ (UQÀM) a Mont-real, investigador visitant a la Universitat d'Edimburg i a la Université Laval, i assessor i investigador a l'[Institut d'Estudis de l'Autogovern](https://presidencia.gencat.cat/ca/ambits_d_actuacio/desenvolupament_autogovern/institut-destudis-autogovern/index.html) (2016-2020). A la UPF he estat secretari del Departament i coordinador del Màster en Democràcies Actuals, soc l'enllaç del departament amb l'[European Consortium for Political Research (ECPR)](https://ecpr.eu/), i el 2023 vaig presidir el Consell Acadèmic per a l'Acord de Claredat.
 
 La meva recerca combina la teoria política normativa i la política comparada per estudiar la democràcia, el federalisme, l'autodeterminació, el secessionisme, els referèndums d'independència, els conflictes territorials i la governança multinivell, així com la diversitat, les desigualtats socials i el canvi climàtic. Els meus treballs s'han publicat en revistes internacionals com *The Journal of Politics*, *European Journal of Political Research*, *West European Politics*, *European Union Politics*, *Party Politics*, *Democratization*, *Publius* i *Nations and Nationalism*, i en llibres editats per Palgrave Macmillan, Routledge, Oxford University Press i Edicions UB.
 

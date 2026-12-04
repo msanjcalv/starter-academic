@@ -1,0 +1,670 @@
+---
+title: "Curriculum Vitae — Marc Sanjaume-Calvet"
+author: "Marc Sanjaume-Calvet"
+format:
+  html:
+    theme: none
+    css: cv-print.css
+    embed-resources: true
+    minimal: true
+    toc: false
+---
+
+::: {.cv-header}
+::: {.cv-header-left}
+<p class="cv-label">Curriculum Vitae</p>
+<h1 class="cv-name">Marc Sanjaume-Calvet</h1>
+<p class="cv-role">Associate Professor of Political Science</p>
+<p class="cv-affil">
+  Department of Political and Social Sciences<br>
+  Universitat Pompeu Fabra (UPF), Barcelona
+</p>
+:::
+
+::: {.cv-header-right}
+<div><strong>E-mail:</strong> <a href="mailto:marc.sanjaume@upf.edu">marc.sanjaume@upf.edu</a></div>
+<div><strong>Office:</strong> Ramon Trias Fargas 25–27, 08005 Barcelona (20.1E28)</div>
+<div><strong>Phone:</strong> +34 93 542 28 14</div>
+<div><strong>Website:</strong> <a href="https://marcsanjaume.cat">marcsanjaume.cat</a></div>
+<div><strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-8723-1618">0000-0001-8723-1618</a></div>
+:::
+:::
+
+::: {.cv-meta-grid}
+<div>
+  <span class="cv-meta-label">Research Groups</span>
+  <p>Social and Political Theory Research Group (<a href="https://www.upf.edu/web/sptg">SPTG</a>), UPF; POLIS — Research Group in Social and Political Philosophy (SGR-AQU), <a href="https://www.ub.edu/">Universitat de Barcelona</a>.</p>
+</div>
+<div>
+  <span class="cv-meta-label">Research Interests</span>
+  <p>Democracy; federalism &amp; multilevel governance; self-determination &amp; secessionism; territorial &amp; ethnic conflicts; democratic theory &amp; diversity; social &amp; intergenerational justice; ecology &amp; climate change.</p>
+</div>
+<div>
+  <span class="cv-meta-label">Accreditations &amp; Evaluations</span>
+  <p><strong>AQU Catalunya:</strong> <em>Professor Agregat</em> (Associate Professor, 2024); <em>Professor Lector</em> (Assistant Professor, 2020). <strong>AEI:</strong> <em>Certificado R3</em> (2025, pending). <strong>AQU/ANECA:</strong> Teaching evaluations (<em>Trams de Docència</em>) × 2 (2026); Research evaluation (<em>Tram de Recerca</em>) × 1 (2026).</p>
+</div>
+<div>
+  <span class="cv-meta-label">Languages &amp; Institutional Roles</span>
+  <p>Catalan (native), Spanish (native), English (fluent), French (fluent). Department Secretary (UPF); Departmental Liaison with the <a href="https://ecpr.eu/">ECPR</a>.</p>
+</div>
+:::
+
+## Academic & Professional Appointments
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2021 – present</td>
+  <td class="cv-body"><strong>Associate Professor of Political Science</strong> (<em>Professor Agregat</em>; Tenure-Track Assistant Professor, 2021–2025), Department of Political and Social Sciences, Universitat Pompeu Fabra (UPF), Barcelona.<span class="cv-detail">Regular collaborator in teaching and supervision with Universitat Oberta de Catalunya (UOC) and Institut Barcelona d'Estudis Internacionals (IBEI).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2020 – 2021</td>
+  <td class="cv-body"><strong>Assistant Professor</strong> (<em>Professor Lector</em>), Faculty of Law and Political Science, Universitat Oberta de Catalunya (UOC).</td>
+</tr>
+<tr>
+  <td class="cv-date">2016 – 2020</td>
+  <td class="cv-body"><strong>Advisor and Researcher</strong>, Self-Government Studies Institute (<em>Institut d'Estudis de l'Autogovern</em>), Government of Catalonia (2016–2017; 2018–2020).</td>
+</tr>
+<tr>
+  <td class="cv-date">2016 – 2017</td>
+  <td class="cv-body"><strong>Adjunct Professor</strong>, Department of Political Science, Universitat Autònoma de Barcelona (UAB).</td>
+</tr>
+<tr>
+  <td class="cv-date">2016</td>
+  <td class="cv-body"><strong>Adjunct Professor</strong>, Department of Political and Social Sciences, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+<tr>
+  <td class="cv-date">2014 – 2016</td>
+  <td class="cv-body"><strong>Postdoctoral Researcher</strong>, <em>Centre de recherche interdisciplinaire sur la diversité et la démocratie</em> (CRIDAQ), Université du Québec à Montréal (UQÀM), Montréal.</td>
+</tr>
+<tr>
+  <td class="cv-date">2014 – 2015</td>
+  <td class="cv-body"><strong>Chargé de cours / Guest Professor</strong>, Department of Political Science, Université du Québec à Montréal (UQÀM).</td>
+</tr>
+<tr>
+  <td class="cv-date">2013 – 2014</td>
+  <td class="cv-body"><strong>Adjunct Professor</strong> (<em>Professor Associat</em>), Department of Public Law, Universitat de Girona (UdG).</td>
+</tr>
+<tr>
+  <td class="cv-date">2012 – 2014</td>
+  <td class="cv-body"><strong>Adjunct Professor</strong> (<em>Professor Associat</em>), Department of Political and Social Sciences, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+<tr>
+  <td class="cv-date">2009 – 2011</td>
+  <td class="cv-body"><strong>Predoctoral Researcher (FI)</strong>, Department of Political and Social Sciences, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+<tr>
+  <td class="cv-date">2008</td>
+  <td class="cv-body"><strong>Predoctoral Researcher</strong>, Political Theory Research Group, Department of Political and Social Sciences, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+<tr>
+  <td class="cv-date">2007 – 2008</td>
+  <td class="cv-body"><strong>Media Analyst</strong>, <em>Centre de Documentació Política</em>, Government of Catalonia.</td>
+</tr>
+</table>
+
+## Education
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2017 – 2018</td>
+  <td class="cv-body"><strong>Expert Diploma in Data Analysis for Political Analysis and Public Management</strong> (<em>Postgrau Analista de dades per a l'anàlisi política i la gestió pública</em>), Universitat de Barcelona (UB).</td>
+</tr>
+<tr>
+  <td class="cv-date">2009 – 2013</td>
+  <td class="cv-body"><strong>PhD in Political and Social Sciences</strong> (<em>Cum Laude</em>), Universitat Pompeu Fabra (UPF).<span class="cv-detail">Dissertation: <em>"Moral and political legitimacy of secession: a theoretical and comparative analysis"</em>.</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2007 – 2008</td>
+  <td class="cv-body"><strong>MA in Political and Social Sciences</strong>, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+<tr>
+  <td class="cv-date">2003 – 2007</td>
+  <td class="cv-body"><strong>BA in Political and Administration Sciences</strong>, Universitat Pompeu Fabra (UPF).</td>
+</tr>
+</table>
+
+## Publications
+
+### Peer-Reviewed Journal Articles
+
+<ol class="pub-list" reversed>
+<li>Tipaldou, S., Ungureanu, C., &amp; <strong>Sanjaume-Calvet, M.</strong> (2026). "Dark shades of green: the interplay between the far-right and centre-right environmental politics in Southern Europe." <em>Environmental Politics</em>, 1–30. <a href="https://doi.org/10.1080/09644016.2026.2759572">doi:10.1080/09644016.2026.2759572</a></li>
+
+<li>Daniels, L.-A., &amp; <strong>Sanjaume-Calvet, M.</strong> (2026). "Europeanisation under fire: Minority rights and the limits of EU norm diffusion in wartime Ukraine." <em>European Union Politics</em>, 1–22. <a href="https://doi.org/10.1177/14651165261446545">doi:10.1177/14651165261446545</a></li>
+
+<li>Torres, P., &amp; <strong>Sanjaume-Calvet, M.</strong> (2026). "Claiming the Isle? Islandness and Territorial Demands." <em>Nations and Nationalism</em>, 32, 1083–1095. <a href="https://doi.org/10.1111/nana.70080">doi:10.1111/nana.70080</a></li>
+
+<li>Vallbé, J.-J., Cetrà, D., &amp; <strong>Sanjaume-Calvet, M.</strong> (2025). "Judicial review and territorial conflicts: Evidence from Spain." <em>European Journal of Political Research</em>, 1–32. <a href="https://doi.org/10.1017/S1475676525100455">doi:10.1017/S1475676525100455</a> <span class="metric">IF 4.2 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Mas, J. (2025). "The Exodus That Never Was? An Empirical Analysis on Territorial Conflict and Foot-Voting." <em>Nationalism and Ethnic Politics</em>, 1–27. <a href="https://doi.org/10.1080/13537113.2025.2600745">doi:10.1080/13537113.2025.2600745</a></li>
+
+<li>Paneque, A., <strong>Sanjaume-Calvet, M.</strong>, &amp; Muñoz-Puig, M. (2025). "Beyond exit threats: the politics of vertical power transfers in Spain's decentralized territorial system." <em>Regional &amp; Federal Studies</em>, 1–28. <a href="https://doi.org/10.1080/13597566.2025.2589261">doi:10.1080/13597566.2025.2589261</a> <span class="metric">IF 1.4 · Q2</span></li>
+
+<li>Mas, J., <strong>Sanjaume-Calvet, M.</strong>, &amp; Serrano, I. (2025). "Mapping Regionalism and Secessionism: A New Dataset of Territorial Demands in the EU." <em>Ethnopolitics</em>, 1–18. <a href="https://doi.org/10.1080/17449057.2025.2532317">doi:10.1080/17449057.2025.2532317</a> <span class="metric">IF 1.2 · Q3</span></li>
+
+<li>Klaser, K., Marcon, L., &amp; <strong>Sanjaume-Calvet, M.</strong> (2025). "Compliance in the climate change context: A Kantian support for Rawls's intergenerational sense of justice." <em>Daimon</em>. <a href="https://doi.org/10.6018/daimon.639771">doi:10.6018/daimon.639771</a> <span class="metric">IF 0.2 · Q3</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, Grau Creus, M., Torres, P., Barbet-Porta, B., &amp; Jodar, M. (2025). "A case of top-down intergovernmentalism? The Spanish bilateral cooperation commissions." <em>South European Society and Politics</em>, 29(3), 355–384. <a href="https://doi.org/10.1080/13608746.2025.2470555">doi:10.1080/13608746.2025.2470555</a> <span class="metric">IF 3.7 · Q1</span></li>
+
+<li>Daniels, L.-A., &amp; <strong>Sanjaume-Calvet, M.</strong> (2024). "Dynamic legitimacy in territorial conflicts." <em>Territory, Politics, Governance</em>, 1–21. <a href="https://doi.org/10.1080/21622671.2024.2412658">doi:10.1080/21622671.2024.2412658</a> <span class="metric">IF 1.9 · Q2</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, Daniels, L.-A., &amp; Bossacoma Busquets, P. (2024). "Territorial Conflict in the Spotlight: Unveiling Paths to Territorial Clarity." <em>Publius: The Journal of Federalism</em>, 55(1), 201–221. <a href="https://doi.org/10.1093/publius/pjae023">doi:10.1093/publius/pjae023</a> <span class="metric">IF 1.6 · Q2</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Daniels, L.-A. (2024). "An Inflection Point or Business as Usual? Secessionism as State Contestation in Ukraine." <em>Global Studies Quarterly</em>, 4(2), ksae030. <a href="https://doi.org/10.1093/isagsq/ksae030">doi:10.1093/isagsq/ksae030</a> <span class="metric">Scopus · IF 1.77</span></li>
+
+<li>Ungureanu, C., &amp; <strong>Sanjaume-Calvet, M.</strong> (2024). "The blurred lines between center-right and far-right: 'Reverse contamination' and the People's Party's environmentalism in Spain." <em>Party Politics</em>, 31(4), 646–659. <a href="https://doi.org/10.1177/13540688241242275">doi:10.1177/13540688241242275</a> <span class="metric">IF 2.84 · Q2</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, Harguindéguy, J.-B., &amp; Sánchez Sánchez, A. (2024). "Self-determination vs. state sovereignty. What are the determinants of agreed-upon independence referendums in liberal democracies?" <em>Democratization</em>, 1–25. <a href="https://doi.org/10.1080/13510347.2024.2331709">doi:10.1080/13510347.2024.2331709</a> <span class="metric">IF 3.7 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Paneque, A. (2023). "Shared or Self-rule? Regional Legislative Initiatives in Multi-level Spain, 1979–2021." <em>South European Society and Politics</em>, 28(1), 75–100. <a href="https://doi.org/10.1080/13608746.2023.2228099">doi:10.1080/13608746.2023.2228099</a> <span class="metric">IF 3.7 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, Cetrà, D., &amp; Franco-Guillén, N. (2023). "Leaving Europe, leaving Spain: comparing secessionism from and within the European Union." <em>West European Politics</em>, 47(5), 1121–1149. <a href="https://doi.org/10.1080/01402382.2023.2191104">doi:10.1080/01402382.2023.2191104</a> <span class="metric">IF 4.05 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, Vallbé, J.-J., &amp; Muñoz-Puig, M. (2023). "Can women take the floor in parliament? Evidence from the Spanish lower chamber." <em>Women's Studies International Forum</em>, 97, 102694. <a href="https://doi.org/10.1016/j.wsif.2023.102694">doi:10.1016/j.wsif.2023.102694</a> <span class="metric">Scopus · IF 0.43</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Riera-Gil, E. (2022). "Languages, secessionism and party competition in Catalonia: A case of de-ethnicising outbidding?" <em>Party Politics</em>, 28(1), 85–104. <a href="https://doi.org/10.1177/1354068820960382">doi:10.1177/1354068820960382</a> <span class="metric">IF 2.53 · Q2</span></li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2021). "Explaining Secessionism: What Do We Really Know About It?" <em>Politics and Governance</em>, 9(4), 371–375. <a href="https://doi.org/10.17645/pag.v9i4.4959">doi:10.17645/pag.v9i4.4959</a> <span class="metric">IF 1.78 · Q3</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Grau Creus, M. (2021). "Multinationalism in the Spanish Territorial Debate during the COVID-19 Crisis. The Case of Catalonia and Intergovernmental Relations." <em>Nationalism and Ethnic Politics</em>, 27(3), 273–292. <a href="https://doi.org/10.1080/13537113.2021.1954296">doi:10.1080/13537113.2021.1954296</a> <span class="metric">IF 0.66 · Q2</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2021). "Plebiscitarianism Revisited: A Typology of Independence Referendums." <em>Canadian Journal of Political Science</em>, 54(3), 593–614. <a href="https://doi.org/10.1017/S0008423921000421">doi:10.1017/S0008423921000421</a> <span class="metric">IF 4.0 · Q1</span></li>
+
+<li>López, J., &amp; <strong>Sanjaume-Calvet, M.</strong> (2020). "The Political Use of <em>de facto</em> Referendums of Independence: The Case of Catalonia." <em>Representation</em>, 56(4), 501–519. <a href="https://doi.org/10.1080/00344893.2020.1720790">doi:10.1080/00344893.2020.1720790</a> <span class="metric">Scopus · IF 3.28</span></li>
+
+<li>Rodon, T., &amp; <strong>Sanjaume-Calvet, M.</strong> (2020). "How Fair Is It? An Experimental Study of Perceived Fairness of Distributive Policies." <em>The Journal of Politics</em>, 82(1), 384–391. <a href="https://doi.org/10.1086/706053">doi:10.1086/706053</a> <span class="metric">IF 3.28 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2020). "Moralism in theories of secession: a realist perspective." <em>Nations and Nationalism</em>, 26(2), 323–343. <a href="https://doi.org/10.1111/nana.12544">doi:10.1111/nana.12544</a> <span class="metric">IF 2.06 · Q1</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "Federalisme, liberalisme i consens solapat. El cas canadenc." <em>Revista d'Estudis Autonòmics i Federals</em>, 23, 115–159. <span class="metric">Scopus · IF 0.13</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2015). "The PAH case as a 'hospitality movement'." <em>Hospitality &amp; Society</em>, 5(2–3), 221–232. <span class="metric">Scopus · IF 0.31</span></li>
+
+<li><strong>Sanjaume-Calvet, M.</strong>, &amp; Pérez-Lozano, Ll. (2013). "Legalizing secession: the Catalan Case." <em>Journal of Conflictology</em>, 4(2), 3–12. <span class="metric">Carhus+ D</span></li>
+</ol>
+
+### Books & Edited Volumes
+
+<ol class="pub-list" reversed>
+<li>Harguindéguy, J.-B., &amp; <strong>Sanjaume-Calvet, M.</strong> (2026). <em>The Politics of Independence Referendums. Never Mind the Ballots</em>. Cham: Palgrave Macmillan.</li>
+
+<li>Morales Gálvez, S., Riera-Gil, E., Pérez-Lozano, Ll., &amp; <strong>Sanjaume-Calvet, M.</strong> (eds.) (2024). <em>Filosofia Política: Una Introducció</em>. Barcelona: Publicacions i Edicions de la Universitat de Barcelona (Filosofia UB). <span class="award-tag">[Best Arts &amp; Humanities Book Award, Xarxa Vives, 2025]</span></li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (eds.) (2022). <em>Defensive Federalism: Protecting Territorial Minorities from the "Tyranny of the Majority"</em>. London: Routledge.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2021). <em>Independència i Progrés. El repte democràtic de l'Scottish National Party</em>. Barcelona: Saldonar.</li>
+
+<li>Turp, D., &amp; <strong>Sanjaume-Calvet, M.</strong> (eds.) (2016). <em>The Emergence of a Democratic Right to Self-Determination in Europe</em>. Brussels: Centre Maurits Coppieters.</li>
+
+<li>Guinjoan, M., Rodon, T., &amp; <strong>Sanjaume-Calvet, M.</strong> (2013). <em>Catalunya, un pas endavant</em>. Barcelona: Angle Editorial. <span class="award-tag">[Premi Irla 2013]</span></li>
+</ol>
+
+### Book Chapters
+
+<ol class="pub-list" reversed>
+<li>Torres, P., &amp; <strong>Sanjaume-Calvet, M.</strong> (2025). "The (Re)emergence of Catalan Secessionism through a Generational Lens." In <em>Generations and Nationalism</em> (ch. 5). London: Routledge.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2024). "Kymlicka in Catalonia, 25 years on." In <em>Multicultural Citizenship: Legacy and Critique</em> (ch. 7). London: Routledge.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2024). "Estan moralment justificades, les secessions?" In <em>Filosofia Política: Una introducció</em> (ch. 14, pp. 377–402). Barcelona: Edicions UB.</li>
+
+<li>Morales-Gálvez, S., Riera-Gil, E., Pérez-Lozano, Ll., &amp; <strong>Sanjaume-Calvet, M.</strong> (2024). "De què parlem quan parlem de filosofia política?" In <em>Filosofia Política: Una introducció</em> (ch. 1, pp. 11–34). Barcelona: Edicions UB.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2022). "Democracy and secessionism: constitutional firewalls and an emerging accommodational paradigm." In J. A. Gardner (ed.), <em>Comparative Election Law</em> (pp. 114–138). Cheltenham: Edward Elgar Publishing.</li>
+
+<li>Vallbé, J.-J., &amp; <strong>Sanjaume-Calvet, M.</strong> (2021). "Spain. A 'Cardboard Model' of MP Floor Participation." In H. Bäck, M. Debus, &amp; J. M. Fernandes (eds.), <em>The Politics of Legislative Debates</em> (pp. 692–712). Oxford: Oxford University Press.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2020). "An EU approach to internal secession." In S. Antunes (ed.), <em>Self-Determination in a Context of Shared Sovereignty: How to Devise a European Approach?</em> Brussels: Coppieters Foundation.</li>
+
+<li>Bossacoma Busquets, P., &amp; <strong>Sanjaume-Calvet, M.</strong> (2019). "Asymmetry as a Device for Equal Recognition and Reasonable Accommodation of Majority and Minority Nations: A Country Study on Constitutional Asymmetry in Spain." In P. Popelier &amp; M. Sahadžić (eds.), <em>Constitutional Asymmetry in Multinational Federalism</em> (pp. 429–460). Cham: Palgrave Macmillan.</li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2019). "Sobirania." In G. Ubasart &amp; M. Seguró (eds.), <em>En Clau de Procés: Onze conceptes polítics</em> (pp. 55–70). Barcelona: Herder.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2019). "Un conflicto político. El enfoque politológico ante la demanda de autodeterminación en Cataluña." In I. Lasagabaster (ed.), <em>Crisis institucional y democracia (A propósito de Cataluña)</em>. Madrid: Marcial Pons.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Le débat catalan et l'éthique de la sécession." In <em>La démocratie référendaire dans les États plurinationaux</em>. Québec: Les Presses de l'Université Laval.</li>
+
+<li>Velasco-Rico, C., &amp; <strong>Sanjaume-Calvet, M.</strong> (2018). "The EU and the Canadian mirror: citizenship, multinationalism and multiculturalism." In F. Cheneval &amp; M. Ferrín (eds.), <em>Citizenship in Segmented Societies: Lessons for the EU</em>. Cheltenham: Edward Elgar Publishing.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Accommodating rivalling claims to citizenship in federations: lessons for the EU." In F. Cheneval &amp; M. Ferrín (eds.), <em>Citizenship in Segmented Societies: Lessons for the EU</em>. Cheltenham: Edward Elgar Publishing.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Reconciling liberal democracy, nationalism and political divorce." In A.-G. Gagnon &amp; M. Burgess (eds.), <em>Revisiting Unity and Diversity in Federal Countries</em>. Leiden: Brill.</li>
+
+<li>Gagnon, A.-G., &amp; <strong>Sanjaume-Calvet, M.</strong> (2017). "Clash of Legitimacies in Catalonia and Spain. The Imperial Logic of Modern Constitutionalism versus Multinational Federalism." In P. Kraus &amp; J. Vergés (eds.), <em>Catalan Independence Process</em>. Barcelona: Institut d'Estudis de l'Autogovern.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "The morality of secession: Secessionist and antisecessionist arguments in the Catalan case." In X. Cuadras (ed.), <em>Catalonia: A New Independent State in Europe?</em> Oxford: Routledge.</li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2016). "La reconnaissance et l'accommodement politique : du régionalisme à la sécession. Le cas de la Catalogne (2006–2013)." In J.-F. Caron (ed.), <em>Les conditions de l'unité politique et de la sécession dans les sociétés multinationales</em>. Québec: Presses de l'Université Laval.</li>
+
+<li>Gagnon, A.-G., &amp; <strong>Sanjaume-Calvet, M.</strong> (2016). "Immigration, self-government and secession: the Quebec case." In R. Medda-Windischer &amp; P. Popelier (eds.), <em>Pro-independence Movements and Migration: Discourse, Policy and Practice</em>. Leiden: Brill.</li>
+
+<li>Gagnon, A.-G., &amp; <strong>Sanjaume-Calvet, M.</strong> (2016). "Le cas de la Catalogne : l'autodétermination, le fédéralisme ou la sécession?" In M. Seymour (ed.), <em>Colloque sur l'autodétermination interne — Rimouski</em>. Montréal: Thémis.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "Catalonia." In D. Turp &amp; M. Sanjaume-Calvet (eds.), <em>The Emergence of a Democratic Right to Self-Determination in Europe</em>. Brussels: Centre Maurits Coppieters.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2015). "Federalismo, pluralismo nacional y autodeterminación: la acomodación de Cataluña y Quebec." In J. Cagiao y Conde &amp; V. Martin (dirs.), <em>Federalismo, autonomía y secesión en el debate territorial español. El caso catalán</em> (pp. 151–188). Paris: Le Manuscrit, coll. Auctoritas.</li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2015). "Recognition and Accommodation: from regionalism to secessionism." In J. Grégoire &amp; M. Jewkes (eds.), <em>Recognition and Redistribution in Multinational Federations</em>. Leuven: KU Leuven Press.</li>
+
+<li>Pérez-Lozano, Ll., &amp; <strong>Sanjaume-Calvet, M.</strong> (2014). "Catalanismo, derecho a decidir y escenarios de futuro." In T. Rodon &amp; Ll. Orriols (eds.), <em>Cataluña en la encrucijada. Las elecciones catalanas en 2012</em>. Madrid: Marcial Pons.</li>
+
+<li>Gagnon, A.-G., &amp; <strong>Sanjaume-Calvet, M.</strong> (2014). "Cataluña: federalismo y derecho a decidir." In J. Pastor (ed.), <em>Anuario del conflicto social</em> (pp. 432–456). Barcelona: Universitat de Barcelona.</li>
+
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2012). "Secession and liberal democracy. The case of the Basque Country." In A. Pavkovic (ed.), <em>Europe and Asia: To Have a State of One's Own</em>. London: Routledge.</li>
+
+<li><strong>Sanjaume-Calvet, M.</strong> (2011). "Basque Secession: From Bullets to Ballots?" In A. Pavkovic &amp; P. Radan (eds.), <em>The Ashgate Research Companion to Secession</em> (pp. 511–513). Farnham: Ashgate.</li>
+</ol>
+
+### Book Reviews
+
+<ol class="pub-list" reversed>
+<li><strong>Sanjaume-Calvet, M.</strong> (2023). "The secessionist's Prince." <em>Regional &amp; Federal Studies</em>, 34(5), 859–860.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2022). "Un diccionari en defensa de la democràcia" [Review of <em>Diccionari de l'activitat parlamentària</em>, Parlament de Catalunya / TERMCAT]. <em>Revista de Llengua i Dret</em>, 77, 286–288.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2022). "Comparative federalism and Covid-19. Combating the pandemic." <em>Regional &amp; Federal Studies</em>.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2021). Review of R. D. Griffiths &amp; D. Muro (eds.), <em>Strategies of Secession and Counter-Secession</em> (ECPR Press, 2020). <em>Las Torres de Lucca</em>, 10(18), 279–284.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2020). Review of J. M. Fradera, <em>The Imperial Nation</em> (Princeton University Press, 2018). <em>Nations and Nationalism</em>, 26, 784–785.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2019). Review of M. Nussbaum, <em>La ira y el perdón. Resentimiento, generosidad, justicia</em>. <em>Argumenta Philosophica</em>, 2, 90–93.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Multiethnic Regionalisms in Southeastern Europe." <em>Regional &amp; Federal Studies</em>, 30(5), 675–676.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Parliaments of Autonomous Nations." <em>Nations and Nationalism</em>, 24(2), 479–481.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). Review of A. Ferrara, <em>El horizonte democrático: El hiperpluralismo y la renovación del liberalismo político</em>. <em>Enrahonar</em>, 60, 138–141.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2017). "The Great Powers give birth to states." <em>International Studies Review</em>, 18(4), 742–744.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2015). "La Revolució Ètica." <em>Ramon Llull Journal of Applied Ethics</em>, 6, 207–210.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2014). "The Power of Religion in the Public Sphere." <em>Enrahonar</em>, 52, 124–128.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2011). "Contra la indiferència." <em>Revista Forma</em>, 3, 153.</li>
+</ol>
+
+### Other Articles & Policy Essays (Non-Peer-Reviewed)
+
+<ol class="pub-list" reversed>
+<li><strong>Sanjaume-Calvet, M.</strong> (2025). "De la Revolució tranquil·la al referèndum: transformació cultural i hegemonia sobiranista al Quebec." <em>Eines</em>, 54, 52–60.</li>
+<li>Vallbé, J.-J., Cetrà, D., &amp; <strong>Sanjaume-Calvet, M.</strong> (2025). "Tribunal Constitucional i poder central: una anàlisi empírica." <em>Institut d'Estudis de l'Autogovern</em>, col·lecció PaperClip, 15.</li>
+<li><strong>Sanjaume-Calvet, M.</strong>, Barbet Porta, B., &amp; Grau Creus, M. (2022). "Catalan self-government: from autonomy to self-determination?" <em>Autonomy Arrangements in the World</em> (2nd ed.).</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2022). "Populismes: fenomenologia i estructura." <em>Qüestions de vida cristiana</em>, 273, 15–27.</li>
+<li><strong>Sanjaume-Calvet, M.</strong>, Mas, J., &amp; Serrano, I. (2022). "Els moviments per l'autodeterminació a Europa." Fundació Josep Irla / Coppieters Foundation.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2022). "Notes sur le droit de sécession du point de vue de la science et de la théorie politiques. Une approche démocratique?" <em>Revue québécoise de droit international</em>, Janvier, 179–189.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2021). "Per un independentisme científic: una lectura comparada dels casos de Quebec i Escòcia." <em>Eines per a l'esquerra nacional</em>, 42, 52–63.</li>
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2019). "Independence referendums. Catalonia in perspective." <em>Catalan Social Sciences Review</em>, 9, 1–18.</li>
+<li>Requejo, F., &amp; <strong>Sanjaume-Calvet, M.</strong> (2019). "Referèndums d'independència. Catalunya en perspectiva." <em>Revista de Catalunya</em>, 308, 77–101.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2019). "Esport i solidaritat." <em>Eines per a l'esquerra nacional</em>, 36, 26–34.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2019). "Escòcia a la cruïlla: l'SNP davant del Brexit." <em>Eines per a l'esquerra nacional</em>, 34, 48–58.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Catalonia." <em>Autonomy Arrangements in the World</em>, Online Database: EURAC.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2018). "Quo vadis la Catalogne ? La politique catalane depuis les élections du 21 décembre 2017." <em>L'Action Nationale</em>, CVIII(1), 11–23.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2017). "Autodétermination et processus constituant en Catalogne." In <em>Les processus constituants et les indépendances nationales : perspectives internationales, comparées et québécoises</em>, IRAI.</li>
+<li>Rodon, T., &amp; <strong>Sanjaume-Calvet, M.</strong> (2017). "Un passeig pel Saló dels Passos Perduts: l'evolució del debat territorial a Catalunya." <em>Debats</em>, 131, 91–109.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "Arguments i contraarguments sobre el dret a la secessió." <em>Idees</em>, 42, 56–69.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "Anderson i la nació imaginada." <em>Debats</em>, 130/1, 81–85.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2016). "Spain: Will the new elections resolve the impasse?" <em>InRoads</em>, 39.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2015). "Podemos and Spain's new political landscape." <em>InRoads</em>, 37, 74–81.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2014). "El triomf de la doctrina Sinatra." <em>Eines</em>, 21, 83–91.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2014). "Els arguments contra el dret a decidir." <em>L'Espill</em>, 46, 73–84.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2012). "Towards a Catalan fourth wave." <em>Catalan International View</em>, 14, 32–36.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2012). "La secessió a la ciència política." <em>Revista d'Estudis Jordi Pujol</em>, 12, 32–42.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2011). "Democràcia Liberal i secessió: una mirada acadèmica." <em>Diàlegs</em>, 53, 35–49.</li>
+<li><strong>Sanjaume-Calvet, M.</strong> (2011). "Les altres democràcies." <em>Sàpiens</em>, 107.</li>
+<li><strong>Sanjaume-Calvet, M.</strong>, López, J., &amp; Serrano, I. (2010). "Estat de la qüestió en la literatura acadèmica." In A. Bosch (ed.), <em>Noves estatalitats i processos de sobirania</em>, <em>Idees</em>, 33.</li>
+</ol>
+
+## Research Projects
+
+### Competitive Research Projects
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2026 – 2028</td>
+  <td class="cv-body"><strong>Federalism and democratic backsliding: safeguard or pathway?</strong><span class="cv-detail">Institut d'Estudis de l'Autogovern (IEA), 2025 call · Ref. PRE223/25/000009 · <strong>Principal Investigator:</strong> Marc Sanjaume-Calvet (UPF).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2022 – 2025</td>
+  <td class="cv-body"><strong>Independence and government decision-making. Why do states accept to hold self-determination referendums? (REFSTATE)</strong><span class="cv-detail">Proyectos de Generación de Conocimiento 2021 (MINECO) · Ref. PID2021-123861NB-I00 · <strong>Co-PIs:</strong> Jean-Baptiste Harguindéguy (UPO) &amp; Marc Sanjaume-Calvet (UPF).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2022 – 2024</td>
+  <td class="cv-body"><strong>The Politization of Federal Arbiters. Modelling Regional Constitutional Politics in Spain</strong><span class="cv-detail">Institut d'Estudis de l'Autogovern (IEA) · Ref. PRE150/22/000009 · PI: Joan-Josep Vallbé (UB).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2022 – 2024</td>
+  <td class="cv-body"><strong>Democracy in the Anthropocene. Can Deliberative Minipublics Influence Political Opinion Formation of the Larger Public?</strong><span class="cv-detail">Subvencions a projectes de recerca en l'àmbit de la qualitat democràtica (DEMOC) · Ref. EXI/100/22/000009 · PI: Lala Muradova (UPF).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2016 – 2017</td>
+  <td class="cv-body"><strong>Rawls in the lab: Redistribution, deliberation and theories of justice</strong><span class="cv-detail">AGAUR 2015 DEMOC 00009, Government of Catalonia · PI: Ferran Requejo (UPF).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2012 – 2013</td>
+  <td class="cv-body"><strong>Regional Manifesto Project</strong><span class="cv-detail">Ministerio de Ciencia e Innovación (MCI) · PI: Braulio Gómez.</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2009 – 2012</td>
+  <td class="cv-body"><strong>Religious pluralism and political decentralization in Europe: Towards a post-secular model?</strong><span class="cv-detail">Ministerio de Ciencia e Innovación (MCI) · PI: Ferran Requejo (UPF).</span></td>
+</tr>
+<tr>
+  <td class="cv-date">2006 – 2008</td>
+  <td class="cv-body"><strong>Processes of resymmetrization in decentralized states</strong><span class="cv-detail">Institut d'Estudis Autonòmics (IEA) · PI: Ferran Requejo (UPF).</span></td>
+</tr>
+</table>
+
+### Other Research & Advisory Projects
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2015 – 2017</td>
+  <td class="cv-body"><strong>BEU Citizen Project: Barriers towards European citizenship</strong> — European Commission · PI: Clara Velasco Rico.</td>
+</tr>
+<tr>
+  <td class="cv-date">2015</td>
+  <td class="cv-body"><strong>Estudi sobre el sector del turisme quebequès</strong> — Economía Barcelona SL.</td>
+</tr>
+<tr>
+  <td class="cv-date">2014</td>
+  <td class="cv-body"><strong>Envelliment actiu a Barcelona. Casals i Espais de Gent Gran</strong> — Ajuntament de Barcelona.</td>
+</tr>
+<tr>
+  <td class="cv-date">2012</td>
+  <td class="cv-body"><strong>Les institucions polítiques de la Catalunya independent</strong> — Esquerra Republicana de Catalunya.</td>
+</tr>
+<tr>
+  <td class="cv-date">2010 – 2011</td>
+  <td class="cv-body"><strong>Noves estatalitats i processos de sobirania</strong> — Centre d'Estudis de Temes Contemporanis (CETC) · Coord.: Jaume López.</td>
+</tr>
+</table>
+
+## Public Reports & Policy Advisory
+
+<ul class="cv-bullets">
+<li><em>Proposal for an EU Regulation Instrument to ensure non-discrimination on grounds of nationality in relation to European citizenship in cases of democratic exercise of the right of self-determination within the EU</em> (December 2023) — Academic Coordinator, Self-Determination Caucus.</li>
+<li><em>Informe sobre l'acord de claredat / Report on the Clarity Agreement</em> (October 2023) — Chair, Academic Council for the Clarity Agreement (<em>Consell Acadèmic per a l'Acord de Claredat</em>).</li>
+<li><em>Liberal democracies and protection of self-government: How to protect territorial minorities from the decisions of the majority</em> (December 2020) — Institut d'Estudis de l'Autogovern (IEA).</li>
+<li><em>Self-government and intergovernmental relations in contemporary democracies: The case of Catalonia</em> (June 2019) — Institut d'Estudis de l'Autogovern (IEA).</li>
+<li><em>Democracies and independence referendums: The case of Catalonia</em> (March 2019) — Institut d'Estudis de l'Autogovern (IEA).</li>
+<li><em>The EU and the Canadian mirror: citizenship, evolution and minorities</em>, D4.4 Report on "Canada: Experiences with Handling Minority Rights in a Typical Immigrant Country" — BEU Citizen, European Commission.</li>
+<li><em>Autodétermination et processus constituant en Catalogne</em> — Institut de recherche sur l'autodétermination des peuples et les indépendances nationales (IRAI), Québec.</li>
+</ul>
+
+## Visiting & Research Stays
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2014 – 2016</td>
+  <td class="cv-body"><strong>Université du Québec à Montréal (UQÀM)</strong>, Montréal, Québec, Canada — Postdoctoral Researcher (22 months).</td>
+</tr>
+<tr>
+  <td class="cv-date">2011</td>
+  <td class="cv-body"><strong>University of Edinburgh</strong>, Edinburgh, United Kingdom — Visiting Predoctoral Researcher (2 months).</td>
+</tr>
+<tr>
+  <td class="cv-date">2010</td>
+  <td class="cv-body"><strong>Université Laval</strong>, Québec, Canada — Visiting Predoctoral Researcher (6 months).</td>
+</tr>
+</table>
+
+## Awards, Grants & Scholarships
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2025</td>
+  <td class="cv-body"><strong>Premi Joan Lluís Vives — Best Book in Arts and Humanities</strong> (Xarxa Vives d'Universitats), for <em>Filosofia política. Una introducció</em> (with S. Morales-Gálvez, E. Riera-Gil, &amp; Ll. Pérez-Lozano).</td>
+</tr>
+<tr>
+  <td class="cv-date">2015</td>
+  <td class="cv-body"><strong>Young Researcher Award</strong>, International Association of Centers for Federal Studies (IACFS).</td>
+</tr>
+<tr>
+  <td class="cv-date">2014 – 2015</td>
+  <td class="cv-body"><strong>Research Scholarship Abroad</strong>, Institut d'Estudis de l'Autogovern (IEA), €16,000.</td>
+</tr>
+<tr>
+  <td class="cv-date">2014</td>
+  <td class="cv-body"><strong>Bourse de stage postdoctoral</strong>, Chaire de recherche du Canada en études québécoises et canadiennes (CRÉQC), CAD $10,000.</td>
+</tr>
+<tr>
+  <td class="cv-date">2013</td>
+  <td class="cv-body"><strong>Premi Irla</strong> (Fundació Josep Irla), for <em>Catalunya, un pas endavant</em> (with M. Guinjoan &amp; T. Rodon).</td>
+</tr>
+<tr>
+  <td class="cv-date">2009 – 2011</td>
+  <td class="cv-body"><strong>PhD Research Scholarship (FI — Beca Formació Investigadors)</strong>, Government of Catalonia (3-year grant, €13,000/year).</td>
+</tr>
+<tr>
+  <td class="cv-date">2007</td>
+  <td class="cv-body"><strong>Undergraduate Collaboration Scholarship</strong>, Spanish Ministry of Education and Science, €2,400.</td>
+</tr>
+</table>
+
+## Teaching & Supervision
+
+### Courses Taught
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2025 – 2026</td>
+  <td class="cv-body"><strong>Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory</strong> (MA in Governance), UPF (with Shahal Khoso).</td>
+</tr>
+<tr>
+  <td class="cv-date">2019 – 2026</td>
+  <td class="cv-body"><strong>Democracy and Liberalism: Theoretical and Institutional Features</strong> (MA in Current Democracies / MA in Governance), UPF (yearly; 2019–2020 with Prof. Ferran Requejo).</td>
+</tr>
+<tr>
+  <td class="cv-date">2021 – 2026<br>2012 – 2014</td>
+  <td class="cv-body"><strong>Political Theory I (Teoria Política I)</strong> (BA in Political and Administration Sciences), UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2024 – 2025</td>
+  <td class="cv-body"><strong>Research in Political Theory</strong> (PhD elective course), Department of Political and Social Sciences, UPF (with Prof. Camil Ungureanu).</td>
+</tr>
+<tr>
+  <td class="cv-date">2022 – 2023</td>
+  <td class="cv-body"><strong>Society and Politics in Contemporary Spain</strong> (Study Abroad / Summer School), UPF (July 2022 &amp; July 2023).</td>
+</tr>
+<tr>
+  <td class="cv-date">2020 – 2021</td>
+  <td class="cv-body"><strong>Course Coordination &amp; Teaching in Political Science</strong> (BA / MA), Faculty of Law and Political Science, UOC.</td>
+</tr>
+<tr>
+  <td class="cv-date">2018 – 2019</td>
+  <td class="cv-body"><strong>Political Thought</strong> (BA), Universitat Autònoma de Barcelona (UAB).</td>
+</tr>
+<tr>
+  <td class="cv-date">2017 – 2019</td>
+  <td class="cv-body"><strong>Federalism, Secession and Self-Determination</strong> (Study Abroad, Hispanic &amp; European Studies Program), UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2017 – 2018</td>
+  <td class="cv-body"><strong>Political Theory (Teoria Política)</strong> (MA), UOC (2016–2017 &amp; 2017–2018).</td>
+</tr>
+<tr>
+  <td class="cv-date">2016 – 2018</td>
+  <td class="cv-body"><strong>Multilevel Governance in Europe (Govern multinivell)</strong> (BA), UAB.</td>
+</tr>
+<tr>
+  <td class="cv-date">2015 – 2016</td>
+  <td class="cv-body"><strong>Spanish Politics (Política Espanyola)</strong> (MA / BA), UOC.</td>
+</tr>
+<tr>
+  <td class="cv-date">2014 – 2015</td>
+  <td class="cv-body"><strong>Séminaire thématique : Nationalismes et processus d'autodétermination</strong> (MA), Université du Québec à Montréal (UQÀM).</td>
+</tr>
+<tr>
+  <td class="cv-date">2013 – 2014</td>
+  <td class="cv-body"><strong>Self-Determination and Secession: A European View</strong> (Study Abroad), UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2012 – 2014</td>
+  <td class="cv-body"><strong>Political Elites in Spain (Elits Polítiques a Espanya)</strong> (BA), Universitat de Girona (UdG).</td>
+</tr>
+<tr>
+  <td class="cv-date">2011 – 2013</td>
+  <td class="cv-body"><strong>Theories of Justice and Democracy</strong> (BA), UPF; <strong>Catalonia: Today</strong> (International Summer School, 2012), UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2009 – 2020</td>
+  <td class="cv-body"><strong>Introduction to Political Science</strong> (BA, lectures &amp; seminars), UPF (2009–2012, 2015–2016, 2017–2020).</td>
+</tr>
+<tr>
+  <td class="cv-date">2008 – 2012</td>
+  <td class="cv-body"><strong>Seminars &amp; Guest Lectures</strong>: <em>Actors and Political Institutions</em> (UPF, 2012); <em>Media and Armed and Social Conflicts</em> (UAB, guest speaker, 2011 &amp; 2012); <em>Research Methodology II</em>, <em>Political Science III</em>, &amp; <em>Political Theory II</em> (UPF, 2008–2009).</td>
+</tr>
+</table>
+
+### PhD Supervision
+
+<ul class="cv-bullets">
+<li><strong>Matteo Giuliani Pedraza</strong> (2023–2027) — <em>"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"</em>, UPF / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).</li>
+<li><strong>Parnian Jowkar</strong> (2023–2027) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
+<li><strong>Pau Torres Menéndez</strong> (2022–2026) — <em>"Nationalism and education"</em>, UPF (Joan Oró Predoctoral Scholarship, Government of Catalonia).</li>
+<li><strong>Shahal Khoso</strong> (2021–2026) — <em>"Postcolonial Federalism"</em>, UPF (Pakistan Government PhD Scholarship).</li>
+</ul>
+
+### MA Thesis Supervision (16 supervised theses)
+
+<ul class="cv-bullets">
+<li><strong>Arnau Mañas</strong> (2024, UPF) — <em>"Taiwan's economic independence: The importance of the trade triangle between China, Taiwan and the United States."</em></li>
+<li><strong>Parnian Jowkar</strong> (2023, UPF) — <em>"Malibu Surfers &amp; Economic Justice. A Rawlsian Examination of the Universal Basic Income and Reciprocity Argument."</em></li>
+<li><strong>Joana Pena</strong> (2023, UPF) — <em>"Languages Within Liberal Democracies: Can Coercive Measures to Protect Minority Languages Be Considered Fair?"</em></li>
+<li><strong>Seckin Senkal</strong> (2023, UPF) — <em>"How does Erdogan's AKP manage public discontent regarding Syrian refugees."</em></li>
+<li><strong>Zhen Qiang</strong> (2023, UPF) — <em>"Nationalism and exiled Tibetan women in Barcelona."</em></li>
+<li><strong>Kenji Raizen</strong> (2022, UPF) — <em>"The Social Contract and Need of Conscription on Current Japan."</em></li>
+<li><strong>Ecenur Dede</strong> (2022, UPF) — <em>"Challenges of Modernity and Modernization."</em></li>
+<li><strong>Alberto González</strong> (2022, UPF) — <em>"Why not nationalism?"</em></li>
+<li><strong>Rima El Chaker</strong> (2021, UPF) — <em>"Government of the people, by the people, for the people! — A European constitution based on a social contract?"</em></li>
+<li><strong>Roland Moore</strong> (2021, UPF) — <em>"Modern problems require modern ideas: Why responsibility is not a matter of territorial confinement? — A globalist approach."</em></li>
+<li><strong>Marina Vinardell</strong> (2021, UPF) — <em>"The left and the nation: a reconciliation."</em></li>
+<li><strong>Laura Castel</strong> (2019, UOC) — <em>"Anàlisi del discurs de les elits polítiques al Senat espanyol i de la tramitació seguida durant el procés regulat a l'article 155 de la Constitució espanyola."</em></li>
+<li><strong>Ivan Gonzalez Galdeano</strong> (2018, UOC) — <em>"Bicameralismo y Federalismo. Una aproximación a la importancia de la Cámara territorial en el sistema federal."</em></li>
+<li><strong>Marina Muñoz</strong> (2018, UOC) — <em>"Anàlisi feminista de la legitimitat de la democràcia i dels índex de democràcia."</em></li>
+<li><strong>Cinta Vergés</strong> (2018, UOC) — <em>"La educación cívica: su relevancia para la democracia y el caso español."</em></li>
+<li><strong>Seda Hakobyan</strong> (2016, UOC) — <em>"Estudi comparat de l'esquerra alternativa independentista. Factors explicatius de l'aparició de l'esquerra alternativa independentista a Catalunya i Quebec."</em></li>
+</ul>
+
+## Academic Service, Leadership & Governance
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2025 – present</td>
+  <td class="cv-body"><strong>Secretary of the Department of Political and Social Sciences</strong>, Universitat Pompeu Fabra (also served in 2024).</td>
+</tr>
+<tr>
+  <td class="cv-date">Current</td>
+  <td class="cv-body"><strong>Departmental Liaison (Official Representative) with the ECPR</strong> (<a href="https://ecpr.eu/">European Consortium for Political Research</a>), Department of Political and Social Sciences, UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2021 – present</td>
+  <td class="cv-body"><strong>Member of the Academic Committee</strong> (<em>Comissió Acadèmica</em> for MA and PhD programmes), UPF; lead drafter of the new <em>Master in Governance</em> proposal (launched 2025–2026) and member of the PhD training reform working group.</td>
+</tr>
+<tr>
+  <td class="cv-date">2021 – 2024</td>
+  <td class="cv-body"><strong>Coordinator of the Master in Current Democracies</strong>, UPF (including institutional coordination with LMU Munich).</td>
+</tr>
+<tr>
+  <td class="cv-date">2021 – 2024</td>
+  <td class="cv-body"><strong>Coordinator of the Political Theory Research Group (GRTP / SPTG)</strong>, UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2023</td>
+  <td class="cv-body"><strong>President of the Academic Council for the Clarity Agreement</strong> (<em>Consell Acadèmic per a l'Acord de Claredat</em>), Government of Catalonia.</td>
+</tr>
+<tr>
+  <td class="cv-date">2023</td>
+  <td class="cv-body"><strong>Academic Coordinator</strong>, <em>Self-Determination Caucus: Democracia, Diversidad, Diálogo, Decisión</em>.</td>
+</tr>
+<tr>
+  <td class="cv-date">2021 – 2022</td>
+  <td class="cv-body"><strong>Academic Coordinator (Political Science)</strong>, Interuniversity BA in Philosophy, Politics and Economics (FPE), UPF–UAB.</td>
+</tr>
+<tr>
+  <td class="cv-date">Ongoing</td>
+  <td class="cv-body"><strong>Editorial &amp; Advisory Boards:</strong> Editorial Board member, <em>European Politics and Society</em> (EPS); Advisory Board member, <em>European Public Mosaic</em> (EPuM).</td>
+</tr>
+<tr>
+  <td class="cv-date">2018</td>
+  <td class="cv-body"><strong>Academic Director</strong>, Barcelona International Summer School, UPF.</td>
+</tr>
+<tr>
+  <td class="cv-date">2018</td>
+  <td class="cv-body"><strong>Conference Organizer</strong>, <em>"Intégration, fédéralisme, sécessionnisme : approches comparées des dynamiques territoriales dans l'Union Européenne"</em>, Casa de Velázquez &amp; UPF.</td>
+</tr>
+</table>
+
+### Peer Reviewing (Selection)
+
+<p><em>Argumenta Philosophica</em>; <em>Canadian Journal of Legal Studies</em>; <em>Canadian Journal of Political Science</em>; <em>Ethnopolitics</em>; <em>Eunomía</em>; <em>European Journal of Political Research</em>; <em>European Journal of Political Theory</em>; <em>European Union Politics</em>; <em>Journal of Medical Studies</em>; <em>Nationalities Papers</em>; <em>Nations and Nationalism</em>; <em>Publius: The Journal of Federalism</em>; <em>Ramon Llull Journal of Applied Ethics</em>; <em>Regional &amp; Federal Studies</em>; <em>Revista de Llengua i Dret</em>; <em>Studies in Ethnicity and Nationalism</em>; <em>Territory, Politics, Governance</em>.</p>
+
+## Selected Conferences & Workshops
+
+<ul class="cv-bullets">
+<li><strong>CES International Conference of Europeanists</strong> (Lyon, July 2024): "Modelling constitutional politics in diverse federations" (with D. Cetrà); "Why independence referendums?" (with J.-B. Harguindéguy); Panel Chair: <em>"Secession by law? Exploring Agreed and Non-agreed Referendums"</em>.</li>
+<li><strong>Agenda for the Brexit Workshop</strong> (Milano, April 2022): "Brexit and Catalan Secessionism: Lessons from a Distorted Analogy" (with D. Cetrà &amp; N. Franco-Guillén).</li>
+<li><strong>ECPR Joint Sessions</strong> (Online, April 2022): "Brexit and Catalan secessionism: lessons from a distorted analogy."</li>
+<li><strong>Secession and the International Liberal Order Workshop</strong> (Online, November 2021): "A Political Theory of Secession."</li>
+<li><strong>Rawls International Symposium</strong> (Girona, October 2021): "'You are stealing our future!' The just savings principle and the circumstances of politics facing climate change."</li>
+<li><strong>ECPR Joint Sessions</strong> (Online, April 2021): "Can Women Take the Floor in Parliament? Evidence from the Spanish Lower Chamber" (with J.-J. Vallbé &amp; M. Muñoz-Puig).</li>
+<li><strong>Association for Social and Political Philosophy</strong> (Newcastle, May 2019): "Moralism and realism in theories of secession."</li>
+<li><strong>Frontiers of Democracy</strong> (Frankfurt, September 2018): "Catalonia beyond the deadlock."</li>
+<li><strong>Responses to Secessionism in Advanced Democracies</strong> (Instituto Elcano, Oxford, March 2017): "Justice in theories of secession: federal approaches."</li>
+<li><strong>IACFS Annual Conference</strong> (New Delhi, November 2016): "Measuring self-government: normative and empirical pitfalls. The Spanish case."</li>
+<li><strong>IPSA World Congress</strong> (Poznań, July 2016): "Inter-territorial fiscal redistribution and distributive justice in Canada and Spain."</li>
+<li><strong>Société québécoise de science politique (SQSP)</strong> (Québec, May 2016): "Éducation à la citoyenneté en Espagne : quel avenir ?"</li>
+<li><strong>La démocratie référendaire dans les États plurinationaux</strong> (Rimouski, October 2015): "Sécession et désaccord en Espagne et en Catalogne. Une analyse normative du droit à décider par référendum" (with A. Binette).</li>
+<li><strong>Colloque du CRIDAQ à l'ACFAS</strong> (Rimouski, May 2015): "Le cas de la Catalogne : l'autodétermination, le fédéralisme ou la sécession ?" (with A.-G. Gagnon).</li>
+<li><strong>Midwest Political Science Association (MPSA)</strong> (Chicago, April 2015): "Is Cosmopolitan Secessionism Possible in Liberal Democratic Contexts?"; "The Morality of Unionism and Secessionism in Spain"; Panel Chair: <em>"Theorizing Political Agency"</em>.</li>
+<li><strong>Referenda and Independence: Use and Misuse of Popular Consultations</strong> (Kingston, November 2014): "The Catalan referendum case."</li>
+<li><strong>Hospitality Now</strong> (Sciences Po, Paris, June 2014): "The PAH case as a 'hospitality movement'."</li>
+<li><strong>ECPR General Conference</strong> (Bordeaux, September 2013): "Liberalism and secession — Catalan Separatism: From Regionalism to 'Independence in Europe'."</li>
+<li><strong>AECPA Congress</strong> (Sevilla, September 2013): "La teoría normativa de la secesión en estados plurinacionales."</li>
+<li><strong>New Policies of Accommodating Diversity</strong> (Konstanz, June 2013): "The difficult marriage of political divorce."</li>
+<li><strong>Recognition and Redistribution in Multinational Federations</strong> (Leuven, May 2013): "Political Recognition. From Regionalism to Secessionism: The Catalan Case" (with F. Requejo).</li>
+<li><strong>IPSA World Congress</strong> (Madrid, July 2012): "How secessionism is legitimized in Catalonia, Scotland and Quebec"; Panel Chair: <em>Territorial Politics</em>.</li>
+<li><strong>International Conference on State Secession and Separation in Europe and Asia</strong> (Hong Kong, December 2009): "Secession: Political theory and empirical evidence. The case of the Basque Country" (with F. Requejo).</li>
+<li><strong>ECPR General Conference</strong> (Potsdam, September 2009): "Nationalist radicalisation and secessionist justification: the Catalan case."</li>
+</ul>
+
+## Specialized Methodological & Academic Training
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2015</td>
+  <td class="cv-body"><strong>Winter School on Federalism and Governance</strong>, "Federalism and democratic participation", EURAC — Innsbruck (Austria) &amp; Bolzano/Bozen (Italy).</td>
+</tr>
+<tr>
+  <td class="cv-date">2011</td>
+  <td class="cv-body"><strong>Atlas.ti</strong> &amp; <strong>UCINET (Network Analysis)</strong>, Department of Political and Social Sciences, UPF, Barcelona.</td>
+</tr>
+<tr>
+  <td class="cv-date">2010</td>
+  <td class="cv-body"><strong>ECPR Summer School on Federalism, Regionalism and Public Policy</strong>, University of Edinburgh.</td>
+</tr>
+<tr>
+  <td class="cv-date">2009</td>
+  <td class="cv-body"><strong>ECPR Summer School in Methods and Techniques:</strong> Grounded Theory as a means of interpretative analysis, University of Ljubljana.</td>
+</tr>
+</table>
+
+## Outreach & Public Engagement (Selection)
+
+::: {.cv-prose-list}
+<p><strong>Academic Blogs:</strong> <em>The Loop</em> (ECPR), <em>The Conversation</em>, <em>Justice Everywhere</em>, <em>Centre on Constitutional Change</em>, <em>Fifty Shades of Federalism</em>, <em>E-International Relations</em>, <em>Agenda Pública</em>.</p>
+<p><strong>Op-Eds &amp; Press:</strong> <em>Diari Ara</em>, <em>Nació Digital</em>, <em>El Nacional</em>, <em>Libération</em>, <em>CTXT</em>, <em>Deia</em>, <em>Libertalia</em>.</p>
+<p><strong>Broadcast Media:</strong> TV3, TVE, France 3, CNN, Radio-Canada, Al Jazeera.</p>
+<p><strong>Podcasts:</strong> <em>Science for Policy</em> ("Scientific expertise in conflict resolution"), <em>L'Europa de Demà</em> (Gerard Miret / Jordi Amat), <em>La Segona Volta</em> (Marc Guinjoan / Toni Rodon).</p>
+<p><strong>Former Blogs:</strong> Co-founder and contributor, <em>El Pati Descobert</em> (<em>Diari Ara</em>, <em>Nació Digital</em>; with Marc Guinjoan and Toni Rodon).</p>
+:::
+
+## Career Breaks
+
+<table class="cv-table">
+<tr>
+  <td class="cv-date">2025 – 2026</td>
+  <td class="cv-body">Teaching reduction (30 hours, paternity).</td>
+</tr>
+<tr>
+  <td class="cv-date">2024 – 2025</td>
+  <td class="cv-body">Teaching reduction (50 hours, paternity).</td>
+</tr>
+<tr>
+  <td class="cv-date">2024</td>
+  <td class="cv-body">Paternity leave (March–April &amp; September–November 2024).</td>
+</tr>
+<tr>
+  <td class="cv-date">2019</td>
+  <td class="cv-body">Paternity leave (March–May 2019).</td>
+</tr>
+</table>
