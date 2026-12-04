@@ -515,12 +515,14 @@ format:
 <li><strong>Parnian Jowkar</strong> (2023–present, <em>in progress</em>) — <em>"Farming to the Future: Intergenerational Justice in Agriculture"</em>, UPF.</li>
 </ul>
 
-### MA Thesis Supervision (19 supervised theses)
+### MA Thesis Supervision (21 supervised theses)
 
 <ul class="cv-bullets">
 <li><strong>Humberto Azpurua</strong> (2026, UPF) — <em>"From Congress to Assembly: Institutional Design Deficiencies Enabling Executive Dominance in Venezuela."</em></li>
 <li><strong>Kamilla Kibirov</strong> (2026, UPF) — <em>"Talking the Talk: Normative Power Europe and the Uyghur Human Rights Violations in Xinjiang, in the Face of Chinese Economic Dependence."</em></li>
 <li><strong>Pol Serra</strong> (2026, UPF) — <em>"Federalism to Save Democracy? The Protective Effect of Power-Sharing Against Democratic Backsliding."</em></li>
+<li><strong>Zachary Herford</strong> (2025, UPF) — <em>"United Kingdom, Divided Citizenships? A Comparative Analysis of Citizenship Education in the Four Nations of the UK."</em></li>
+<li><strong>Kieran Kreiner</strong> (2025, UPF) — <em>"Betrayal and Mimesis: Girardian Additions to Civil War Theory."</em></li>
 <li><strong>Arnau Mañas</strong> (2024, UPF) — <em>"Taiwan's economic independence: The importance of the trade triangle between China, Taiwan and the United States."</em></li>
 <li><strong>Parnian Jowkar</strong> (2023, UPF) — <em>"Malibu Surfers &amp; Economic Justice. A Rawlsian Examination of the Universal Basic Income and Reciprocity Argument."</em></li>
 <li><strong>Joana Pena</strong> (2023, UPF) — <em>"Languages Within Liberal Democracies: Can Coercive Measures to Protect Minority Languages Be Considered Fair?"</em></li>

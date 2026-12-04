@@ -26,6 +26,8 @@ header:
 * **Humberto Azpurua** (2026) — *"From Congress to Assembly: Institutional Design Deficiencies Enabling Executive Dominance in Venezuela"*, Universitat Pompeu Fabra.
 * **Kamilla Kibirov** (2026) — *"Talking the Talk: Normative Power Europe and the Uyghur Human Rights Violations in Xinjiang, in the Face of Chinese Economic Dependence"*, Universitat Pompeu Fabra.
 * **Pol Serra** (2026) — *"Federalism to Save Democracy? The Protective Effect of Power-Sharing Against Democratic Backsliding"*, Universitat Pompeu Fabra.
+* **Zachary Herford** (2025) — *"United Kingdom, Divided Citizenships? A Comparative Analysis of Citizenship Education in the Four Nations of the UK"*, Universitat Pompeu Fabra.
+* **Kieran Kreiner** (2025) — *"Betrayal and Mimesis: Girardian Additions to Civil War Theory"*, Universitat Pompeu Fabra.
 * **Arnau Mañas** (2024) — *"Taiwan's economic independence: The importance of the trade triangle between China, Taiwan and the United States"*, Universitat Pompeu Fabra.
 * **Parnian Jowkar** (2023) — *"Malibu Surfers & Economic Justice. A Rawlsian Examination of the Universal Basic Income and Reciprocity Argument"*, Universitat Pompeu Fabra.
 * **Joana Pena** (2023) — *"Languages Within Liberal Democracies: Can Coercive Measures to Protect Minority Languages Be Considered Fair?"*, Universitat Pompeu Fabra.
