@@ -23,6 +23,7 @@ header:
 
 ### Op-eds and Political Commentary
 
+* Així s'ha construit la nova hegemonia del sobiranisme d'esquerres (06/12/2026) — [Nació Digital](https://naciodigital.cat/politica/aixi-sha-construit-la-nova-hegemonia-del-sobiranisme-desquerres.html)
 * Els tres de Cardiff pel dret a decidir i una fractura constitucional (14/09/2026) — [Nació Digital](https://naciodigital.cat/internacional/els-tres-de-cardiff-pel-dret-a-decidir-i-una-fractura-constitucional.html)
 * Catalunya Last Call: «Hem de recuperar una etiqueta com la del catalanisme» (interview, 02/08/2026) — [Nació Digital](https://naciodigital.cat/politica/marc-sanjaume-politoleg-hem-de-recuperar-una-etiqueta-com-la-del-catalanisme.html)
 * L'extrema dreta pren posicions per omplir el buit del post-Procés (06/05/2026) — [Ara](https://www.ara.cat/politica/l-extrema-dreta-pren-posicions-omplir-buit-postproces_129_5728074.html)
