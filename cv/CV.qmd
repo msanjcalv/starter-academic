@@ -258,6 +258,7 @@ format:
 ### Book Reviews
 
 <ol class="pub-list" reversed>
+<li><strong>Sanjaume-Calvet, M.</strong> (2026). "La bèstia que ens mancava" [Review of T. Hobbes, <em>Leviatan. O la matèria, forma i poder d'una república eclesiàstica i civil</em>, Edicions de la Universitat de Barcelona, 2026]. <em>Revista de Llengua i Dret</em>, 86, 331–335. <a href="https://doi.org/10.58992/rld.i86.2026.4717">doi:10.58992/rld.i86.2026.4717</a></li>
 <li><strong>Sanjaume-Calvet, M.</strong> (2023). "The secessionist's Prince." <em>Regional &amp; Federal Studies</em>, 34(5), 859–860.</li>
 <li><strong>Sanjaume-Calvet, M.</strong> (2022). "Un diccionari en defensa de la democràcia" [Review of <em>Diccionari de l'activitat parlamentària</em>, Parlament de Catalunya / TERMCAT]. <em>Revista de Llengua i Dret</em>, 77, 286–288.</li>
 <li><strong>Sanjaume-Calvet, M.</strong> (2022). "Comparative federalism and Covid-19. Combating the pandemic." <em>Regional &amp; Federal Studies</em>.</li>

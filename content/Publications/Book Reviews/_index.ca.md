@@ -12,6 +12,8 @@ header:
   image: ""
 ---
 
+1. Sanjaume-Calvet, M. (2026). ["La bèstia que ens mancava"](https://doi.org/10.58992/rld.i86.2026.4717). Recensió de Thomas Hobbes (2026), *Leviatan. O la matèria, forma i poder d’una república eclesiàstica i civil*, Edicions de la Universitat de Barcelona. *Revista de Llengua i Dret*, 86, 331–335. https://doi.org/10.58992/rld.i86.2026.4717
+
 1. Sanjaume-Calvet, M. (2023). ["The secessionist’s Prince"](https://doi.org/10.1080/13597566.2023.2222674). *Regional & Federal Studies*, 34(5), 859–860. https://doi.org/10.1080/13597566.2023.2222674
 
 1. Sanjaume-Calvet, M. (2022). ["Un diccionari en defensa de la democràcia"](https://doi.org/10.2436/rld.i77.2022.3827). Recensió del Parlament de Catalunya, Departament de la Presidència i TERMCAT (2022), *Diccionari de l’activitat parlamentària*. *Revista de Llengua i Dret*, 77, 286–288.
