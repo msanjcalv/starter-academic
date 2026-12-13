@@ -1020,6 +1020,49 @@ ul.network-icon a:focus {
   color: #94a3b8;
 }
 
+.article-citation {
+  font-size: 0.8rem;
+  color: #64748b;
+  line-height: 1.42;
+  margin: 0 0 0.7rem;
+}
+
+.dark .article-citation {
+  color: #94a3b8;
+}
+
+.book-cta--pdf {
+  background-color: #B02A37;
+  border-color: #B02A37;
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(176, 42, 55, 0.18);
+}
+
+.book-cta--pdf i {
+  font-size: 0.76rem;
+  opacity: 0.95;
+}
+
+.book-cta--pdf:hover,
+.book-cta--pdf:focus {
+  background-color: #8D1F2A;
+  border-color: #8D1F2A;
+  color: #ffffff;
+}
+
+.dark .book-cta--pdf {
+  background-color: #F0808A;
+  border-color: #F0808A;
+  color: #0f172a;
+}
+
+.dark .book-cta--pdf:hover,
+.dark .book-cta--pdf:focus {
+  background-color: #F7A3AB;
+  border-color: #F7A3AB;
+  color: #0f172a;
+}
+
 @media (max-width: 639.98px) {
   .book-card--chapter {
     grid-template-columns: 1fr;

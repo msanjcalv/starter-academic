@@ -1,0 +1,78 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Parent }}
+  <nav class="pub-category-nav" aria-label="{{ .Title }}">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.articles }}{{ $count = len . }}{{ end }}
+    {{ with .Params.books }}{{ $count = len . }}{{ end }}
+    {{ with .Params.chapters }}{{ $count = len . }}{{ end }}
+    {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
+    <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
+      <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      <span class="pub-tab-count">{{ $count }}</span>
+    </a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  {{ $ctaLabel := .Params.cta_label | default "Journal / DOI" }}
+  {{ with .Params.articles }}
+  {{ $total := len . }}
+  <section class="book-showcase book-showcase--chapters" aria-label="{{ $current.Title }}">
+    {{ range $idx, $art := . }}
+    {{ $num := sub $total $idx }}
+    <article class="book-card book-card--chapter">
+      <div class="book-cover-col">
+        <a class="book-cover-link" href="{{ $art.url }}" target="_blank" rel="noopener" aria-label="{{ $art.title }}">
+          <div class="book-cover-frame">
+            <img src="{{ $art.cover | relURL }}" alt="{{ $art.journal }}" class="book-cover-img" loading="lazy">
+          </div>
+        </a>
+      </div>
+
+      <div class="book-info">
+        <div class="book-meta-row">
+          <span class="chapter-num">#{{ $num }}</span>
+          <span class="book-year">{{ $art.year }}</span>
+          <span class="book-role review-journal-pill">{{ $art.journal }}</span>
+        </div>
+
+        <h2 class="book-title book-title--chapter">
+          <a href="{{ $art.url }}" target="_blank" rel="noopener">{{ $art.title }}</a>
+        </h2>
+
+        <p class="chapter-authors">{{ $art.authors }}</p>
+
+        <p class="article-citation">
+          <em>{{ $art.journal }}</em>{{ with $art.citation }}, {{ . }}{{ end }}
+        </p>
+
+        {{ with $art.abstract }}
+        <p class="book-abstract">{{ . }}</p>
+        {{ end }}
+
+        <div class="book-actions">
+          {{ with $art.pdf }}
+          <a class="book-cta book-cta--pdf" href="{{ . | relURL }}" target="_blank" rel="noopener">
+            <i class="fas fa-file-pdf" aria-hidden="true"></i>
+            <span>PDF</span>
+          </a>
+          {{ end }}
+          <a class="book-cta" href="{{ $art.url }}" target="_blank" rel="noopener">
+            <span>{{ $ctaLabel }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+
+{{- end -}}

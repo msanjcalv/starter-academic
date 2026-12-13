@@ -8,6 +8,7 @@
   <nav class="pub-category-nav" aria-label="{{ .Title }}">
     {{ range .Sections.ByWeight }}
     {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.articles }}{{ $count = len . }}{{ end }}
     {{ with .Params.books }}{{ $count = len . }}{{ end }}
     {{ with .Params.chapters }}{{ $count = len . }}{{ end }}
     {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
