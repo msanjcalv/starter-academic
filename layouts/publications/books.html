@@ -1,0 +1,74 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Parent }}
+  <nav class="pub-category-nav" aria-label="{{ .Title }}">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.books }}{{ $count = len . }}{{ end }}
+    <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
+      <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      <span class="pub-tab-count">{{ $count }}</span>
+    </a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  {{ $ctaLabel := .Params.cta_label | default "Publisher page" }}
+  {{ with .Params.books }}
+  <section class="book-showcase" aria-label="{{ $current.Title }}">
+    {{ range . }}
+    <article class="book-card">
+      <div class="book-cover-col">
+        <a class="book-cover-link" href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .title }}">
+          <div class="book-cover-frame">
+            <img src="{{ .cover | relURL }}" alt="{{ .title }}" class="book-cover-img" loading="lazy">
+          </div>
+        </a>
+      </div>
+
+      <div class="book-info">
+        <div class="book-meta-row">
+          <span class="book-year">{{ .year }}</span>
+          {{ with .role }}
+          <span class="book-role">{{ . }}</span>
+          {{ end }}
+          {{ with .award }}
+          <span class="book-award"><i class="fas fa-award" aria-hidden="true"></i> {{ . }}</span>
+          {{ end }}
+        </div>
+
+        <h2 class="book-title">
+          <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+        </h2>
+        {{ with .subtitle }}
+        <p class="book-subtitle">{{ . }}</p>
+        {{ end }}
+
+        <p class="book-byline">
+          <span class="book-authors">{{ .authors }}</span>
+          <span class="book-sep" aria-hidden="true">&middot;</span>
+          <span class="book-publisher">{{ .publisher }}</span>
+        </p>
+
+        {{ with .abstract }}
+        <p class="book-abstract">{{ . }}</p>
+        {{ end }}
+
+        <div class="book-actions">
+          <a class="book-cta" href="{{ .url }}" target="_blank" rel="noopener">
+            <span>{{ $ctaLabel }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+
+{{- end -}}

@@ -589,6 +589,346 @@ ul.network-icon a:focus {
   color: #F0808A;
 }
 
+// ---- Books Editorial Showcase ----
+.book-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.book-card {
+  display: grid;
+  grid-template-columns: 152px 1fr;
+  gap: 1.65rem;
+  align-items: start;
+  padding: 1.45rem 1.65rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e5ec;
+  border-left: 3px solid #B02A37;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+  border-color: #dfb8bc;
+  border-left-color: #b68b22;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+.book-cover-col {
+  width: 152px;
+}
+
+.book-cover-link {
+  display: block;
+  text-decoration: none !important;
+}
+
+.book-cover-frame {
+  position: relative;
+  border-radius: 3px;
+  overflow: hidden;
+  background-color: #f1f3f6;
+  box-shadow:
+    0 10px 22px rgba(15, 23, 42, 0.14),
+    0 2px 6px rgba(15, 23, 42, 0.08);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.book-cover-frame::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  border-radius: 3px;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.06) 3.5%,
+    rgba(15, 23, 42, 0.1) 6.5%,
+    rgba(15, 23, 42, 0) 12%
+  );
+}
+
+.book-card:hover .book-cover-frame {
+  transform: translateY(-3px);
+  box-shadow:
+    0 14px 28px rgba(15, 23, 42, 0.18),
+    0 4px 10px rgba(15, 23, 42, 0.1);
+}
+
+.book-cover-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.book-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.book-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.55rem;
+}
+
+.book-year {
+  display: inline-block;
+  padding: 0.08rem 0.52rem;
+  border-radius: 999px;
+  background-color: rgba(176, 42, 55, 0.09);
+  color: #B02A37;
+  border: 1px solid rgba(176, 42, 55, 0.2);
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.book-role {
+  display: inline-block;
+  padding: 0.08rem 0.52rem;
+  border-radius: 999px;
+  background-color: #f1f3f6;
+  color: #4a5568;
+  border: 1px solid #e2e5ec;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.book-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.08rem 0.58rem;
+  border-radius: 999px;
+  background-color: rgba(182, 139, 34, 0.13);
+  color: #6b5314;
+  border: 1px solid rgba(182, 139, 34, 0.3);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.book-award i {
+  color: #b68b22;
+  font-size: 0.7rem;
+}
+
+.book-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.28;
+  margin: 0 0 0.18rem;
+  color: #1f2937;
+}
+
+.book-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.book-title a:hover,
+.book-title a:focus {
+  color: #B02A37;
+  text-decoration: none;
+}
+
+.book-subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 0.94rem;
+  font-style: italic;
+  color: #4a5568;
+  line-height: 1.38;
+  margin: 0 0 0.5rem;
+}
+
+.book-byline {
+  font-size: 0.84rem;
+  line-height: 1.48;
+  color: #4a5568;
+  margin: 0.15rem 0 0.75rem;
+}
+
+.book-authors {
+  font-weight: 600;
+  color: #334155;
+}
+
+.book-sep {
+  margin: 0 0.35rem;
+  color: #94a3b8;
+}
+
+.book-publisher {
+  color: #64748b;
+}
+
+.book-abstract {
+  font-size: 0.86rem;
+  line-height: 1.62;
+  color: #374151;
+  margin: 0 0 0.95rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid #edf0f5;
+}
+
+.book-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.book-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.28rem 0.78rem;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #B02A37;
+  background-color: rgba(176, 42, 55, 0.05);
+  border: 1px solid rgba(176, 42, 55, 0.28);
+  text-decoration: none !important;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.book-cta i {
+  font-size: 0.68rem;
+  opacity: 0.85;
+}
+
+.book-cta:hover,
+.book-cta:focus {
+  background-color: #B02A37;
+  border-color: #B02A37;
+  color: #ffffff;
+  text-decoration: none !important;
+}
+
+// Dark mode overrides for Books Showcase
+.dark .book-card {
+  background-color: #1e293b;
+  border-color: #334155;
+  border-left-color: #F0808A;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+}
+
+.dark .book-card:hover {
+  border-color: #475569;
+  border-left-color: #d9b45a;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+.dark .book-cover-frame {
+  background-color: #0f172a;
+  box-shadow:
+    0 12px 26px rgba(0, 0, 0, 0.48),
+    0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+.dark .book-cover-frame::after {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .book-year {
+  background-color: rgba(240, 128, 138, 0.14);
+  color: #F0808A;
+  border-color: rgba(240, 128, 138, 0.3);
+}
+
+.dark .book-role {
+  background-color: rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+.dark .book-award {
+  background-color: rgba(217, 180, 90, 0.15);
+  color: #e6cb82;
+  border-color: rgba(217, 180, 90, 0.32);
+}
+
+.dark .book-award i {
+  color: #d9b45a;
+}
+
+.dark .book-title {
+  color: #f8fafc;
+}
+
+.dark .book-title a:hover,
+.dark .book-title a:focus {
+  color: #F0808A;
+}
+
+.dark .book-subtitle {
+  color: #94a3b8;
+}
+
+.dark .book-byline {
+  color: #94a3b8;
+}
+
+.dark .book-authors {
+  color: #e2e8f0;
+}
+
+.dark .book-sep {
+  color: #64748b;
+}
+
+.dark .book-publisher {
+  color: #94a3b8;
+}
+
+.dark .book-abstract {
+  color: #cbd5e1;
+  border-top-color: #273549;
+}
+
+.dark .book-cta {
+  color: #F0808A;
+  background-color: rgba(240, 128, 138, 0.09);
+  border-color: rgba(240, 128, 138, 0.35);
+}
+
+.dark .book-cta:hover,
+.dark .book-cta:focus {
+  background-color: #F0808A;
+  border-color: #F0808A;
+  color: #0f172a;
+}
+
+@media (max-width: 639.98px) {
+  .book-card {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    padding: 1.25rem;
+  }
+
+  .book-cover-col {
+    width: 165px;
+    margin: 0 auto;
+  }
+}
+
 // ---- Publication Action Buttons ----
 // Primary action (PDF): solid deep burgundy fill for clear visual hierarchy
 a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"],

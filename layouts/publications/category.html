@@ -8,6 +8,7 @@
   <nav class="pub-category-nav" aria-label="{{ .Title }}">
     {{ range .Sections.ByWeight }}
     {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.books }}{{ $count = len . }}{{ end }}
     <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
       <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
       <span class="pub-tab-count">{{ $count }}</span>
