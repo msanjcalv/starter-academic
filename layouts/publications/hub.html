@@ -11,6 +11,8 @@
     {{ range .Sections.ByWeight }}
     {{ $count := len (findRE "<li[ >]" .Content) }}
     {{ with .Params.books }}{{ $count = len . }}{{ end }}
+    {{ with .Params.chapters }}{{ $count = len . }}{{ end }}
+    {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
     <a class="pub-category-card" href="{{ .RelPermalink }}">
       <div class="pub-category-card-head">
         <span class="pub-category-icon" aria-hidden="true">

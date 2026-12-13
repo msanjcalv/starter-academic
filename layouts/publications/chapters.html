@@ -1,0 +1,77 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Parent }}
+  <nav class="pub-category-nav" aria-label="{{ .Title }}">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.books }}{{ $count = len . }}{{ end }}
+    {{ with .Params.chapters }}{{ $count = len . }}{{ end }}
+    {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
+    <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
+      <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      <span class="pub-tab-count">{{ $count }}</span>
+    </a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  {{ $inLabel := .Params.in_label | default "In" }}
+  {{ $ctaLabel := .Params.cta_label | default "Chapter link" }}
+  {{ with .Params.chapters }}
+  {{ $total := len . }}
+  <section class="book-showcase book-showcase--chapters" aria-label="{{ $current.Title }}">
+    {{ range $idx, $ch := . }}
+    {{ $num := sub $total $idx }}
+    <article class="book-card book-card--chapter">
+      <div class="book-cover-col">
+        <a class="book-cover-link" href="{{ $ch.url }}" target="_blank" rel="noopener" aria-label="{{ $ch.title }}">
+          <div class="book-cover-frame">
+            <img src="{{ $ch.cover | relURL }}" alt="{{ $ch.book }}" class="book-cover-img" loading="lazy">
+          </div>
+        </a>
+      </div>
+
+      <div class="book-info">
+        <div class="book-meta-row">
+          <span class="chapter-num">#{{ $num }}</span>
+          <span class="book-year">{{ $ch.year }}</span>
+          {{ with $ch.location }}
+          <span class="book-role">{{ . }}</span>
+          {{ end }}
+        </div>
+
+        <h2 class="book-title book-title--chapter">
+          <a href="{{ $ch.url }}" target="_blank" rel="noopener">{{ $ch.title }}</a>
+        </h2>
+
+        <p class="chapter-authors">{{ $ch.authors }}</p>
+
+        <p class="chapter-host">
+          <span class="chapter-in">{{ $inLabel }}</span>
+          {{ with $ch.editors }}<span class="chapter-editors">{{ . }},</span> {{ end }}<em class="chapter-book-title">{{ $ch.book }}</em>
+          <span class="book-sep" aria-hidden="true">&middot;</span>
+          <span class="book-publisher">{{ $ch.publisher }}</span>
+        </p>
+
+        {{ with $ch.abstract }}
+        <p class="book-abstract">{{ . }}</p>
+        {{ end }}
+
+        <div class="book-actions">
+          <a class="book-cta" href="{{ $ch.url }}" target="_blank" rel="noopener">
+            <span>{{ $ctaLabel }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+
+{{- end -}}

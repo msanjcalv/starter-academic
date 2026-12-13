@@ -1,0 +1,77 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Parent }}
+  <nav class="pub-category-nav" aria-label="{{ .Title }}">
+    {{ range .Sections.ByWeight }}
+    {{ $count := len (findRE "<li[ >]" .Content) }}
+    {{ with .Params.books }}{{ $count = len . }}{{ end }}
+    {{ with .Params.chapters }}{{ $count = len . }}{{ end }}
+    {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
+    <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
+      <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      <span class="pub-tab-count">{{ $count }}</span>
+    </a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  {{ $reviewOfLabel := .Params.review_of_label | default "Review of" }}
+  {{ $ctaLabel := .Params.cta_label | default "Read review" }}
+  {{ with .Params.reviews }}
+  {{ $total := len . }}
+  <section class="book-showcase book-showcase--chapters" aria-label="{{ $current.Title }}">
+    {{ range $idx, $rev := . }}
+    {{ $num := sub $total $idx }}
+    <article class="book-card book-card--chapter">
+      <div class="book-cover-col">
+        <a class="book-cover-link" href="{{ $rev.url }}" target="_blank" rel="noopener" aria-label="{{ $rev.title }}">
+          <div class="book-cover-frame">
+            <img src="{{ $rev.cover | relURL }}" alt="{{ $rev.book_title }}" class="book-cover-img" loading="lazy">
+          </div>
+        </a>
+      </div>
+
+      <div class="book-info">
+        <div class="book-meta-row">
+          <span class="chapter-num">#{{ $num }}</span>
+          <span class="book-year">{{ $rev.year }}</span>
+          <span class="book-role review-journal-pill">{{ $rev.journal }}</span>
+        </div>
+
+        <h2 class="book-title book-title--chapter">
+          <a href="{{ $rev.url }}" target="_blank" rel="noopener">{{ $rev.title }}</a>
+        </h2>
+
+        <p class="chapter-host">
+          <span class="chapter-in">{{ $reviewOfLabel }}</span>
+          <span class="chapter-editors">{{ $rev.book_authors }},</span>
+          <em class="chapter-book-title">{{ $rev.book_title }}</em>
+          {{ with $rev.book_pub }}<span class="book-sep" aria-hidden="true">&middot;</span> <span class="book-publisher">{{ . }}</span>{{ end }}
+        </p>
+
+        <p class="review-citation">
+          <em>{{ $rev.journal }}</em>{{ with $rev.citation }}, {{ . }}{{ end }}
+        </p>
+
+        {{ with $rev.abstract }}
+        <p class="book-abstract">{{ . }}</p>
+        {{ end }}
+
+        <div class="book-actions">
+          <a class="book-cta" href="{{ $rev.url }}" target="_blank" rel="noopener">
+            <span>{{ $ctaLabel }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+
+{{- end -}}

@@ -929,6 +929,110 @@ ul.network-icon a:focus {
   }
 }
 
+// ---- Book Chapters Variant ----
+.book-showcase--chapters {
+  gap: 1.25rem;
+}
+
+.book-card--chapter {
+  grid-template-columns: 122px 1fr;
+  gap: 1.45rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.book-card--chapter .book-cover-col {
+  width: 122px;
+}
+
+.chapter-num {
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+  letter-spacing: 0.01em;
+}
+
+.book-title--chapter {
+  font-size: 1.12rem;
+  line-height: 1.32;
+  margin-bottom: 0.28rem;
+}
+
+.chapter-authors {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.42;
+  margin: 0 0 0.22rem;
+}
+
+.chapter-host {
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: #4a5568;
+  margin: 0 0 0.7rem;
+}
+
+.chapter-in {
+  font-weight: 600;
+  color: #64748b;
+  margin-right: 0.2rem;
+}
+
+.chapter-book-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-style: italic;
+  color: #1f2937;
+}
+
+.dark .chapter-num {
+  color: #94a3b8;
+}
+
+.dark .chapter-authors {
+  color: #e2e8f0;
+}
+
+.dark .chapter-host {
+  color: #94a3b8;
+}
+
+.dark .chapter-in {
+  color: #94a3b8;
+}
+
+.dark .chapter-book-title {
+  color: #f1f5f9;
+}
+
+.review-journal-pill {
+  font-style: italic;
+}
+
+.review-citation {
+  font-size: 0.78rem;
+  color: #64748b;
+  line-height: 1.4;
+  margin: -0.35rem 0 0.7rem;
+}
+
+.dark .review-citation {
+  color: #94a3b8;
+}
+
+@media (max-width: 639.98px) {
+  .book-card--chapter {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+    padding: 1.15rem;
+  }
+
+  .book-card--chapter .book-cover-col {
+    width: 145px;
+    margin: 0 auto;
+  }
+}
+
 // ---- Publication Action Buttons ----
 // Primary action (PDF): solid deep burgundy fill for clear visual hierarchy
 a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"],
