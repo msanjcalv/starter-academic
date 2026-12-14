@@ -8,6 +8,8 @@ header:
   image: ""
 ---
 
+![Media, press, and public political commentary](/media/sections/outreach-media-banner.jpg)
+
 ### Academic Blogs
 
 * When Europe means unity, not pluralism: rethinking conditionality in Ukraine (28/08/2025) — [The Loop (ECPR)](https://theloop.ecpr.eu/when-europe-means-unity-not-pluralism-rethinking-conditionality-in-ukraine/)

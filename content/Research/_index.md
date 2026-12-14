@@ -10,6 +10,8 @@ header:
 
 I am a member of the [Social and Political Theory Research Group](https://www.upf.edu/web/sptg) (SPTG) at Universitat Pompeu Fabra, as well as POLIS, a research group in social and political philosophy at the [Universitat de Barcelona](https://www.ub.edu/) (recognized as an SGR-AQU research group), and a project affiliate of the [Sovereign Performance](https://www.sovereignperformance.be/project/) project (ERC, Ghent University).
 
+![World map of self-determination movements](/media/sections/research-self-determination-map.jpg)
+
 ### Competitive Research Projects
 
 * ***Federalism and democratic backsliding: safeguard or pathway?*** (2026–2028)  

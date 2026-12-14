@@ -10,6 +10,8 @@ header:
 
 Imparteixo docència de grau, màster i programes internacionals (*Study Abroad*) al Departament de Ciències Polítiques i Socials de la [Universitat Pompeu Fabra](https://www.upf.edu/web/politiques/). També col·laboro habitualment en docència i direcció de treballs amb la [Universitat Oberta de Catalunya](https://www.uoc.edu/) (UOC) i l'[Institut Barcelona d'Estudis Internacionals](https://www.ibei.org/) (IBEI), i anteriorment he impartit classes a la Universitat Autònoma de Barcelona (UAB), la Universitat de Girona (UdG) i la Université du Québec à Montréal (UQÀM).
 
+![Aula de la Universitat Pompeu Fabra (Campus de la Ciutadella)](/media/sections/teaching-classroom-upf.jpg)
+
 ## Assignatures
 
 ### 2025–2026

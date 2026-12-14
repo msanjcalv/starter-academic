@@ -10,6 +10,8 @@ header:
 
 I teach undergraduate, master's, and international Study Abroad courses at the Department of Political and Social Sciences of [Universitat Pompeu Fabra](https://www.upf.edu/web/politiques). I also collaborate regularly in teaching and supervision with the [Universitat Oberta de Catalunya](https://www.uoc.edu/) (UOC) and the [Institut Barcelona d'Estudis Internacionals](https://www.ibei.org/) (IBEI), and have previously taught at the Universitat Autònoma de Barcelona (UAB), Universitat de Girona (UdG), and Université du Québec à Montréal (UQÀM).
 
+![Lecture hall at Universitat Pompeu Fabra (Ciutadella Campus)](/media/sections/teaching-classroom-upf.jpg)
+
 ## Courses
 
 ### 2025–2026
