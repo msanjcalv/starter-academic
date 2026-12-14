@@ -8,6 +8,8 @@ header:
   image: ""
 ---
 
+I supervise PhD dissertations as well as MA and BA theses in normative political theory and comparative politics, with a particular focus on democracy, federalism, self-determination, secessionism, territorial conflicts, nationalism, minority rights, social inequality, and the politics of climate change. If you are interested in working with me on a thesis or doctoral project in any of these areas, please feel free to contact me at [marc.sanjaume@upf.edu](mailto:marc.sanjaume@upf.edu).
+
 ## PhD Supervision
 
 ### Completed

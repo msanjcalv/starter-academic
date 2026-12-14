@@ -99,3 +99,5 @@ reports:
     external_label: "Utrecht University"
     abstract: "Investigates how Canada's federal and multicultural architecture accommodates national minorities (Quebec), Indigenous peoples, and large-scale immigration through differentiated citizenship and asymmetric agreements. Drawing on Tocqueville's paradox, it distills institutional lessons for EU citizenship, multilevel governance, and decentralized migration policies."
 ---
+
+I provide policy advisory work, institutional consultancy, and commissioned reports on federalism, self-government, intergovernmental relations, independence referendums, territorial conflict resolution, and the accommodation of national minorities and diversity. Public institutions, parliamentary groups, think tanks, and civil society organizations interested in advisory work or commissioned research can reach me at [marc.sanjaume@upf.edu](mailto:marc.sanjaume@upf.edu).

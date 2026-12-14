@@ -8,6 +8,8 @@ header:
   image: ""
 ---
 
+Dirigeixo tesis doctorals i treballs de final de màster i de grau en teoria política normativa i política comparada, amb un interès especial en la democràcia, el federalisme, l'autodeterminació, el secessionisme, els conflictes territorials, el nacionalisme, els drets de les minories, la desigualtat social i les polítiques del canvi climàtic. Si tens interès a desenvolupar una tesi o un treball de recerca en algun d'aquests àmbits, em pots escriure a [marc.sanjaume@upf.edu](mailto:marc.sanjaume@upf.edu).
+
 ## Direcció de tesis doctorals
 
 ### Tesis defensades

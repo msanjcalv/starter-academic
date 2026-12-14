@@ -103,3 +103,5 @@ reports:
     external_label: "Universitat d'Utrecht"
     abstract: "Examina com l'arquitectura federal i multicultural del Canadà acomoda les minories nacionals (el Quebec), els pobles indígenes i la immigració mitjançant una ciutadania diferenciada i acords asimètrics. A partir de la paradoxa de Tocqueville, n'extreu lliçons institucionals per a la ciutadania europea, la governança multinivell i les polítiques migratòries de la UE."
 ---
+
+Realitzo tasques d'assessorament institucional, consultoria i elaboració d'informes per encàrrec sobre federalisme, autogovern, relacions intergovernamentals, referèndums d'autodeterminació, resolució democràtica de conflictes territorials i acomodació de minories nacionals i diversitat. Les institucions públiques, grups parlamentaris, centres d'estudis o organitzacions interessades en col·laboracions d'assessorament o informes em poden contactar a [marc.sanjaume@upf.edu](mailto:marc.sanjaume@upf.edu).

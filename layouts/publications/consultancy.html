@@ -4,6 +4,9 @@
 
 <div class="universal-wrapper">
   {{ $current := . }}
+  {{ with .Content }}
+  <div class="article-style consultancy-intro">{{ . }}</div>
+  {{ end }}
   {{ with .Params.lead }}
   <div class="consultancy-lead">
     <p class="consultancy-lead-text">{{ . }}</p>
