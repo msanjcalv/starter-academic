@@ -122,10 +122,12 @@ a:focus {
   text-underline-offset: 2px;
 }
 
-// Justify Bio prose across both margins & keep subtle link underline
+// Justify prose paragraphs & abstracts across both margins & keep subtle Bio link underline
 .wg-about .article-style,
 .wg-about .article-style p,
-.wg-about .col-lg-8 > p {
+.wg-about .col-lg-8 > p,
+.article-style p,
+.book-abstract {
   text-align: justify;
   text-justify: inter-word;
 }
