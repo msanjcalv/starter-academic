@@ -3,11 +3,12 @@
 {{ partial "page_header.html" . }}
 
 <div class="universal-wrapper">
+  {{ $hideCounts := .Params.hide_counts | default false }}
   {{ with .Content }}
   <div class="article-style">{{ . }}</div>
   {{ end }}
 
-  <div class="pub-category-grid">
+  <div class="pub-category-grid{{ if eq (.Params.grid_cols | default 3) 2 }} pub-category-grid--two{{ end }}">
     {{ range .Sections.ByWeight }}
     {{ $count := len (findRE "<li[ >]" .Content) }}
     {{ with .Params.articles }}{{ $count = len . }}{{ end }}
@@ -19,7 +20,9 @@
         <span class="pub-category-icon" aria-hidden="true">
           <i class="{{ .Params.icon | default "fas fa-file-alt" }}"></i>
         </span>
+        {{ if not $hideCounts }}
         <span class="pub-category-count">{{ $count }}</span>
+        {{ end }}
       </div>
       <h2 class="pub-category-title">{{ .Params.short_title | default .Title }}</h2>
       {{ with .Params.description }}

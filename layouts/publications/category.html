@@ -4,7 +4,9 @@
 
 <div class="universal-wrapper">
   {{ $current := . }}
+  {{ $hideCounts := .Params.hide_counts | default false }}
   {{ with .Parent }}
+  {{ if .Params.hide_counts }}{{ $hideCounts = true }}{{ end }}
   <nav class="pub-category-nav" aria-label="{{ .Title }}">
     {{ range .Sections.ByWeight }}
     {{ $count := len (findRE "<li[ >]" .Content) }}
@@ -14,16 +16,24 @@
     {{ with .Params.reviews }}{{ $count = len . }}{{ end }}
     <a class="pub-category-tab{{ if eq .RelPermalink $current.RelPermalink }} is-active{{ end }}" href="{{ .RelPermalink }}">
       <span class="pub-tab-label">{{ .Params.short_title | default .Title }}</span>
+      {{ if not $hideCounts }}
       <span class="pub-tab-count">{{ $count }}</span>
+      {{ end }}
     </a>
     {{ end }}
   </nav>
   {{ end }}
 
+  {{ if $hideCounts }}
+  <div class="article-style">
+    {{ .Content }}
+  </div>
+  {{ else }}
   {{ $itemCount := len (findRE "<li[ >]" .Content) }}
   <div class="article-style pub-numbered" {{ printf "style=\"counter-reset: pub-item %d;\"" (add $itemCount 1) | safeHTMLAttr }}>
     {{ .Content | replaceRE "<ol>" "<ol reversed>" | safeHTML }}
   </div>
+  {{ end }}
 </div>
 
 {{- end -}}
