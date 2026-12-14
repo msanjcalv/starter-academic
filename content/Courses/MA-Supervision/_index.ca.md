@@ -1,29 +1,18 @@
 ---
-title: Supervision
-type: single
-view: 2
+title: Direcció de treballs de final de màster
+short_title: Treballs de màster
+type: publications
+layout: category
+weight: 30
+icon: "fas fa-graduation-cap"
+description: "Treballs de final de màster dirigits a la UPF i la UOC en teoria política i política comparada"
+summary: " "
+hide_counts: true
 
 header:
   caption: ""
   image: ""
 ---
-
-I supervise PhD dissertations as well as MA and BA theses in normative political theory and comparative politics, with a particular focus on democracy, federalism, self-determination, secessionism, territorial conflicts, nationalism, minority rights, social inequality, and the politics of climate change. If you are interested in working with me on a thesis or doctoral project in any of these areas, please feel free to contact me at [marc.sanjaume@upf.edu](mailto:marc.sanjaume@upf.edu).
-
-## PhD Supervision
-
-### Completed
-
-* **[Pau Torres](https://pautorres.cat/)** (2022–2026; defended May 2026) — *"Nationalism and Territorial Identities: Understanding the Influence of Education and Insularity"*, Universitat Pompeu Fabra (Joan Oró Scholarship, Generalitat de Catalunya).
-* **[Shahal Khoso](https://shahalkhoso.com/)** (2021–2026; defended October 2026) — *"Postcolonial Federalism: Institutional Legacies, Ethnic Politics, and Fiscal Justice"*, Universitat Pompeu Fabra (Pakistan Government PhD scholarship).
-
-### Ongoing
-
-* **Marcel Birulés** (2026–present) — *"Democracy Under Constraint: democratic legitimacy, ecological crisis and the authoritarian temptation"*, Universitat Pompeu Fabra.
-* **Matteo Giuliani** (2023–present) — *"Rol de los partidos políticos en la demanda, organización y celebración de referéndums de autodeterminación"*, Universitat Pompeu Fabra / Universidad Pablo de Olavide (FPI Scholarship, Spanish Government; co-supervised with Jean-Baptiste Harguindéguy).
-* **Parnian Jowkar** (2023–present) — *"Farming to the Future: Intergenerational Justice in Agriculture"*, Universitat Pompeu Fabra.
-
-## MA Thesis Supervision
 
 * **Humberto Azpurua** (2026) — *"From Congress to Assembly: Institutional Design Deficiencies Enabling Executive Dominance in Venezuela"*, Universitat Pompeu Fabra.
 * **Kamilla Kibirov** (2026) — *"Talking the Talk: Normative Power Europe and the Uyghur Human Rights Violations in Xinjiang, in the Face of Chinese Economic Dependence"*, Universitat Pompeu Fabra.

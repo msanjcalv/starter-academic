@@ -17,6 +17,7 @@ books:
     subtitle: "Never Mind the Ballots"
     authors: "Jean-Baptiste Harguindéguy & Marc Sanjaume-Calvet"
     year: 2026
+    date: "2026-10"
     role: "Monograph"
     publisher: "Palgrave Macmillan Cham"
     url: "https://link.springer.com/book/9783032182999"

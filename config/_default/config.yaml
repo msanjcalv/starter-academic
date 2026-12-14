@@ -22,6 +22,9 @@ languages:
       - name: About
         url: '#about'
         weight: 10
+      - name: Recent
+        url: '#recent'
+        weight: 20
       - name: Publications
         url: /Publications/
         weight: 30
@@ -34,10 +37,6 @@ languages:
         url: /Courses/
         weight: 50
         identifier: "Courses"
-      - name: Supervision
-        url: /Supervision/
-        weight: 55
-        identifier: "Supervision"
       - name: Consultancy
         url: /Consultancy/
         weight: 60
@@ -55,6 +54,9 @@ languages:
       - name: Perfil
         url: '#about'
         weight: 10
+      - name: Recents
+        url: '#recent'
+        weight: 20
       - name: Publicacions
         url: /Publications/
         weight: 30
@@ -67,10 +69,6 @@ languages:
         url: /Courses/
         weight: 50
         identifier: "Courses"
-      - name: Supervisió
-        url: /Supervision/
-        weight: 55
-        identifier: "Supervision"
       - name: Consultoria
         url: /Consultancy/
         weight: 60

@@ -1,0 +1,109 @@
+---
+title: Courses
+type: publications
+layout: category
+weight: 10
+icon: "fas fa-chalkboard-teacher"
+description: "Undergraduate, master's, doctoral, and Study Abroad courses taught since 2008"
+summary: " "
+hide_counts: true
+
+header:
+  caption: ""
+  image: ""
+---
+
+### 2025–2026
+
+* *Federalism, Self-Determination and Multilevel Governance: Comparative Political Theory* — Master in Governance (MA), Universitat Pompeu Fabra (with [Shahal Khoso](https://shahalkhoso.com/))
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Governance (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+
+### 2024–2025
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+* *Research in Political Theory* (elective doctoral course) — PhD Programme in Political and Social Sciences, Universitat Pompeu Fabra (with Prof. Camil Ungureanu)
+
+### 2023–2024
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+* *Society and Politics in Contemporary Spain* — Study Abroad / Summer School, Universitat Pompeu Fabra
+
+### 2022–2023
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+* *Society and Politics in Contemporary Spain* — Study Abroad / Summer School, Universitat Pompeu Fabra
+
+### 2021–2022
+
+* *Democracy and Liberalism: Theoretical and Institutional Features* — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — Bachelor's degree in Political and Administration Sciences (BA), Universitat Pompeu Fabra
+
+### 2020–2021
+
+* [*Democracy and Liberalism: Theoretical and Institutional Features*](https://gestioacademica.upf.edu/doa/consultaPublica/look[conpub]MostrarPubGuiaDocAs) — Master in Current Democracies (MA), Universitat Pompeu Fabra
+* Assistant Professor — Faculty of Law and Political Science, Universitat Oberta de Catalunya (UOC)
+
+### 2019–2020
+
+* *Introduction to Political Science (Introducció a la Ciència Política)* — BA, Universitat Pompeu Fabra (with Prof. Ferran Requejo)
+* [*Democracy and Liberalism: Theoretical and Institutional Features*](https://www.upf.edu/web/masters/master-en-democracies-actuals-nacionalisme-federalisme-i-multiculturalitat) — MA, Universitat Pompeu Fabra (with Prof. Ferran Requejo)
+
+### 2018–2019
+
+* [*Political Thought*](https://drive.google.com/open?id=1-QvxAMjZgyfbnHK7JDJbQ9iIm7EdUaE4) — Universitat Autònoma de Barcelona
+* *Introduction to Political Science (Introducció a la Ciència Política)* — BA, Universitat Pompeu Fabra
+* [*Federalism, Secession and Self-Determination*](https://www.upf.edu/documents/3958335/8827884/federalism_sec_W18.pdf/1c55626f-1ce9-b690-9773-47adb235cec1) — Study Abroad (Hispanic European Studies Program), Universitat Pompeu Fabra
+
+### 2017–2018
+
+* [*Political Theory (Teoria Política)*](http://cv.uoc.edu/tren/trenacc/web/GAT_EXP.PLANDOCENTE?any_academico=20182&cod_asignatura=M7.003&idioma=CAT&pagina=PD_PREV_PORTAL) — MA, Universitat Oberta de Catalunya
+* [*Multilevel Governance in Europe (Govern multinivell)*](https://www.uab.cat/guiesdocents/2017-18/g101109a2017-18iCAT.pdf) — BA, Universitat Autònoma de Barcelona
+* *Federalism, Secession and Self-Determination* — Study Abroad (Hispanic European Studies Program), Universitat Pompeu Fabra
+* *Introduction to Political Science (Introducció a la Ciència Política)* — BA, Universitat Pompeu Fabra (with Prof. Ferran Requejo)
+
+### 2016–2017
+
+* *Political Theory (Teoria Política)* — Universitat Oberta de Catalunya
+* *Multilevel Governance in Europe* — BA, Universitat Autònoma de Barcelona
+
+### 2015–2016
+
+* *Spanish Politics (Política Espanyola)* — MA, Universitat Oberta de Catalunya
+* *Introduction to Political Science (Introducció a la Ciència Política)* — BA, Universitat Pompeu Fabra
+
+### 2014–2015
+
+* *Séminaire thématique : Nationalismes et processus d'autodétermination* — MA, Université du Québec à Montréal (UQÀM)
+
+### 2013–2014
+
+* *Political Elites in Spain (Elits Polítiques a Espanya)* — BA, Universitat de Girona
+* *Self-Determination and Secession: A European View* — Study Abroad, Universitat Pompeu Fabra
+* *Political Theory I (Teoria Política I)* — BA, Universitat Pompeu Fabra
+
+### 2012–2013
+
+* *Theories of Justice and Democracy* — BA, Universitat Pompeu Fabra
+* *Political Elites in Spain (Elits Polítiques a Espanya)* — BA, Universitat de Girona
+* *Political Theory I (Teoria Política I)* — BA, Universitat Pompeu Fabra
+
+### 2011–2012
+
+* *Catalonia: Today* — International Summer School (BA), Universitat Pompeu Fabra
+* *Theories of Justice and Democracy* — BA, Universitat Pompeu Fabra
+* *Actors and Political Institutions (Actors i Institucions Polítiques)* — BA (seminars), Universitat Pompeu Fabra
+* *Media and Armed and Social Conflicts* — Universitat Autònoma de Barcelona (guest speaker)
+* *Introduction to Political Science (Introducció a la Ciència Política)* — BA, Universitat Pompeu Fabra
+
+### 2008–2011
+
+* *Media and Armed and Social Conflicts* (2010–2011) — Universitat Autònoma de Barcelona (guest speaker)
+* *Introduction to Political Science* (2010–2011) — BA (seminars), Universitat Pompeu Fabra
+* *Introduction to Political Science* (2009–2010) — BA (theory and seminars), Universitat Pompeu Fabra
+* *Research Methodology II (Mètodes de Recerca II)* (2008–2009) — BA (seminars), Universitat Pompeu Fabra
+* *Political Science III (Ciència Política III)* (2008–2009) — BA (seminars), Universitat Pompeu Fabra
+* *Political Theory II (Teoria Política II)* (2008–2009) — BA (seminars), Universitat Pompeu Fabra

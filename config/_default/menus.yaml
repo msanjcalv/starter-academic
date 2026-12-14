@@ -7,6 +7,9 @@ main:
   - name: About
     url: '#about'
     weight: 10
+  - name: Recent
+    url: '#recent'
+    weight: 20
   - name: Publications
     url: /Publications/
     weight: 30
@@ -19,10 +22,6 @@ main:
     url: /Courses/
     weight: 50
     identifier: "Courses"
-  - name: Supervision
-    url: /Supervision/
-    weight: 55
-    identifier: "Supervision"
   - name: Consultancy
     url: /Consultancy/
     weight: 60

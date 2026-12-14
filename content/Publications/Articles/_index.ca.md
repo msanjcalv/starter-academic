@@ -16,6 +16,7 @@ articles:
   - title: "Dark shades of green: the interplay between the far-right and centre-right environmental politics in Southern Europe"
     authors: "Sofia Tipaldou, Camil Ungureanu & Marc Sanjaume-Calvet"
     year: 2026
+    date: "2026-12"
     journal: "Environmental Politics"
     citation: "1–30"
     url: "https://doi.org/10.1080/09644016.2026.2759572"
@@ -26,6 +27,7 @@ articles:
   - title: "Europeanisation under Fire: Minority Rights and the Limits of EU Norm Diffusion in Wartime Ukraine"
     authors: "Lesley-Ann Daniels & Marc Sanjaume-Calvet"
     year: 2026
+    date: "2026-11"
     journal: "European Union Politics"
     citation: "1–22"
     url: "https://journals.sagepub.com/doi/abs/10.1177/14651165261446545"
@@ -36,6 +38,7 @@ articles:
   - title: "Claiming the Isle? Islandness and Territorial Demands"
     authors: "Pau Torres & Marc Sanjaume-Calvet"
     year: 2026
+    date: "2026-09"
     journal: "Nations and Nationalism"
     citation: "32, 1083–1095"
     url: "https://onlinelibrary.wiley.com/doi/10.1111/nana.70080"

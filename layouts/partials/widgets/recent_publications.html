@@ -1,0 +1,137 @@
+{{/* Dynamic Recent Publications Widget (automatically picks the N latest items from /Publications/) */}}
+{{ $ := .root }}
+{{ $page := .page }}
+{{ $count := $page.Params.count | default 3 }}
+{{ $pubPage := $.Site.GetPage "/Publications" }}
+{{ $all := slice }}
+
+{{ with $pubPage }}
+  {{ range $sec := .Sections.ByWeight }}
+    {{ $secWeight := $sec.Weight | default 50 }}
+    {{ $catLabel := $sec.Params.short_title | default $sec.Title }}
+    {{ $catUrl := $sec.RelPermalink }}
+    {{ $ctaLabel := $sec.Params.cta_label | default "View" }}
+
+    {{ with $sec.Params.articles }}
+      {{ range $idx, $item := . }}
+        {{ $datePart := printf "%04d-00-00" (int ($item.year | default 0)) }}
+        {{ with $item.date }}
+          {{ $d := string . }}
+          {{ if eq (len $d) 7 }}{{ $datePart = printf "%s-00" $d }}{{ else }}{{ $datePart = $d }}{{ end }}
+        {{ end }}
+        {{ $sortKey := printf "%s-%02d-%03d" $datePart (sub 99 $secWeight) (sub 999 $idx) }}
+        {{ $all = $all | append (dict "sort_key" $sortKey "title" $item.title "subtitle" "" "authors" ($item.authors | default "") "year" $item.year "venue" ($item.journal | default "") "citation" ($item.citation | default "") "url" ($item.url | default "") "pdf" ($item.pdf | default "") "cover" ($item.cover | default "") "category" $catLabel "category_url" $catUrl "cta_label" $ctaLabel) }}
+      {{ end }}
+    {{ end }}
+
+    {{ with $sec.Params.books }}
+      {{ range $idx, $item := . }}
+        {{ $datePart := printf "%04d-00-00" (int ($item.year | default 0)) }}
+        {{ with $item.date }}
+          {{ $d := string . }}
+          {{ if eq (len $d) 7 }}{{ $datePart = printf "%s-00" $d }}{{ else }}{{ $datePart = $d }}{{ end }}
+        {{ end }}
+        {{ $sortKey := printf "%s-%02d-%03d" $datePart (sub 99 $secWeight) (sub 999 $idx) }}
+        {{ $all = $all | append (dict "sort_key" $sortKey "title" $item.title "subtitle" ($item.subtitle | default "") "authors" ($item.authors | default "") "year" $item.year "venue" ($item.publisher | default "") "citation" "" "url" ($item.url | default "") "pdf" ($item.pdf | default "") "cover" ($item.cover | default "") "category" $catLabel "category_url" $catUrl "cta_label" $ctaLabel) }}
+      {{ end }}
+    {{ end }}
+
+    {{ with $sec.Params.chapters }}
+      {{ range $idx, $item := . }}
+        {{ $datePart := printf "%04d-00-00" (int ($item.year | default 0)) }}
+        {{ with $item.date }}
+          {{ $d := string . }}
+          {{ if eq (len $d) 7 }}{{ $datePart = printf "%s-00" $d }}{{ else }}{{ $datePart = $d }}{{ end }}
+        {{ end }}
+        {{ $sortKey := printf "%s-%02d-%03d" $datePart (sub 99 $secWeight) (sub 999 $idx) }}
+        {{ $venue := $item.book | default "" }}
+        {{ $cit := $item.publisher | default "" }}
+        {{ $all = $all | append (dict "sort_key" $sortKey "title" $item.title "subtitle" "" "authors" ($item.authors | default "") "year" $item.year "venue" $venue "citation" $cit "url" ($item.url | default "") "pdf" ($item.pdf | default "") "cover" ($item.cover | default "") "category" $catLabel "category_url" $catUrl "cta_label" $ctaLabel) }}
+      {{ end }}
+    {{ end }}
+
+    {{ with $sec.Params.reviews }}
+      {{ range $idx, $item := . }}
+        {{ $datePart := printf "%04d-00-00" (int ($item.year | default 0)) }}
+        {{ with $item.date }}
+          {{ $d := string . }}
+          {{ if eq (len $d) 7 }}{{ $datePart = printf "%s-00" $d }}{{ else }}{{ $datePart = $d }}{{ end }}
+        {{ end }}
+        {{ $sortKey := printf "%s-%02d-%03d" $datePart (sub 99 $secWeight) (sub 999 $idx) }}
+        {{ $all = $all | append (dict "sort_key" $sortKey "title" $item.title "subtitle" "" "authors" "Marc Sanjaume-Calvet" "year" $item.year "venue" ($item.journal | default "") "citation" ($item.citation | default "") "url" ($item.url | default "") "pdf" ($item.pdf | default "") "cover" ($item.cover | default "") "category" $catLabel "category_url" $catUrl "cta_label" $ctaLabel) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ $recent := first $count (sort $all "sort_key" "desc") }}
+
+<div class="row">
+  <div class="col-12 col-lg-4 section-heading">
+    <h1>{{ $page.Title | markdownify }}</h1>
+    {{ with $page.Params.subtitle }}<p>{{ . | markdownify }}</p>{{ end }}
+  </div>
+
+  <div class="col-12 col-lg-8">
+    <div class="recent-pub-list">
+      {{ range $item := $recent }}
+      <article class="recent-pub-card">
+        {{ with $item.cover }}
+        <div class="recent-pub-thumb-col">
+          {{ $href := $item.url | default $item.category_url }}
+          <a class="recent-pub-thumb-link" href="{{ $href }}"{{ if $item.url }} target="_blank" rel="noopener"{{ end }} aria-label="{{ $item.title }}">
+            <div class="recent-pub-thumb-frame">
+              <img src="{{ . | relURL }}" alt="{{ $item.title }}" class="recent-pub-thumb-img" loading="lazy">
+            </div>
+          </a>
+        </div>
+        {{ end }}
+
+        <div class="recent-pub-body">
+          <div class="recent-pub-meta">
+            {{ with $item.year }}<span class="book-year">{{ . }}</span>{{ end }}
+            <a class="recent-pub-cat" href="{{ $item.category_url }}">{{ $item.category }}</a>
+          </div>
+
+          <h3 class="recent-pub-title">
+            {{ if $item.url }}
+            <a href="{{ $item.url }}" target="_blank" rel="noopener">{{ $item.title }}{{ with $item.subtitle }}: <em>{{ . }}</em>{{ end }}</a>
+            {{ else }}
+            {{ $item.title }}{{ with $item.subtitle }}: <em>{{ . }}</em>{{ end }}
+            {{ end }}
+          </h3>
+
+          <p class="recent-pub-byline">
+            {{ with $item.authors }}<span class="book-authors">{{ . }}</span>{{ end }}
+            {{ with $item.venue }}<span class="book-sep">&middot;</span><em class="recent-pub-venue">{{ . }}</em>{{ end }}
+            {{ with $item.citation }}<span class="recent-pub-cit">, {{ . }}</span>{{ end }}
+          </p>
+
+          {{ if or $item.url $item.pdf }}
+          <div class="recent-pub-actions">
+            {{ with $item.url }}
+            <a class="book-cta" href="{{ . }}" target="_blank" rel="noopener">
+              {{ $item.cta_label }} <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            {{ end }}
+            {{ with $item.pdf }}
+            <a class="book-cta book-cta--pdf" href="{{ . | relURL }}" target="_blank" rel="noopener">
+              PDF <i class="fas fa-file-pdf" aria-hidden="true"></i>
+            </a>
+            {{ end }}
+          </div>
+          {{ end }}
+        </div>
+      </article>
+      {{ end }}
+    </div>
+
+    {{ with $pubPage }}
+    <div class="recent-pub-footer">
+      <a class="recent-pub-more" href="{{ .RelPermalink }}">
+        {{ $page.Params.more_label | default "See all publications" }} <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+    {{ end }}
+  </div>
+</div>
