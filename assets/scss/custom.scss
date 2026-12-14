@@ -1076,6 +1076,150 @@ ul.network-icon a:focus {
   }
 }
 
+// ---- Consultancy Reports Showcase ----
+.consultancy-lead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e5ec;
+}
+
+.consultancy-lead-text {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin: 0;
+}
+
+.consultancy-count {
+  display: inline-block;
+  padding: 0.14rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #B02A37;
+  background-color: rgba(176, 42, 55, 0.08);
+  border: 1px solid rgba(176, 42, 55, 0.2);
+  font-variant-numeric: tabular-nums;
+}
+
+.book-showcase--reports {
+  gap: 1.5rem;
+}
+
+.book-card--report {
+  grid-template-columns: 152px 1fr;
+  gap: 1.65rem;
+  padding: 1.45rem 1.65rem;
+}
+
+.book-card--report .book-cover-col {
+  width: 152px;
+}
+
+.book-cover-frame--report {
+  background-color: #ffffff;
+  border: 1px solid #e2e5ec;
+}
+
+.report-lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed #e2e5ec;
+}
+
+.report-lang-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-right: 0.2rem;
+}
+
+.report-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.1rem 0.48rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #4a5568;
+  background-color: #f1f3f6;
+  border: 1px solid #dce1e9;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.report-lang-pill:hover,
+.report-lang-pill:focus {
+  color: #B02A37;
+  background-color: rgba(176, 42, 55, 0.08);
+  border-color: rgba(176, 42, 55, 0.35);
+  text-decoration: none !important;
+}
+
+.dark .consultancy-lead {
+  border-bottom-color: #334155;
+}
+
+.dark .consultancy-lead-text {
+  color: #94a3b8;
+}
+
+.dark .consultancy-count {
+  color: #F0808A;
+  background-color: rgba(240, 128, 138, 0.14);
+  border-color: rgba(240, 128, 138, 0.3);
+}
+
+.dark .book-cover-frame--report {
+  border-color: #334155;
+}
+
+.dark .report-lang-bar {
+  border-top-color: #334155;
+}
+
+.dark .report-lang-label {
+  color: #94a3b8;
+}
+
+.dark .report-lang-pill {
+  color: #cbd5e1;
+  background-color: rgba(148, 163, 184, 0.12);
+  border-color: #334155;
+}
+
+.dark .report-lang-pill:hover,
+.dark .report-lang-pill:focus {
+  color: #F0808A;
+  background-color: rgba(240, 128, 138, 0.14);
+  border-color: rgba(240, 128, 138, 0.4);
+}
+
+@media (max-width: 639.98px) {
+  .book-card--report {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+    padding: 1.2rem;
+  }
+
+  .book-card--report .book-cover-col {
+    width: 155px;
+    margin: 0 auto;
+  }
+}
+
 // ---- Publication Action Buttons ----
 // Primary action (PDF): solid deep burgundy fill for clear visual hierarchy
 a ~ a[href^="https://msanjaume.netlify.app/uploads/"][href$=".pdf"],

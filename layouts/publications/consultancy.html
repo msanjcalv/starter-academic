@@ -1,0 +1,92 @@
+{{- define "main" -}}
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ $current := . }}
+  {{ with .Params.lead }}
+  <div class="consultancy-lead">
+    <p class="consultancy-lead-text">{{ . }}</p>
+    {{ with $current.Params.reports }}
+    <span class="consultancy-count">{{ len . }} {{ $current.Params.count_label | default "reports" }}</span>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  {{ $pdfLabel := .Params.pdf_label | default "Download PDF" }}
+  {{ $langsLabel := .Params.langs_label | default "Other languages:" }}
+  {{ with .Params.reports }}
+  {{ $total := len . }}
+  <section class="book-showcase book-showcase--reports" aria-label="{{ $current.Title }}">
+    {{ range $idx, $rep := . }}
+    {{ $num := sub $total $idx }}
+    {{ $primaryHref := $rep.pdf | relURL }}
+    <article class="book-card book-card--report">
+      <div class="book-cover-col">
+        <a class="book-cover-link" href="{{ $primaryHref }}" target="_blank" rel="noopener" aria-label="{{ $rep.title }}">
+          <div class="book-cover-frame book-cover-frame--report">
+            <img src="{{ $rep.cover | relURL }}" alt="{{ $rep.title }}" class="book-cover-img" loading="lazy">
+          </div>
+        </a>
+      </div>
+
+      <div class="book-info">
+        <div class="book-meta-row">
+          <span class="chapter-num">#{{ $num }}</span>
+          <span class="book-year">{{ $rep.date }}</span>
+          {{ with $rep.institution }}
+          <span class="book-role">{{ . }}</span>
+          {{ end }}
+          {{ with $rep.role }}
+          <span class="book-award"><i class="fas fa-user-tie" aria-hidden="true"></i> {{ . }}</span>
+          {{ end }}
+        </div>
+
+        <h2 class="book-title">
+          <a href="{{ $primaryHref }}" target="_blank" rel="noopener">{{ $rep.title }}</a>
+        </h2>
+        {{ with $rep.subtitle }}
+        <p class="book-subtitle">{{ . }}</p>
+        {{ end }}
+
+        <p class="book-byline">
+          <span class="book-authors">{{ $rep.authors }}</span>
+          {{ with $rep.series }}
+          <span class="book-sep" aria-hidden="true">&middot;</span>
+          <span class="book-publisher">{{ . }}</span>
+          {{ end }}
+        </p>
+
+        {{ with $rep.abstract }}
+        <p class="book-abstract">{{ . }}</p>
+        {{ end }}
+
+        <div class="book-actions">
+          <a class="book-cta book-cta--pdf" href="{{ $primaryHref }}" target="_blank" rel="noopener">
+            <i class="fas fa-file-pdf" aria-hidden="true"></i>
+            <span>{{ $rep.pdf_label | default $pdfLabel }}</span>
+          </a>
+          {{ with $rep.external_url }}
+          <a class="book-cta" href="{{ . }}" target="_blank" rel="noopener">
+            <span>{{ $rep.external_label | default "Institutional page" }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+          {{ end }}
+        </div>
+
+        {{ with $rep.languages }}
+        <div class="report-lang-bar" aria-label="{{ $langsLabel }}">
+          <span class="report-lang-label">{{ $langsLabel }}</span>
+          {{ range . }}
+          <a class="report-lang-pill" href="{{ .pdf | relURL }}" target="_blank" rel="noopener" title="{{ .name }}">{{ .code }}</a>
+          {{ end }}
+        </div>
+        {{ end }}
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+
+{{- end -}}

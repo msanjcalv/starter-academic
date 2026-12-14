@@ -1,23 +1,105 @@
 ---
 title: Consultoria
-type: single
-view: 2
+type: publications
+layout: consultancy
+lead: "Informes públics i assessorament institucional"
+count_label: "informes"
+pdf_label: "Descarregar PDF"
+langs_label: "Altres llengües:"
 
-header:
-  caption: ""
-  image: ""
+reports:
+  - title: "Proposal for an EU Regulation"
+    subtitle: "Instrument to ensure non-discrimination on grounds of nationality in relation to European citizenship in cases of democratic exercise of the right of self-determination within the EU"
+    date: "Desembre 2023"
+    institution: "Self-Determination Caucus (Parlament Europeu)"
+    authors: "Elisenda Casanas Adam (coord.), Zelai Nikolas, Marc Sanjaume, Maite Zelaia, Mario Zubiaga i Jaume López"
+    series: "Encàrrec d'eurodiputats de Greens/EFA, The Left i Renew Europe"
+    cover: "media/consultancy/caucus-selfdetermination-2023.png"
+    pdf: "uploads/selfdetermination-caucus.pdf"
+    abstract: "Proposa un reglament legislatiu de la Unió Europea fonamentat en l'article 18 del TFUE per garantir la continuïtat de la ciutadania europea i evitar la discriminació per nacionalitat en processos democràtics d'autodeterminació dins la UE. Estableix criteris de legitimitat, un règim transitori de continuïtat i mecanismes de mediació europeus."
+
+  - title: "Informe sobre l'acord de claredat"
+    date: "Octubre 2023"
+    institution: "Consell Acadèmic per a l'Acord de Claredat"
+    role: "President"
+    authors: "Marc Sanjaume-Calvet (president), Mar Aguilera, Eva Anduiza, Marco Aparicio, Astrid Barrio, Pau Bossacoma, Elisenda Casañas, Lesley-Ann Daniels i Josep Lluís Martí"
+    series: "Generalitat de Catalunya"
+    cover: "media/consultancy/acord-claredat-2023-ca.png"
+    pdf: "uploads/InformeAcordClaredat_CA.pdf"
+    pdf_label: "PDF (CA)"
+    external_url: "https://catalangovernment.eu/catalangovernment/news/549942/the-group-of-experts-on-the-clarity-agreement-deliver-the-report-to-president-aragones-endorsing-a-referendum-to-resolve-the-political-conflict"
+    external_label: "Presentació oficial"
+    languages:
+      - code: "EN"
+        name: "English — Report on the Clarity Agreement"
+        pdf: "uploads/InformeAcordClaredat_EN.pdf"
+      - code: "ES"
+        name: "Español — Informe sobre el acuerdo de claridad"
+        pdf: "uploads/InformeAcordClaredat_ES.pdf"
+      - code: "AR"
+        name: "Aranés — Repòrt sus er acòrd de claretat"
+        pdf: "uploads/InformeAcordClaredat_AR.pdf"
+      - code: "FR"
+        name: "Français — Rapport sur l'accord de clarté"
+        pdf: "uploads/InformeAcordClaredat_FR.pdf"
+      - code: "DE"
+        name: "Deutsch — Bericht über das Klarheitsabkommen"
+        pdf: "uploads/InformeAcordClaredat_DE.pdf"
+      - code: "IT"
+        name: "Italiano — Relazione sull'accordo di chiarezza"
+        pdf: "uploads/InformeAcordClaredat_IT.pdf"
+      - code: "PT"
+        name: "Português — Relatório sobre o acordo de clareza"
+        pdf: "uploads/InformeAcordClaredat_PT.pdf"
+    abstract: "Informe del consell acadèmic presidit per Marc Sanjaume-Calvet per assessorar el Govern de Catalunya sobre les bases d'un acord de claredat per resoldre el conflicte polític amb l'Estat. Inspirat en el dictamen canadenc de 1998, la política comparada i la Comissió de Venècia, avalua cinc models de referèndum i vies institucionals de resolució democràtica."
+
+  - title: "Democràcies liberals i protecció de l'autogovern"
+    subtitle: "Com protegir les minories territorials de les decisions de la majoria"
+    date: "Desembre 2020"
+    institution: "Institut d'Estudis de l'Autogovern"
+    authors: "Ferran Requejo (dir.), Jordi Garcia, Mireia Grau, Gerard Martín, Helena Mora i Marc Sanjaume-Calvet"
+    series: "Informe IEA 2/2020"
+    cover: "media/consultancy/iea-2020-2-liberal-democracies.png"
+    pdf: "uploads/IEA_Report_2_2020_Liberal_Democracies.pdf"
+    pdf_label: "PDF (EN)"
+    external_url: "https://presidencia.bibliotecadigital.gencat.cat/handle/20.500.14623/229"
+    external_label: "Biblioteca Digital"
+    abstract: "Avalua sistemàticament nou mecanismes institucionals —consociacionalisme, competències exclusives, asimetries, opting-out, bicameralisme, poder judicial federal, control constitucional, rigidesa de reforma i clàusules de secessió— en democràcies federals i regionals, mostrant la necessitat d'un federalisme defensiu per protegir l'autogovern de Catalunya."
+
+  - title: "Autogovern i relacions intergovernamentals en les democràcies actuals"
+    subtitle: "El cas de Catalunya"
+    date: "Juny 2019"
+    institution: "Institut d'Estudis de l'Autogovern"
+    authors: "Ferran Requejo (dir.), Mireia Grau, Gerard Martín, Helena Mora i Marc Sanjaume"
+    series: "Informe IEA 2/2019"
+    cover: "media/consultancy/iea-2019-2-self-government.png"
+    pdf: "uploads/IEA_Report_2_2019_Self_Government.pdf"
+    pdf_label: "PDF (EN)"
+    external_url: "https://presidencia.bibliotecadigital.gencat.cat/handle/20.500.14623/225"
+    external_label: "Biblioteca Digital"
+    abstract: "Compara les relacions intergovernamentals executives i legislatives d'Alemanya, Bèlgica, el Canadà i el Regne Unit amb l'Estat de les autonomies. Després de diagnosticar el multilateralisme jeràrquic i la feblesa bilateral espanyola, proposa 13 reformes institucionals —bilateralitat plurinacional, acords vinculants, opting-out i dret de veto— per a Catalunya."
+
+  - title: "Democràcies i referèndums d'independència"
+    subtitle: "El cas de Catalunya"
+    date: "Març 2019"
+    institution: "Institut d'Estudis de l'Autogovern"
+    authors: "Ferran Requejo (dir.), Mireia Grau, Gerard Martín i Marc Sanjaume"
+    series: "Informe IEA 1/2019"
+    cover: "media/consultancy/iea-2019-1-referendums.jpg"
+    pdf: "uploads/IEA_Report_1_2019_Referendums.pdf"
+    pdf_label: "PDF (EN)"
+    abstract: "Analitza els referèndums d'independència a partir de cinc teories normatives de la democràcia i una base comparada de gairebé cent consultes de sobirania des del 1945, amb focus en el Quebec i Escòcia. Per a Catalunya, cartografia els escenaris estratègics i estudia dues vies legals inexplorades per acordar un referèndum: llei orgànica o reforma constitucional."
+
+  - title: "The EU and the Canadian mirror: citizenship, evolution and minorities"
+    subtitle: "D4.4 Report on 'Canada: Experiences with Handling Minority Rights in a Typical Immigrant Country'"
+    date: "Setembre 2016"
+    institution: "BEU Citizen · Comissió Europea"
+    authors: "Clara Velasco i Marc Sanjaume-Calvet"
+    series: "FP7 Grant Agreement 320294 · UPF"
+    cover: "media/consultancy/eu-canadian-mirror.png"
+    pdf: "uploads/BEUCitizen_D4_4_Canadian_Mirror_2016.pdf"
+    pdf_label: "PDF (EN)"
+    external_url: "https://www.uu.nl/sites/default/files/eu-and-the-canadian-mirror-citizenship-evolution-and-minorities.pdf"
+    external_label: "Universitat d'Utrecht"
+    abstract: "Examina com l'arquitectura federal i multicultural del Canadà acomoda les minories nacionals (el Quebec), els pobles indígenes i la immigració mitjançant una ciutadania diferenciada i acords asimètrics. A partir de la paradoxa de Tocqueville, n'extreu lliçons institucionals per a la ciutadania europea, la governança multinivell i les polítiques migratòries de la UE."
 ---
-
-### Informes públics i assessorament institucional
-
-* [*Proposal for an EU Regulation Instrument to ensure non-discrimination on grounds of nationality in relation to European citizenship in cases of democratic exercise of the right of self-determination within the EU*](/uploads/selfdetermination-caucus.pdf) (desembre 2023) — Caucus for Self-Determination.
-
-* [*Informe sobre l’acord de claredat*](https://acordclaredat.cat/wp-content/uploads/2023/10/Informe_Acorddeclaredat.pdf) (octubre 2023) — [Consell Acadèmic per l'Acord de Claredat](https://catalangovernment.eu/catalangovernment/news/549942/the-group-of-experts-on-the-clarity-agreement-deliver-the-report-to-president-aragones-endorsing-a-referendum-to-resolve-the-political-conflict).
-
-* [*Democràcies liberals i protecció de l’autogovern. Com protegir les minories territorials de les decisions de la majoria*](https://presidencia.gencat.cat/web/.content/ambits_actuacio/desenvolupament_autogovern/iea/publicacions/14_IEA-Informes/informes_arxius-i-vincles/2020-2-informe.pdf) (desembre 2020) — Institut d'Estudis de l'Autogovern.
-
-* [*Autogovern i relacions intergovernamentals en les democràcies actuals. El cas de Catalunya*](https://presidencia.gencat.cat/web/.content/ambits_actuacio/desenvolupament_autogovern/iea/publicacions/14_IEA-Informes/informes_arxius-i-vincles/2019_info2_autog-relacions.pdf) (juny 2019) — Institut d'Estudis de l'Autogovern.
-
-* [*Democràcies i referèndums d’independència. El cas de Catalunya*](https://presidencia.gencat.cat/web/.content/ambits_actuacio/desenvolupament_autogovern/iea/publicacions/14_IEA-Informes/informes_arxius-i-vincles/2019_info1_democracies-referendumsMS.pdf) (març 2019) — Institut d'Estudis de l'Autogovern.
-
-* *The EU and the Canadian mirror: citizenship, evolution and minorities*, D4.4 Report on "Canada: Experiences with Handling Minority Rights in a Typical Immigrant Country" — BEU Citizen, Comissió Europea.
