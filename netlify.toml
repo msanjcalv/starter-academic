@@ -34,3 +34,8 @@ status = 302
 from = "/ca/uploads/resume.pdf"
 to = "/uploads/CV_Marc_Sanjaume_2026.pdf"
 status = 302
+
+[[headers]]
+  for = "/uploads/panel-catalonia-referendum-2027.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
