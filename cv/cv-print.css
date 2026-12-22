@@ -222,7 +222,7 @@ h2 {
   color: #9e2f42;
   border-bottom: 0.9pt solid #c9cbd3;
   padding-bottom: 2.5pt;
-  margin: 13pt 0 7pt 0;
+  margin: 12pt 0 6.5pt 0;
   break-after: avoid;
   page-break-after: avoid;
 }
@@ -260,7 +260,7 @@ table.cv-table tr {
 
 table.cv-table td {
   vertical-align: top;
-  padding: 2pt 0 2.9pt 0;
+  padding: 1.7pt 0 2.4pt 0;
   border: none !important;
 }
 
@@ -332,7 +332,7 @@ ul.cv-bullets {
 }
 
 ul.cv-bullets li {
-  margin-bottom: 3.4pt;
+  margin-bottom: 2.4pt;
   break-inside: avoid;
   page-break-inside: avoid;
 }
