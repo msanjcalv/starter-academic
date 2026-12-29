@@ -78,6 +78,39 @@ languages:
         weight: 70
         identifier: "Outreach"
 
+  fr:
+    languageName: Français
+    languageCode: fr
+    weight: 30
+    menu:
+      main:
+      - name: Profil
+        url: '#about'
+        weight: 10
+      - name: Récentes
+        url: '#recent'
+        weight: 20
+      - name: Publications
+        url: /Publications/
+        weight: 30
+        identifier: "Publications"
+      - name: Recherche
+        url: /Research/
+        weight: 40
+        identifier: "Research"
+      - name: Enseignement
+        url: /Courses/
+        weight: 50
+        identifier: "Courses"
+      - name: Conseil
+        url: /Consultancy/
+        weight: 60
+        identifier: "Consultancy"
+      - name: Diffusion
+        url: /Outreach/
+        weight: 70
+        identifier: "Outreach"
+
 
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
